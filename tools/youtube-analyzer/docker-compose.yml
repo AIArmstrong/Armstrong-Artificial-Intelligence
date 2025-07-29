@@ -1,0 +1,58 @@
+# YouTube Multi-Video Analyzer Docker Compose Configuration
+version: '3.8'
+
+services:
+  youtube-analyzer:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+      - PRIMARY_MODEL=${PRIMARY_MODEL:-google/gemini-2.5-pro-002}
+      - FALLBACK_MODEL=${FALLBACK_MODEL:-google/gemini-2.5-flash-002}
+      - DEBUG=${DEBUG:-false}
+      - STORAGE_PATH=/app/storage
+    volumes:
+      - ./storage:/app/storage
+      - ./.env:/app/.env
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # Optional Redis for enhanced caching (production)
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+    profiles:
+      - production
+
+  # Optional PostgreSQL for enhanced storage (production)
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: youtube_analyzer
+      POSTGRES_USER: analyzer
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-secure_password}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+    profiles:
+      - production
+
+volumes:
+  redis_data:
+  postgres_data:
+
+networks:
+  default:
+    name: youtube-analyzer-network

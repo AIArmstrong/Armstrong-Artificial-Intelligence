@@ -5,6 +5,8 @@ description: "Git operations with intelligent commit messages and branch managem
 
 # /sc:git - Git Operations
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## Purpose
 Execute Git operations with intelligent commit messages, branch management, and workflow optimization.
 

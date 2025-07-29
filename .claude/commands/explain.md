@@ -5,6 +5,8 @@ description: "Provide clear explanations of code, concepts, or system behavior"
 
 # /sc:explain - Code and Concept Explanation
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## Purpose
 Deliver clear, comprehensive explanations of code functionality, concepts, or system behavior.
 

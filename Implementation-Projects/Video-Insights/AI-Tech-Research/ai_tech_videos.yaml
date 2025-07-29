@@ -1,0 +1,44 @@
+# AI Tech Research Videos - V2I Protocol Knowledge Base
+# This file stores analyzed AI/tech videos for reference and PRP generation
+
+videos: []
+  # Videos will be automatically added as they are processed by V2I Protocol
+  # Format:
+  # - video_name: "Video Title"
+  #   author: "Channel Name"
+  #   url: "https://youtube.com/watch?v=ID"
+  #   category: "AI-Tech-Research"
+  #   date_analyzed: "YYYY-MM-DD"
+  #   primary_insights:
+  #     - "Key insight 1"
+  #     - "Key insight 2" 
+  #     - "Key insight 3"
+  #   best_applicable_insight: "Most actionable insight for AAI system"
+  #   generated_prp: "PRP-Project-Name"
+
+synthesis_opportunities: []
+  # Cross-video synthesis suggestions will be automatically generated
+  # Format:
+  # - name: "*️⃣Synthesis-Project-Name"
+  #   combining_prps: ["PRP-1", "PRP-2"]
+  #   synthesis_rationale: "Why these PRPs should be combined"
+  #   confidence_score: 0.85
+  #   synthesis_type: "complementary|overlapping|enhancement"
+
+metadata:
+  category: "AI-Tech-Research"
+  description: "Videos focused on AI technology, frameworks, implementation patterns, and technical approaches"
+  auto_categorization_keywords:
+    - "AI"
+    - "machine learning"
+    - "neural networks"
+    - "LLM"
+    - "RAG"
+    - "vector database"
+    - "langchain"
+    - "framework"
+    - "API"
+    - "model"
+    - "architecture"
+  total_videos: 0
+  last_updated: "2025-07-29"

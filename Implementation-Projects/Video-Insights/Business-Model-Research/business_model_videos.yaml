@@ -1,0 +1,27 @@
+# Business Model Research Videos - V2I Protocol Knowledge Base
+# This file stores analyzed business/strategy videos for reference and PRP generation
+
+videos: []
+  # Videos will be automatically added as they are processed by V2I Protocol
+
+synthesis_opportunities: []
+  # Cross-video synthesis suggestions will be automatically generated
+
+metadata:
+  category: "Business-Model-Research"
+  description: "Videos focused on business models, strategies, market analysis, and commercial approaches"
+  auto_categorization_keywords:
+    - "business model"
+    - "strategy"
+    - "monetization"
+    - "market analysis"
+    - "SaaS"
+    - "pricing"
+    - "customer acquisition"
+    - "growth"
+    - "revenue"
+    - "startup"
+    - "enterprise"
+    - "sales"
+  total_videos: 0
+  last_updated: "2025-07-29"

@@ -5,6 +5,8 @@ description: "Provide development estimates for tasks, features, or projects"
 
 # /sc:estimate - Development Estimation
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## Purpose
 Generate accurate development estimates for tasks, features, or projects based on complexity analysis.
 

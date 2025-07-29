@@ -7,6 +7,8 @@ creative-cortex: [Constraint_Solver, Reusable_Architecture_Blocks, Future_Proof_
 
 # 🚀 SUPREME /design - ULTRA-INTELLIGENT ARCHITECTURE ARCHITECT
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## 🧠 TRIPLE-LAYER INTELLIGENCE SYSTEM
 **Stage 1**: Core design capabilities with multiple output formats  
 **Stage 2**: 5 Intelligence layers (ARCHITECTURE + REASONING + HYBRID_RAG + RESEARCH + MEMORY)  

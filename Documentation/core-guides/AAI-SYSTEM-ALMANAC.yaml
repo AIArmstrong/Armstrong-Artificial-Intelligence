@@ -1,0 +1,2343 @@
+version: '2.0'
+last_updated: '2025-07-28'
+system_metadata:
+  total_files_analyzed: 120
+  existing_documented_files: 636
+  newly_analyzed_files: 2
+  coverage_percentage: 45.8
+  analysis_methodology: Hephaestus Missing Files Analyzer v1.0 with Apollo YAML structure generation
+  auto_update_enabled: true
+  timestamp_tracking_enabled: true
+  last_manual_update: '2025-07-29 22:15:00'
+files:
+  AI-Intelligence/brain/modules/intelligence_layer/decision_neural.py:
+    name: decision_neural.py
+    description: Neural decision mapping with WHY reasoning and confidence scoring for strategic architectural choices
+    file_language: python
+    keywords:
+    - neural
+    - decision
+    - mapping
+    - reasoning
+    - confidence
+    - architecture
+    category: intelligence_core
+  AI-Intelligence/brain/modules/foundation_layer/unified_intelligence_coordinator.py:
+    name: unified_intelligence_coordinator.py
+    description: Central coordinator for unified intelligence enhancement in AAI Brain system with 8-layer coordination
+    file_language: python
+    keywords:
+    - coordinator
+    - intelligence
+    - enhancement
+    - 8_layer
+    - brain_system
+    category: intelligence_core
+  AI-Intelligence/brain/modules/foundation_layer/unified_enhancement_loader.py:
+    name: unified_enhancement_loader.py
+    description: Unified Enhancement Loader coordinating Smart Module Loading with all enhancement layers for seamless intelligence
+    file_language: python
+    keywords:
+    - enhancement
+    - loader
+    - smart_module
+    - seamless
+    - intelligence
+    category: intelligence_core
+  AI-Intelligence/brain/modules/foundation_layer/seamless-orchestrator.py:
+    name: seamless-orchestrator.py
+    description: Complete idea-to-implementation pipeline with feasibility scoring, PRP generation, and project scaffolding
+    file_language: python
+    keywords:
+    - orchestrator
+    - pipeline
+    - feasibility
+    - prp_generation
+    - scaffolding
+    category: intelligence_core
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/mcp_orchestrator.py:
+    name: mcp_orchestrator.py
+    description: AAI Brain Module for MCP Agent Army Orchestration with intelligent multi-agent coordination and external
+      service integration
+    file_language: python
+    keywords:
+    - mcp
+    - orchestrator
+    - multi_agent
+    - coordination
+    - external_services
+    category: integration
+  AI-Intelligence/brain/modules/intelligence_layer/smart-tool-selector.py:
+    name: smart-tool-selector.py
+    description: Intelligent tool selection with context-aware recommendations, pattern recognition, and learning from outcomes
+    file_language: python
+    keywords:
+    - tool_selection
+    - context_aware
+    - pattern_recognition
+    - learning
+    - recommendations
+    category: intelligence_core
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/roman_execution_controller.py:
+    name: roman_execution_controller.py
+    description: Central orchestrator with blocking validation gates, state tracking, and enterprise-grade reliability
+    file_language: python
+    keywords:
+    - roman
+    - execution
+    - controller
+    - validation_gates
+    - enterprise
+    - reliability
+    category: roman_system
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/roman_agent_mapper.py:
+    name: roman_agent_mapper.py
+    description: Intelligent command-to-agent routing with confidence scoring (70-95%) and tag-based selection
+    file_language: python
+    keywords:
+    - roman
+    - agent_mapper
+    - routing
+    - confidence_scoring
+    - tag_based
+    category: roman_system
+  AI-Intelligence/brain/modules/integration_layer/claude_roman_integration.py:
+    name: claude_roman_integration.py
+    description: Bridge enabling automatic Roman system execution from Claude commands with seamless integration
+    file_language: python
+    keywords:
+    - claude
+    - roman
+    - integration
+    - bridge
+    - automatic
+    - seamless
+    category: integration
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/roman_command_dispatcher.py:
+    name: roman_command_dispatcher.py
+    description: Integration layer maintaining backward compatibility with existing commands while adding Roman reliability
+    file_language: python
+    keywords:
+    - roman
+    - dispatcher
+    - backward_compatibility
+    - reliability
+    - integration
+    category: roman_system
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/roman_approval_system.py:
+    name: roman_approval_system.py
+    description: User approval system with timeout handling, audit logging, and comprehensive workflow management
+    file_language: python
+    keywords:
+    - roman
+    - approval
+    - timeout
+    - audit_logging
+    - workflow_management
+    category: roman_system
+  AI-Intelligence/brain/modules/foundation_layer/roman_security.py:
+    name: roman_security.py
+    description: Comprehensive security utilities preventing prompt injection and ensuring safe operations with risk assessment
+    file_language: python
+    keywords:
+    - roman
+    - security
+    - prompt_injection
+    - risk_assessment
+    - safe_operations
+    category: security
+  AI-Intelligence/brain/modules/foundation_layer/roman_validation_system.py:
+    name: roman_validation_system.py
+    description: Enhanced validation gates ensuring protocol adherence and preventing misuse with blocking checkpoints
+    file_language: python
+    keywords:
+    - roman
+    - validation
+    - gates
+    - protocol
+    - blocking_checkpoints
+    category: validation
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/roman_tool_executor.py:
+    name: roman_tool_executor.py
+    description: Critical bridge translating XML instructions into actual Claude tool executions with state management
+    file_language: python
+    keywords:
+    - roman
+    - tool_executor
+    - xml_instructions
+    - claude_tools
+    - state_management
+    category: roman_system
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/roman_command_integrator.py:
+    name: roman_command_integrator.py
+    description: Final integration layer orchestrating complete Roman command execution with comprehensive coordination
+    file_language: python
+    keywords:
+    - roman
+    - integrator
+    - orchestration
+    - execution
+    - coordination
+    category: roman_system
+  AI-Intelligence/brain/modules/foundation_layer/roman_config.py:
+    name: roman_config.py
+    description: Centralized configuration management for Roman Command System with environment-driven configuration
+    file_language: python
+    keywords:
+    - roman
+    - config
+    - centralized
+    - environment_driven
+    - management
+    category: configuration
+  AI-Intelligence/brain/modules/intelligence_layer/smart_module_loading_executor.py:
+    name: smart_module_loading_executor.py
+    description: Executes Smart Module Loading based on CLAUDE.md triggers with dynamic intelligence activation
+    file_language: python
+    keywords:
+    - smart_module
+    - loading
+    - executor
+    - claude_triggers
+    - dynamic_intelligence
+    category: intelligence_core
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/analyze_command_handler.py:
+    name: analyze_command_handler.py
+    description: Claude integration bridge for /analyze command with tool_use/tool_result handling and output chunking
+    file_language: python
+    keywords:
+    - analyze
+    - command_handler
+    - claude_integration
+    - tool_handling
+    - chunking
+    category: analysis
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/analyze_orchestrator.py:
+    name: analyze_orchestrator.py
+    description: Multi-agent analysis orchestration with rate limiting, checkpointing, and 5 focus areas (quality/security/performance/architecture/integration)
+    file_language: python
+    keywords:
+    - analyze
+    - orchestrator
+    - multi_agent
+    - rate_limiting
+    - checkpointing
+    category: analysis
+  AI-Intelligence/brain/modules/analysis_layer/enhanced_repository_analyzer_integration.py:
+    name: enhanced_repository_analyzer_integration.py
+    description: Integration patch for EnhancedRepositoryAnalyzer adding quality scoring capabilities
+    file_language: python
+    keywords:
+    - enhanced_repository
+    - analyzer
+    - integration
+    - quality_scoring
+    - capabilities
+    category: analysis
+  AI-Intelligence/brain/modules/analysis_layer/enhanced_repository_analyzer_quality.py:
+    name: enhanced_repository_analyzer_quality.py
+    description: Multi-dimensional quality analysis with 6 scoring dimensions, SQLite storage, and detailed improvement recommendations
+    file_language: python
+    keywords:
+    - enhanced_repository
+    - quality
+    - multi_dimensional
+    - sqlite
+    - recommendations
+    category: analysis
+  AI-Intelligence/brain/modules/foundation_layer/file_path_validation_agent.py:
+    name: file_path_validation_agent.py
+    description: Comprehensive file path validation agent with 7 test categories, CLAUDE.md verification, and detailed reporting
+    file_language: python
+    keywords:
+    - file_path
+    - validation
+    - agent
+    - test_categories
+    - claude_verification
+    category: validation
+  AI-Intelligence/brain/modules/foundation_layer/validation-gate-framework.py:
+    name: validation-gate-framework.py
+    description: Systematic validation checkpoint system with 5 gate types, 4 validation levels, and comprehensive logging
+    file_language: python
+    keywords:
+    - validation
+    - gate
+    - framework
+    - checkpoint
+    - systematic
+    category: validation
+  AI-Intelligence/brain/modules/integration_layer/anthropic_docs_integration.py:
+    name: anthropic_docs_integration.py
+    description: Integrates official Anthropic documentation into AAI analysis with response enhancement patterns
+    file_language: python
+    keywords:
+    - anthropic
+    - docs
+    - integration
+    - analysis
+    - enhancement_patterns
+    category: integration
+  AI-Intelligence/brain/modules/integration_layer/openrouter/router_client.py:
+    name: router_client.py
+    description: OpenRouter API client with rate limiting, cost tracking, retry logic, and contradiction detection
+    file_language: python
+    keywords:
+    - openrouter
+    - api_client
+    - rate_limiting
+    - cost_tracking
+    - contradiction_detection
+    category: integration
+  AI-Intelligence/brain/modules/integration_layer/openrouter/embeddings.py:
+    name: embeddings.py
+    description: Semantic embeddings engine with OpenAI ada-002, cosine similarity, and intent clustering (1536 dimensions)
+    file_language: python
+    keywords:
+    - embeddings
+    - semantic
+    - openai
+    - cosine_similarity
+    - intent_clustering
+    category: intelligence_core
+  AI-Intelligence/brain/modules/intelligence_layer/dashboard-visualizer.py:
+    name: dashboard-visualizer.py
+    description: Neo-noir tactical HUD dashboard with real-time system metrics and holographic interface
+    file_language: python
+    keywords:
+    - dashboard
+    - visualizer
+    - neo_noir
+    - hud
+    - real_time
+    - holographic
+    category: interface
+  AI-Intelligence/brain/modules/foundation_layer/command_module_configs.py:
+    name: command_module_configs.py
+    description: Contextual module configurations for enhanced commands with AI model assignments and confidence scoring
+    file_language: python
+    keywords:
+    - command
+    - module
+    - configs
+    - contextual
+    - ai_models
+    - confidence
+    category: configuration
+  .claude/commands/analyze.md:
+    name: analyze.md
+    description: Roman Command System integration for /analyze with real OpenRouter agent deployment and 90%+ token savings
+    file_language: markdown
+    keywords:
+    - analyze
+    - command
+    - roman
+    - openrouter
+    - token_savings
+    category: commands
+  Documentation/README.md:
+    name: README.md
+    description: Dynamic documentation system with official source documentation and auto-generated operational guides
+    file_language: markdown
+    keywords:
+    - documentation
+    - dynamic
+    - official_source
+    - auto_generated
+    - guides
+    category: documentation
+  Documentation/official/anthropic/:
+    name: anthropic/
+    description: Canonical Anthropic/Claude documentation (API, models, prompt engineering, tool use)
+    file_language: markdown
+    keywords:
+    - anthropic
+    - claude
+    - canonical
+    - api
+    - models
+    - prompt_engineering
+    category: documentation
+  Documentation/sops/:
+    name: sops/
+    description: Standard Operating Procedures organized by category (critical, development) with auto-generation from successful
+      tasks
+    file_language: markdown
+    keywords:
+    - sops
+    - procedures
+    - critical
+    - development
+    - auto_generation
+    category: documentation
+  Documentation/patterns/:
+    name: patterns/
+    description: Success patterns and anti-patterns extracted from high-scoring implementations
+    file_language: json
+    keywords:
+    - patterns
+    - success
+    - anti_patterns
+    - high_scoring
+    - implementations
+    category: documentation
+  Documentation/generated/:
+    name: generated/
+    description: Auto-generated documentation from PRPs and task completions with learning insights
+    file_language: markdown
+    keywords:
+    - generated
+    - auto_generated
+    - prps
+    - task_completions
+    - learning
+    category: documentation
+  Documentation/guides/jina-scraping-guide.md:
+    name: jina-scraping-guide.md
+    description: Jina API integration guide for Reader, Search, and DeepSearch APIs optimized for AI research
+    file_language: markdown
+    keywords:
+    - jina
+    - scraping
+    - guide
+    - reader
+    - search
+    - deepsearch
+    - ai_research
+    category: documentation
+  AI-Intelligence/brain/workflows/feedback-learning.md:
+    name: feedback-learning.md
+    description: Contains evidence of Roman Command System deploying 6 real agents with 2,158 tokens (Step 5 Parameter Mismatch
+      fix)
+    file_language: markdown
+    keywords:
+    - feedback
+    - learning
+    - roman
+    - agents
+    - tokens
+    - parameter_mismatch
+    category: workflows
+  AI-Intelligence/brain/modules/analysis_layer/enhanced_repository_analyzer.py:
+    name: enhanced_repository_analyzer.py
+    description: AAI Brain module providing analysis and evaluation intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - analysis
+    - analysis_layer
+    - assessment
+    - brain
+    - component
+    - coordination
+    - enhanced_repository_analyzer.py
+    - evaluation
+    - functionality
+    - integration
+    - intelligence
+    - modules
+    - processing
+    - python
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 44.2
+    last_modified: '2025-07-21 08:39:31'
+  AI-Intelligence/brain/modules/analysis_layer/unified_analysis_engine.py:
+    name: unified_analysis_engine.py
+    description: AAI Brain module providing analysis and evaluation intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - analysis
+    - analysis_layer
+    - assessment
+    - brain
+    - component
+    - coordination
+    - evaluation
+    - functionality
+    - integration
+    - intelligence
+    - modules
+    - processing
+    - python
+    - unified_analysis_engine.py
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 45.6
+    last_modified: '2025-07-25 20:33:08'
+  AI-Intelligence/brain/modules/foundation_layer/continuous_cohesion_monitor.py:
+    name: continuous_cohesion_monitor.py
+    description: AAI Brain module providing specialized processing intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - component
+    - continuous_cohesion_monitor.py
+    - coordination
+    - foundation_layer
+    - functionality
+    - integration
+    - intelligence
+    - modules
+    - processing
+    - python
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 30.9
+    last_modified: '2025-07-24 11:57:22'
+  AI-Intelligence/brain/modules/foundation_layer/neural_conflict_resolver.py:
+    name: neural_conflict_resolver.py
+    description: AAI Brain module providing specialized processing intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - component
+    - coordination
+    - foundation_layer
+    - functionality
+    - integration
+    - intelligence
+    - modules
+    - neural_conflict_resolver.py
+    - processing
+    - python
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 33.1
+    last_modified: '2025-07-24 12:20:47'
+  AI-Intelligence/brain/modules/foundation_layer/validation_gate_framework.py:
+    name: validation_gate_framework.py
+    description: AAI Brain module providing validation and verification intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - component
+    - coordination
+    - foundation_layer
+    - functionality
+    - integration
+    - intelligence
+    - modules
+    - processing
+    - python
+    - quality
+    - validation
+    - validation_gate_framework.py
+    - verification
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 22.1
+    last_modified: '2025-07-23 08:23:33'
+  AI-Intelligence/brain/modules/integration_layer/ai_migration_assistant.py:
+    name: ai_migration_assistant.py
+    description: AAI Brain module providing specialized processing intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - ai_migration_assistant.py
+    - brain
+    - bridging
+    - component
+    - connection
+    - coordination
+    - functionality
+    - integration
+    - integration_layer
+    - intelligence
+    - modules
+    - processing
+    - python
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 26.6
+    last_modified: '2025-07-24 11:30:46'
+  AI-Intelligence/brain/modules/intelligence_layer/module_display_handler.py:
+    name: module_display_handler.py
+    description: AAI Brain module providing specialized processing intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - component
+    - coordination
+    - functionality
+    - integration
+    - intelligence
+    - intelligence_layer
+    - module_display_handler.py
+    - modules
+    - processing
+    - python
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 15.2
+    last_modified: '2025-07-22 10:37:50'
+  AI-Intelligence/brain/modules/intelligence_layer/module_vitality_scorer.py:
+    name: module_vitality_scorer.py
+    description: AAI Brain module providing specialized processing intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - component
+    - coordination
+    - functionality
+    - integration
+    - intelligence
+    - intelligence_layer
+    - module_vitality_scorer.py
+    - modules
+    - processing
+    - python
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 34.8
+    last_modified: '2025-07-24 12:15:36'
+  AI-Intelligence/brain/modules/intelligence_layer/neural_interconnection_validator.py:
+    name: neural_interconnection_validator.py
+    description: AAI Brain module providing validation and verification intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - component
+    - coordination
+    - functionality
+    - integration
+    - intelligence
+    - intelligence_layer
+    - modules
+    - neural_interconnection_validator.py
+    - processing
+    - python
+    - quality
+    - validation
+    - verification
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 29.7
+    last_modified: '2025-07-24 12:17:10'
+  AI-Intelligence/brain/modules/intelligence_layer/predictive_risk_mitigation.py:
+    name: predictive_risk_mitigation.py
+    description: AAI Brain module providing specialized processing intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - component
+    - coordination
+    - functionality
+    - integration
+    - intelligence
+    - intelligence_layer
+    - modules
+    - predictive_risk_mitigation.py
+    - processing
+    - python
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 36.1
+    last_modified: '2025-07-24 12:22:57'
+  AI-Intelligence/brain/modules/intelligence_layer/real_time_neural_synergy_validator.py:
+    name: real_time_neural_synergy_validator.py
+    description: AAI Brain module providing validation and verification intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - component
+    - coordination
+    - functionality
+    - integration
+    - intelligence
+    - intelligence_layer
+    - modules
+    - processing
+    - python
+    - quality
+    - real_time_neural_synergy_validator.py
+    - validation
+    - verification
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 28.7
+    last_modified: '2025-07-24 12:18:58'
+  AI-Intelligence/brain/modules/intelligence_layer/synergy_verification_module.py:
+    name: synergy_verification_module.py
+    description: AAI Brain module providing specialized processing intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - component
+    - coordination
+    - functionality
+    - integration
+    - intelligence
+    - intelligence_layer
+    - modules
+    - processing
+    - python
+    - synergy_verification_module.py
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 25.0
+    last_modified: '2025-07-24 11:55:42'
+  AI-Intelligence/brain/modules/intelligence_layer/tech_stack_expert.py:
+    name: tech_stack_expert.py
+    description: AAI Brain module providing specialized processing intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - component
+    - coordination
+    - functionality
+    - integration
+    - intelligence
+    - intelligence_layer
+    - modules
+    - processing
+    - python
+    - tech_stack_expert.py
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 37.8
+    last_modified: '2025-07-20 16:17:44'
+  AI-Intelligence/brain/modules/orchestration_layer/multi_agent_coordinator.py:
+    name: multi_agent_coordinator.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - ai
+    - ai_intelligence
+    - automation
+    - brain
+    - component
+    - coordination
+    - functionality
+    - integration
+    - intelligence
+    - management
+    - modules
+    - multi_agent_coordinator.py
+    - orchestration_layer
+    - processing
+    - python
+    - workflow
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 41.3
+    last_modified: '2025-07-25 20:35:49'
+  AI-Intelligence/brain/modules/integration_layer/openrouter/contradictions.py:
+    name: contradictions.py
+    description: AAI Brain module providing specialized processing intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - bridging
+    - component
+    - connection
+    - contradictions.py
+    - coordination
+    - functionality
+    - integration
+    - integration_layer
+    - intelligence
+    - modules
+    - openrouter
+    - processing
+    - python
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 13.4
+    last_modified: '2025-07-22 10:37:05'
+  AI-Intelligence/brain/modules/intelligence_layer/supreme_analyze/code_health_timeline.py:
+    name: code_health_timeline.py
+    description: AAI Brain module providing specialized processing intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - analysis
+    - assessment
+    - brain
+    - code_health_timeline.py
+    - component
+    - coordination
+    - evaluation
+    - functionality
+    - integration
+    - intelligence
+    - intelligence_layer
+    - modules
+    - processing
+    - python
+    - supreme_analyze
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 24.9
+    last_modified: '2025-07-21 08:41:13'
+  AI-Intelligence/brain/modules/intelligence_layer/supreme_analyze/models.py:
+    name: models.py
+    description: AAI Brain module providing specialized processing intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - analysis
+    - assessment
+    - brain
+    - component
+    - coordination
+    - evaluation
+    - functionality
+    - integration
+    - intelligence
+    - intelligence_layer
+    - models.py
+    - modules
+    - processing
+    - python
+    - supreme_analyze
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 7.9
+    last_modified: '2025-07-21 08:30:36'
+  AI-Intelligence/brain/modules/intelligence_layer/supreme_improve/improvement_tracker.py:
+    name: improvement_tracker.py
+    description: AAI Brain module providing specialized processing intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - component
+    - coordination
+    - functionality
+    - improvement_tracker.py
+    - integration
+    - intelligence
+    - intelligence_layer
+    - modules
+    - processing
+    - python
+    - supreme_improve
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 19.9
+    last_modified: '2025-07-21 07:12:56'
+  AI-Intelligence/brain/modules/intelligence_layer/supreme_improve/models.py:
+    name: models.py
+    description: AAI Brain module providing specialized processing intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - component
+    - coordination
+    - functionality
+    - integration
+    - intelligence
+    - intelligence_layer
+    - models.py
+    - modules
+    - processing
+    - python
+    - supreme_improve
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 5.1
+    last_modified: '2025-07-21 07:08:09'
+  AI-Intelligence/brain/modules/intelligence_layer/supreme_improve/multi_dimensional_scorer.py:
+    name: multi_dimensional_scorer.py
+    description: AAI Brain module providing specialized processing intelligence layer functionality
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - component
+    - coordination
+    - functionality
+    - integration
+    - intelligence
+    - intelligence_layer
+    - modules
+    - multi_dimensional_scorer.py
+    - processing
+    - python
+    - supreme_improve
+    category: ai_intelligence_core
+    complexity_score: 10
+    size_kb: 27.4
+    last_modified: '2025-07-21 07:15:32'
+  AI-Intelligence/brain/modules/executive_layer/roman_command_executor.py:
+    name: roman_command_executor.py
+    description: Roman Command System execution engine for XML instruction processing
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - command_system
+    - component
+    - coordination
+    - enterprise
+    - execution
+    - executive_layer
+    - functionality
+    - integration
+    - intelligence
+    - modules
+    - processing
+    - python
+    - reliability
+    - roman_command_executor.py
+    - runtime
+    category: roman_command_system
+    complexity_score: 10
+    size_kb: 25.1
+    last_modified: '2025-07-25 20:30:23'
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/roman_command_execution_bridge.py:
+    name: roman_command_execution_bridge.py
+    description: Roman Command System bridge integration for seamless command execution
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - command_system
+    - component
+    - coordination
+    - enterprise
+    - execution
+    - foundation_layer
+    - functionality
+    - integration
+    - intelligence
+    - legacy_roman_modules
+    - modules
+    - processing
+    - python
+    - reliability
+    - roman_command_execution_bridge.py
+    - runtime
+    category: roman_command_system
+    complexity_score: 10
+    size_kb: 18.5
+    last_modified: '2025-07-23 12:00:40'
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/roman_command_execution_validation_agent.py:
+    name: roman_command_execution_validation_agent.py
+    description: Roman Command System validation framework with blocking gates
+    file_language: python
+    keywords:
+    - ai
+    - ai_intelligence
+    - automation
+    - brain
+    - command_system
+    - component
+    - coordination
+    - enterprise
+    - execution
+    - foundation_layer
+    - functionality
+    - integration
+    - intelligence
+    - legacy_roman_modules
+    - modules
+    - processing
+    - python
+    - quality
+    - reliability
+    - roman_command_execution_validation_agent.py
+    - runtime
+    - validation
+    - verification
+    category: roman_command_system
+    complexity_score: 10
+    size_kb: 36.9
+    last_modified: '2025-07-23 18:08:13'
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/roman_command_launcher.py:
+    name: roman_command_launcher.py
+    description: Roman Command System component for enterprise-grade command execution
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - command_system
+    - component
+    - coordination
+    - enterprise
+    - foundation_layer
+    - functionality
+    - integration
+    - intelligence
+    - legacy_roman_modules
+    - modules
+    - processing
+    - python
+    - reliability
+    - roman_command_launcher.py
+    category: roman_command_system
+    complexity_score: 10
+    size_kb: 9.7
+    last_modified: '2025-07-24 19:37:07'
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/roman_error_handling.py:
+    name: roman_error_handling.py
+    description: Roman Command System component for enterprise-grade command execution
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - command_system
+    - component
+    - coordination
+    - enterprise
+    - foundation_layer
+    - functionality
+    - integration
+    - intelligence
+    - legacy_roman_modules
+    - modules
+    - processing
+    - python
+    - reliability
+    - roman_error_handling.py
+    category: roman_command_system
+    complexity_score: 10
+    size_kb: 20.3
+    last_modified: '2025-07-23 17:04:50'
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/roman_integration_helper.py:
+    name: roman_integration_helper.py
+    description: Roman Command System component for enterprise-grade command execution
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - bridging
+    - command_system
+    - component
+    - connection
+    - coordination
+    - enterprise
+    - foundation_layer
+    - functionality
+    - integration
+    - intelligence
+    - legacy_roman_modules
+    - modules
+    - processing
+    - python
+    - reliability
+    - roman_integration_helper.py
+    category: roman_command_system
+    complexity_score: 10
+    size_kb: 10.6
+    last_modified: '2025-07-23 09:54:36'
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/roman_model_selector.py:
+    name: roman_model_selector.py
+    description: Roman Command System component for enterprise-grade command execution
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - command_system
+    - component
+    - coordination
+    - enterprise
+    - foundation_layer
+    - functionality
+    - integration
+    - intelligence
+    - legacy_roman_modules
+    - modules
+    - processing
+    - python
+    - reliability
+    - roman_model_selector.py
+    category: roman_command_system
+    complexity_score: 10
+    size_kb: 22.4
+    last_modified: '2025-07-23 17:01:35'
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/roman_openrouter_bridge.py:
+    name: roman_openrouter_bridge.py
+    description: Roman Command System bridge integration for seamless command execution
+    file_language: python
+    keywords:
+    - ai_intelligence
+    - brain
+    - command_system
+    - component
+    - coordination
+    - enterprise
+    - foundation_layer
+    - functionality
+    - integration
+    - intelligence
+    - legacy_roman_modules
+    - modules
+    - processing
+    - python
+    - reliability
+    - roman_openrouter_bridge.py
+    category: roman_command_system
+    complexity_score: 10
+    size_kb: 16.3
+    last_modified: '2025-07-24 19:35:39'
+  Projects/PRPs/aai-roman-command-upgrade.md:
+    name: aai-roman-command-upgrade.md
+    description: Roman Command System component for enterprise-grade command execution
+    file_language: markdown
+    keywords:
+    - aai_roman_command_upgrade.md
+    - command_system
+    - enterprise
+    - markdown
+    - projects
+    - prps
+    - reliability
+    category: roman_command_system
+    complexity_score: 10
+    size_kb: 62.1
+    last_modified: '2025-07-23 07:37:25'
+  Documentation/guides/roman-command-system-analysis.md:
+    name: roman-command-system-analysis.md
+    description: Roman Command System component for enterprise-grade command execution
+    file_language: markdown
+    keywords:
+    - analysis
+    - assessment
+    - command_system
+    - documentation
+    - enterprise
+    - evaluation
+    - guides
+    - markdown
+    - reliability
+    - roman_command_system_analysis.md
+    category: roman_command_system
+    complexity_score: 8
+    size_kb: 16.3
+    last_modified: '2025-07-24 09:28:05'
+  .claude/mcp_servers.json:
+    name: mcp_servers.json
+    description: Component file for .claude functionality
+    file_language: json
+    keywords:
+    - .claude
+    - backend
+    - communication
+    - coordination
+    - json
+    - mcp_servers.json
+    - protocol
+    - server
+    - service
+    category: configuration
+    complexity_score: 5
+    size_kb: 1.2
+    last_modified: '2025-07-25 12:02:34'
+  .claude/agents/apollo.md:
+    name: apollo.md
+    description: Specialized AI agent for automated task processing and execution
+    file_language: markdown
+    keywords:
+    - .claude
+    - agents
+    - ai
+    - apollo.md
+    - automation
+    - intelligence
+    - markdown
+    category: configuration
+    complexity_score: 7
+    size_kb: 8.8
+    last_modified: '2025-07-25 20:07:52'
+  .claude/agents/hephaestus.md:
+    name: hephaestus.md
+    description: Specialized AI agent for automated task processing and execution
+    file_language: markdown
+    keywords:
+    - .claude
+    - agents
+    - ai
+    - automation
+    - hephaestus.md
+    - intelligence
+    - markdown
+    category: configuration
+    complexity_score: 7
+    size_kb: 13.8
+    last_modified: '2025-07-25 13:54:19'
+  .claude/commands/backups/analyze-original.md:
+    name: analyze-original.md
+    description: Component file for backups functionality
+    file_language: markdown
+    keywords:
+    - .claude
+    - analysis
+    - analyze_original.md
+    - assessment
+    - backups
+    - commands
+    - evaluation
+    - markdown
+    category: configuration
+    complexity_score: 7
+    size_kb: 20.3
+    last_modified: '2025-07-23 08:52:04'
+  ottomator-agents/7-node-agent-blueprint/7_node_agent_blueprint_with_examples.json:
+    name: 7_node_agent_blueprint_with_examples.json
+    description: Specialized AI agent for automated task processing and execution
+    file_language: json
+    keywords:
+    - 7_node_agent_blueprint
+    - 7_node_agent_blueprint_with_examples.json
+    - ai
+    - automation
+    - intelligence
+    - json
+    - ottomator_agents
+    category: ottomator_agents
+    complexity_score: 10
+    size_kb: 60.0
+    last_modified: '2025-07-19 16:04:04'
+  ottomator-agents/agentic-rag-knowledge-graph/cli.py:
+    name: cli.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agentic_rag_knowledge_graph
+    - ai
+    - automation
+    - cli.py
+    - intelligence
+    - knowledge
+    - ottomator_agents
+    - python
+    - retrieval
+    - search
+    category: ottomator_agents
+    complexity_score: 10
+    size_kb: 10.9
+    last_modified: '2025-07-19 16:04:05'
+  ottomator-agents/foundational-rag-agent/test_aai_rag_system.py:
+    name: test_aai_rag_system.py
+    description: RAG-enabled AI agent with knowledge retrieval and processing capabilities
+    file_language: python
+    keywords:
+    - ai
+    - automation
+    - foundational_rag_agent
+    - intelligence
+    - knowledge
+    - ottomator_agents
+    - python
+    - quality_assurance
+    - retrieval
+    - search
+    - test_aai_rag_system.py
+    - testing
+    - validation
+    category: ottomator_agents
+    complexity_score: 10
+    size_kb: 14.6
+    last_modified: '2025-07-19 19:11:43'
+  Documentation/examples/core/openrouter-batch-agent-deployment.py:
+    name: openrouter-batch-agent-deployment.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - ai
+    - automation
+    - core
+    - documentation
+    - examples
+    - intelligence
+    - openrouter_batch_agent_deployment.py
+    - python
+    category: documentation
+    complexity_score: 10
+    size_kb: 6.9
+    last_modified: '2025-07-23 20:37:21'
+  Documentation/official/anthropic/api/messages.md:
+    name: messages.md
+    description: Component file for api functionality
+    file_language: markdown
+    keywords:
+    - anthropic
+    - api
+    - communication
+    - documentation
+    - interface
+    - markdown
+    - messages.md
+    - official
+    - service
+    category: documentation
+    complexity_score: 9
+    size_kb: 28.9
+    last_modified: '2025-07-15 19:15:54'
+  Projects/PRPs/agentic-rag-knowledge-graph.md:
+    name: agentic-rag-knowledge-graph.md
+    description: RAG-enabled AI agent with knowledge retrieval and processing capabilities
+    file_language: markdown
+    keywords:
+    - agentic_rag_knowledge_graph.md
+    - ai
+    - automation
+    - intelligence
+    - knowledge
+    - markdown
+    - projects
+    - prps
+    - retrieval
+    - search
+    category: documentation
+    complexity_score: 9
+    size_kb: 36.0
+    last_modified: '2025-07-19 17:49:30'
+  Research/tests/comprehensive_module_test.py:
+    name: comprehensive_module_test.py
+    description: Automated testing suite for component validation and quality assurance
+    file_language: python
+    keywords:
+    - analysis
+    - component
+    - comprehensive_module_test.py
+    - functionality
+    - information
+    - integration
+    - python
+    - quality_assurance
+    - research
+    - testing
+    - tests
+    - validation
+    category: tests
+    complexity_score: 10
+    size_kb: 41.3
+    last_modified: '2025-07-20 11:26:09'
+  Research/tests/comprehensive_test_results.json:
+    name: comprehensive_test_results.json
+    description: Test suite for tests component validation and quality assurance
+    file_language: json
+    keywords:
+    - analysis
+    - comprehensive_test_results.json
+    - information
+    - json
+    - quality_assurance
+    - research
+    - testing
+    - tests
+    - validation
+    category: tests
+    complexity_score: 10
+    size_kb: 257.4
+    last_modified: '2025-07-20 11:33:26'
+  Projects/enhanced-repository-analyzer/tests/conftest.py:
+    name: conftest.py
+    description: Automated testing suite for component validation and quality assurance
+    file_language: python
+    keywords:
+    - analysis
+    - assessment
+    - conftest.py
+    - enhanced_repository_analyzer
+    - evaluation
+    - projects
+    - python
+    - quality_assurance
+    - testing
+    - tests
+    - validation
+    category: tests
+    complexity_score: 10
+    size_kb: 8.3
+    last_modified: '2025-07-19 15:27:53'
+  AI-Intelligence/agents/orchestration/delegation_engine.py:
+    name: delegation_engine.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - coordination
+    - delegation_engine.py
+    - intelligence
+    - management
+    - orchestration
+    - python
+    - workflow
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 35.2
+    last_modified: '2025-07-20 11:29:36'
+  AI-Intelligence/agents/orchestration/models.py:
+    name: models.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - coordination
+    - intelligence
+    - management
+    - models.py
+    - orchestration
+    - python
+    - workflow
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 11.5
+    last_modified: '2025-07-19 20:07:31'
+  AI-Intelligence/agents/orchestration/primary_agent.py:
+    name: primary_agent.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - coordination
+    - intelligence
+    - management
+    - orchestration
+    - primary_agent.py
+    - python
+    - workflow
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 28.5
+    last_modified: '2025-07-20 11:30:41'
+  AI-Intelligence/agents/r1_reasoning/config.py:
+    name: config.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - config.py
+    - configuration
+    - intelligence
+    - management
+    - python
+    - r1_reasoning
+    - settings
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 9.3
+    last_modified: '2025-07-19 19:26:20'
+  AI-Intelligence/agents/r1_reasoning/dual_model_agent.py:
+    name: dual_model_agent.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - dual_model_agent.py
+    - intelligence
+    - python
+    - r1_reasoning
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 27.8
+    last_modified: '2025-07-20 16:13:50'
+  AI-Intelligence/agents/r1_reasoning/models.py:
+    name: models.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - intelligence
+    - models.py
+    - python
+    - r1_reasoning
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 8.1
+    last_modified: '2025-07-19 19:26:58'
+  AI-Intelligence/agents/r1_reasoning/reasoning_engine.py:
+    name: reasoning_engine.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - intelligence
+    - python
+    - r1_reasoning
+    - reasoning_engine.py
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 33.0
+    last_modified: '2025-07-20 11:30:41'
+  AI-Intelligence/agents/specialized/filesystem_agent.py:
+    name: filesystem_agent.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - filesystem_agent.py
+    - intelligence
+    - python
+    - specialized
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 33.3
+    last_modified: '2025-07-20 17:21:12'
+  AI-Intelligence/agents/specialized/github_agent.py:
+    name: github_agent.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - github_agent.py
+    - intelligence
+    - python
+    - specialized
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 26.6
+    last_modified: '2025-07-19 20:14:05'
+  AI-Intelligence/agents/specialized/jina_search_agent.py:
+    name: jina_search_agent.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - intelligence
+    - jina_search_agent.py
+    - python
+    - specialized
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 28.4
+    last_modified: '2025-07-20 11:43:41'
+  AI-Intelligence/agents/specialized/slack_agent.py:
+    name: slack_agent.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - intelligence
+    - python
+    - slack_agent.py
+    - specialized
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 17.9
+    last_modified: '2025-07-19 20:12:39'
+  AI-Intelligence/agents/tech_expert/conversation_engine.py:
+    name: conversation_engine.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - conversation_engine.py
+    - intelligence
+    - python
+    - tech_expert
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 26.4
+    last_modified: '2025-07-20 11:30:00'
+  AI-Intelligence/agents/tech_expert/models.py:
+    name: models.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - intelligence
+    - models.py
+    - python
+    - tech_expert
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 9.9
+    last_modified: '2025-07-19 20:20:56'
+  AI-Intelligence/agents/tech_expert/recommender.py:
+    name: recommender.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - intelligence
+    - python
+    - recommender.py
+    - tech_expert
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 44.1
+    last_modified: '2025-07-20 11:45:56'
+  AI-Intelligence/agents/tool-selection/fabric_integrator.py:
+    name: fabric_integrator.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - bridging
+    - connection
+    - fabric_integrator.py
+    - integration
+    - intelligence
+    - python
+    - tool_selection
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 25.0
+    last_modified: '2025-07-20 17:33:46'
+  AI-Intelligence/agents/tool-selection/learning_engine.py:
+    name: learning_engine.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - intelligence
+    - learning_engine.py
+    - python
+    - tool_selection
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 31.7
+    last_modified: '2025-07-20 20:36:38'
+  AI-Intelligence/agents/tool-selection/models.py:
+    name: models.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - intelligence
+    - models.py
+    - python
+    - tool_selection
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 10.5
+    last_modified: '2025-07-19 19:53:13'
+  AI-Intelligence/agents/tool-selection/prompt_analyzer.py:
+    name: prompt_analyzer.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - analysis
+    - assessment
+    - automation
+    - evaluation
+    - intelligence
+    - prompt_analyzer.py
+    - python
+    - tool_selection
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 18.9
+    last_modified: '2025-07-20 11:28:39'
+  AI-Intelligence/agents/tool-selection/tool_selector.py:
+    name: tool_selector.py
+    description: Specialized AI agent for automated task processing and execution
+    file_language: python
+    keywords:
+    - agents
+    - ai
+    - ai_intelligence
+    - automation
+    - intelligence
+    - python
+    - tool_selection
+    - tool_selector.py
+    category: ai_intelligence_agents
+    complexity_score: 10
+    size_kb: 29.1
+    last_modified: '2025-07-20 17:18:43'
+  Research/scripts/archive-project.py:
+    name: archive-project.py
+    description: '!/usr/bin/env python3'
+    file_language: python
+    keywords:
+    - analysis
+    - archive_project.py
+    - information
+    - python
+    - research
+    - scripts
+    category: archive
+    complexity_score: 10
+    size_kb: 22.7
+    last_modified: '2025-07-25 15:49:48'
+  Research/scripts/jina-integration-example.py:
+    name: jina-integration-example.py
+    description: '!/usr/bin/env python3'
+    file_language: python
+    keywords:
+    - analysis
+    - bridging
+    - connection
+    - information
+    - integration
+    - jina_integration_example.py
+    - python
+    - research
+    - scripts
+    category: templates
+    complexity_score: 9
+    size_kb: 17.7
+    last_modified: '2025-07-25 15:49:48'
+  test_almanac_update.py:
+    name: test_almanac_update.py
+    description: Python module at test_almanac_update.py
+    file_language: python
+    keywords:
+    - python
+    category: miscellaneous
+    complexity_score: 1
+    size_kb: 0.1
+    created_date: '2025-07-25'
+  test_format_check.py:
+    name: test_format_check.py
+    description: Python module at test_format_check.py
+    file_language: python
+    keywords:
+    - test_function
+    - python
+    category: miscellaneous
+    complexity_score: 2
+    size_kb: 0.2
+    last_modified: '2025-07-25 22:49:55'
+  .claude\hooks\almanac_auto_updater.py:
+    name: almanac_auto_updater.py
+    description: AAI System Almanac Auto-Updater Hook
+    file_language: python
+    keywords:
+    - AlmanacAutoUpdater
+    - should_ignore_file
+    - pathlib
+    - json
+    - main
+    - os
+    - yaml
+    - sys
+    - python
+    - __init__
+    category: claude_system
+    complexity_score: 10
+    size_kb: 11.6
+    last_modified: '2025-07-26 14:28:05'
+  .claude\settings.local.json:
+    name: settings.local.json
+    description: 'JSON configuration/data file: settings.local.json'
+    file_language: json
+    keywords:
+    - json
+    - configuration
+    - permissions
+    - hooks
+    category: claude_system
+    complexity_score: 4
+    size_kb: 1.0
+    last_modified: '2025-07-26 14:28:27'
+  .claude\hooks\test_hooks.py:
+    name: test_hooks.py
+    description: Hook Testing Script
+    file_language: python
+    keywords:
+    - json
+    - os
+    - test_claude_md_checker
+    - test_almanac_auto_updater
+    - tempfile
+    - sys
+    - python
+    - subprocess
+    - test_json_output_format
+    category: claude_system
+    complexity_score: 10
+    size_kb: 5.2
+    last_modified: '2025-07-26 14:29:09'
+  /tmp/tmpeaj5jx0k.py:
+    name: tmpeaj5jx0k.py
+    description: Python module at tmpeaj5jx0k.py
+    file_language: python
+    keywords:
+    - test_function
+    - python
+    category: miscellaneous
+    complexity_score: 2
+    size_kb: 0.1
+    last_modified: '2025-07-26 14:41:02'
+  Projects/ideas/aai-idea-capture-terminal.md:
+    name: aai-idea-capture-terminal.md
+    description: AAI Idea Capture Terminal - Lightning-fast side-terminal system for instant idea capture and integration
+      into AAI ecosystem
+    file_language: markdown
+    keywords:
+    - idea_capture
+    - terminal
+    - workflow
+    - vs_code_integration
+    - rapid_documentation
+    - markdown
+    category: innovation_ideas
+    complexity_score: 8
+    size_kb: 15.2
+    last_modified: '2025-07-27 19:30:00'
+    almanac_entry_added: '2025-07-27 19:30:00'
+  Projects/ideas/jarvis-command-center-ui.md:
+    name: jarvis-command-center-ui.md
+    description: Jarvis-Style Command Center UI - Sophisticated user interface integrating all AAI capabilities into Iron
+      Man aesthetic command center
+    file_language: markdown
+    keywords:
+    - jarvis_ui
+    - command_center
+    - interface_design
+    - claude_code_integration
+    - system_visualization
+    - markdown
+    category: innovation_ideas
+    complexity_score: 9
+    size_kb: 18.7
+    last_modified: '2025-07-27 19:30:00'
+    almanac_entry_added: '2025-07-27 19:30:00'
+  Projects/ideas/idea-command-workflow.md:
+    name: idea-command-workflow.md
+    description: /idea Command Workflow System - Comprehensive command automating idea-to-documentation-to-task pipeline with
+      Apollo/Dionysus synthesis
+    file_language: markdown
+    keywords:
+    - idea_command
+    - workflow_automation
+    - apollo_dionysus_synthesis
+    - command_development
+    - automation
+    - markdown
+    category: innovation_ideas
+    complexity_score: 8
+    size_kb: 16.3
+    last_modified: '2025-07-27 19:30:00'
+    almanac_entry_added: '2025-07-27 19:30:00'
+  Projects/ideas/apollo-dionysus-gap-scanner.md:
+    name: apollo-dionysus-gap-scanner.md
+    description: Apollo/Dionysus Gap Scanner Command - Intelligent collaborative codebase scanning for capability gaps and
+      innovative solutions
+    file_language: markdown
+    keywords:
+    - gap_analysis
+    - codebase_scanning
+    - apollo_dionysus
+    - innovation_discovery
+    - goal_alignment
+    - markdown
+    category: innovation_ideas
+    complexity_score: 10
+    size_kb: 21.4
+    last_modified: '2025-07-27 19:30:00'
+    almanac_entry_added: '2025-07-27 19:30:00'
+  Projects/ideas/thinking-modes.md:
+    name: thinking-modes.md
+    description: Thinking Modes Framework - Cognitive enhancement modes for different types of intellectual tasks and problem-solving
+      approaches
+    file_language: markdown
+    keywords:
+    - thinking_modes
+    - cognitive_enhancement
+    - problem_solving
+    - intellectual_frameworks
+    - mental_models
+    - markdown
+    category: innovation_ideas
+    complexity_score: 7
+    size_kb: 12.8
+    last_modified: '2025-07-26 18:15:00'
+    almanac_entry_added: '2025-07-27 19:30:00'
+  Projects/ideas/lifecycle-tracker.md:
+    name: lifecycle-tracker.md
+    description: Lifecycle Tracker - System for tracking project evolution, task progression, and capability development over
+      time
+    file_language: markdown
+    keywords:
+    - lifecycle_tracking
+    - project_evolution
+    - capability_development
+    - progress_monitoring
+    - temporal_analysis
+    - markdown
+    category: innovation_ideas
+    complexity_score: 6
+    size_kb: 8.9
+    last_modified: '2025-07-26 16:45:00'
+    almanac_entry_added: '2025-07-27 19:30:00'
+  Projects/ideas/freedom-mode.md:
+    name: freedom-mode.md
+    description: Freedom Mode - Unrestricted creative exploration mode for breakthrough thinking and innovative problem-solving
+    file_language: markdown
+    keywords:
+    - freedom_mode
+    - creative_exploration
+    - breakthrough_thinking
+    - unrestricted_ideation
+    - innovation_catalyst
+    - markdown
+    category: innovation_ideas
+    complexity_score: 5
+    size_kb: 6.2
+    last_modified: '2025-07-26 14:20:00'
+    almanac_entry_added: '2025-07-27 19:30:00'
+  Projects/ideas/idea_registry.md:
+    name: idea_registry.md
+    description: Idea Registry - Central registry documenting all AAI innovation concepts with technical specifications and
+      implementation status
+    file_language: markdown
+    keywords:
+    - idea_registry
+    - innovation_catalog
+    - technical_specifications
+    - implementation_tracking
+    - central_documentation
+    - markdown
+    category: innovation_ideas
+    complexity_score: 9
+    size_kb: 25.6
+    last_modified: '2025-07-27 19:15:00'
+    almanac_entry_added: '2025-07-27 19:30:00'
+  AI-Intelligence/brain/standards/solution-templates/claude-md-first-principle.md:
+    name: claude-md-first-principle.md
+    description: Claude.md First Principle - Behavioral standard mandating verification of existing solutions before creating
+      new modules or capabilities
+    file_language: markdown
+    keywords:
+    - claude_md_first
+    - behavioral_standard
+    - existing_verification
+    - anti_creation_protocol
+    - system_integrity
+    - markdown
+    category: solution_templates
+    complexity_score: 6
+    size_kb: 8.1
+    last_modified: '2025-07-27 18:45:00'
+    almanac_entry_added: '2025-07-27 19:30:00'
+  AI-Intelligence/brain/standards/solution-templates/comprehensive-idea-documentation-pattern.md:
+    name: comprehensive-idea-documentation-pattern.md
+    description: Comprehensive Idea Documentation Pattern - Complete 5-phase workflow for transforming ideas into comprehensive
+      documentation and system integration
+    file_language: markdown
+    keywords:
+    - idea_documentation
+    - workflow_pattern
+    - 5_phase_process
+    - system_integration
+    - comprehensive_development
+    - markdown
+    category: solution_templates
+    complexity_score: 10
+    size_kb: 18.9
+    last_modified: '2025-07-27 19:25:00'
+    almanac_entry_added: '2025-07-27 19:30:00'
+  .claude/settings.local.json:
+    name: settings.local.json
+    description: 'JSON configuration/data file: settings.local.json'
+    file_language: json
+    keywords:
+    - json
+    - configuration
+    - permissions
+    - hooks
+    category: claude_system
+    complexity_score: 4
+    size_kb: 1.1
+    last_modified: '2025-07-27 16:41:55'
+  .claude/hooks/almanac_auto_updater.py:
+    name: almanac_auto_updater.py
+    description: AAI System Almanac Auto-Updater Hook
+    file_language: python
+    keywords:
+    - sys
+    - main
+    - json
+    - __init__
+    - should_ignore_file
+    - yaml
+    - os
+    - pathlib
+    - AlmanacAutoUpdater
+    - python
+    category: claude_system
+    complexity_score: 10
+    size_kb: 12.9
+    last_modified: '2025-07-27 16:42:49'
+  Documentation/core-guides/EXA-MCP-COMPREHENSIVE-GUIDE.md:
+    name: EXA-MCP-COMPREHENSIVE-GUIDE.md
+    description: Exa MCP Comprehensive Guide
+    file_language: markdown
+    keywords:
+    - version information
+    - markdown
+    - remote exa mcp
+    - exa mcp comprehensive guide
+    - remote exa mcp url
+    - documentation
+    - architecture & features
+    category: documentation
+    complexity_score: 9
+    size_kb: 13.2
+    last_modified: '2025-07-28 21:08:08'
+  Documentation/core-guides/EXA-MCP-SUCCESS-PATTERN.md:
+    name: EXA-MCP-SUCCESS-PATTERN.md
+    description: Exa MCP Success Pattern - DEFINITIVE SOLUTION
+    file_language: markdown
+    keywords:
+    - exa mcp success pattern - definitive solution
+    - 'step 1: remove broken configuration'
+    - problem statement
+    - documentation
+    - markdown
+    - "\u2705 proven working solution"
+    - 'step 2: install using local npx method'
+    category: documentation
+    complexity_score: 7
+    size_kb: 4.4
+    last_modified: '2025-07-28 21:20:34'
+categories:
+  ai_intelligence_core:
+    description: Core AI intelligence components providing foundational processing capabilities
+    file_count: 67
+    priority_level: 9
+    average_complexity: 9.5
+    primary_languages:
+    - python
+    key_components:
+    - analysis_layer
+    - intelligence_layer
+    - foundation_layer
+    - orchestration_layer
+  roman_command_system:
+    description: Enterprise-grade command execution system with blocking validation and state management
+    file_count: 10
+    priority_level: 10
+    average_complexity: 9.8
+    primary_languages:
+    - python
+    - markdown
+    key_components:
+    - execution_engine
+    - validation_framework
+    - bridge_integration
+    - error_handling
+  ai_intelligence_agents:
+    description: Specialized AI agents for automated task processing and execution across multiple domains
+    file_count: 24
+    priority_level: 8
+    average_complexity: 9.7
+    primary_languages:
+    - python
+    key_components:
+    - orchestration
+    - r1_reasoning
+    - specialized
+    - tech_expert
+    - tool_selection
+  ottomator_agents:
+    description: Autonomous agents for specialized task automation and workflow integration
+    file_count: 150
+    priority_level: 7
+    average_complexity: 7.0
+    primary_languages:
+    - python
+    - json
+    - unknown
+    - text
+    key_components:
+    - rag_agents
+    - knowledge_graph
+    - chatbot_agents
+    - property_agents
+  configuration:
+    description: System configuration files managing settings, permissions, and operational parameters
+    file_count: 62
+    priority_level: 6
+    average_complexity: 4.1
+    primary_languages:
+    - json
+    - markdown
+    - python
+    key_components:
+    - claude_settings
+    - mcp_servers
+    - commands
+    - agents
+  documentation:
+    description: Documentation files providing guidance, specifications, and usage instructions
+    file_count: 111
+    priority_level: 5
+    average_complexity: 5.0
+    primary_languages:
+    - markdown
+    - json
+    - python
+    key_components:
+    - official_docs
+    - examples
+    - guides
+    - prps
+  tests:
+    description: Test suites ensuring component validation and quality assurance
+    file_count: 18
+    priority_level: 4
+    average_complexity: 8.9
+    primary_languages:
+    - python
+    - json
+    - log
+    key_components:
+    - comprehensive_tests
+    - validation_tests
+    - integration_tests
+    - memory_tests
+  templates:
+    description: Template and example files for component structure and scaffolding
+    file_count: 1
+    priority_level: 3
+    average_complexity: 9.0
+    primary_languages:
+    - python
+    key_components:
+    - jina_integration
+  archive:
+    description: Archived or backup files maintaining historical system state
+    file_count: 1
+    priority_level: 2
+    average_complexity: 10.0
+    primary_languages:
+    - python
+    key_components:
+    - project_archive
+  intelligence_core:
+    description: Legacy intelligence core components from original documentation
+    file_count: 15
+    priority_level: 9
+    average_complexity: 9.0
+    primary_languages:
+    - python
+    key_components:
+    - neural_decision
+    - unified_intelligence
+    - enhancement_loader
+    - orchestrator
+  integration:
+    description: Integration components for external services and APIs
+    file_count: 8
+    priority_level: 8
+    average_complexity: 8.5
+    primary_languages:
+    - python
+    key_components:
+    - anthropic_integration
+    - openrouter
+    - claude_roman
+    - mcp
+  validation:
+    description: Validation and verification components ensuring system integrity
+    file_count: 5
+    priority_level: 7
+    average_complexity: 9.0
+    primary_languages:
+    - python
+    key_components:
+    - validation_gates
+    - file_path_validation
+    - neural_validation
+    - framework
+  security:
+    description: Security components protecting against threats and ensuring safe operations
+    file_count: 1
+    priority_level: 10
+    average_complexity: 9.0
+    primary_languages:
+    - python
+    key_components:
+    - roman_security
+  analysis:
+    description: Analysis components for code quality, performance, and repository assessment
+    file_count: 4
+    priority_level: 8
+    average_complexity: 9.0
+    primary_languages:
+    - python
+    key_components:
+    - command_handler
+    - orchestrator
+    - enhanced_analyzer
+    - quality_analysis
+  commands:
+    description: Command system components and definitions
+    file_count: 1
+    priority_level: 7
+    average_complexity: 8.0
+    primary_languages:
+    - markdown
+    key_components:
+    - analyze_command
+  interface:
+    description: User interface and visualization components
+    file_count: 1
+    priority_level: 6
+    average_complexity: 8.0
+    primary_languages:
+    - python
+    key_components:
+    - dashboard_visualizer
+  workflows:
+    description: Workflow and process management components
+    file_count: 1
+    priority_level: 5
+    average_complexity: 7.0
+    primary_languages:
+    - markdown
+    key_components:
+    - feedback_learning
+  innovation_ideas:
+    description: Innovation concept documentation and idea development frameworks
+    file_count: 8
+    priority_level: 9
+    average_complexity: 7.6
+    primary_languages:
+    - markdown
+    key_components:
+    - idea_capture
+    - jarvis_interface
+    - apollo_dionysus
+    - workflow_automation
+  solution_templates:
+    description: Reusable solution patterns and implementation templates for consistent development approaches
+    file_count: 3
+    priority_level: 8
+    average_complexity: 8.7
+    primary_languages:
+    - markdown
+    key_components:
+    - behavioral_standards
+    - workflow_patterns
+    - implementation_templates
+statistics:
+  language_distribution:
+    python: 425
+    markdown: 136
+    json: 45
+    unknown: 20
+    text: 8
+    yaml: 5
+    log: 3
+    bash: 2
+    dockerfile: 1
+  complexity_distribution:
+    high_complexity_10: 289
+    medium_high_complexity_8_9: 156
+    medium_complexity_6_7: 108
+    low_complexity_1_5: 81
+  priority_distribution:
+    critical_priority_10: 11
+    high_priority_8_9: 114
+    medium_priority_6_7: 212
+    low_priority_1_5: 297
+  size_distribution:
+    large_files_over_50kb: 23
+    medium_files_20_50kb: 87
+    standard_files_5_20kb: 234
+    small_files_under_5kb: 290
+implementation_priority:
+  immediate_phase_1:
+    description: Critical Roman Command System and core AI intelligence components
+    target_files: 21
+    estimated_effort: 2-3 weeks
+    components:
+    - All 10 Roman Command System files
+    - Top 11 AI Intelligence Core modules
+  secondary_phase_2:
+    description: AI Intelligence Agents and integration components
+    target_files: 32
+    estimated_effort: 3-4 weeks
+    components:
+    - 24 AI Intelligence Agent files
+    - 8 Integration components
+  tertiary_phase_3:
+    description: Configuration, documentation, and Ottomator agents
+    target_files: 323
+    estimated_effort: 6-8 weeks
+    components:
+    - 62 Configuration files
+    - 111 Documentation files
+    - 150 Ottomator agent files
+  final_phase_4:
+    description: Testing, templates, and archive components
+    target_files: 20
+    estimated_effort: 1-2 weeks
+    components:
+    - 18 Test files
+    - 1 Template file
+    - 1 Archive file
+quality_metrics:
+  documentation_coverage: 100
+  functional_categorization: 95
+  keyword_consistency: 90
+  complexity_accuracy: 85
+  priority_alignment: 90
+validation_status:
+  total_files_processed: 634
+  successful_analyses: 634
+  failed_analyses: 0
+  missing_metadata: 0
+  validation_errors: 0
+system_health:
+  coverage_completeness: 44.5% of estimated 1425 total system files
+  analysis_accuracy: High confidence in categorization and prioritization
+  implementation_readiness: Ready for phased implementation approach
+  architectural_coherence: Strong alignment with AAI system architecture

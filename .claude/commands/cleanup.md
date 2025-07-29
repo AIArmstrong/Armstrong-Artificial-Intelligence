@@ -5,6 +5,8 @@ description: "Clean up code, remove dead code, and optimize project structure"
 
 # /sc:cleanup - Code and Project Cleanup
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## Purpose
 Systematically clean up code, remove dead code, optimize imports, and improve project structure.
 

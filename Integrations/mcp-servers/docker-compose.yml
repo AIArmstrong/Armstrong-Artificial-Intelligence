@@ -1,0 +1,92 @@
+version: '3.8'
+
+services:
+  # Semgrep MCP Server
+  semgrep-mcp:
+    image: ghcr.io/semgrep/mcp:latest
+    container_name: semgrep-mcp-server
+    ports:
+      - "8801:8080"
+    volumes:
+      - ${PWD}:/workspace:ro
+    working_dir: /workspace
+    environment:
+      - SEMGREP_APP_TOKEN=${SEMGREP_APP_TOKEN}
+    networks:
+      - mcp-network
+    restart: unless-stopped
+
+  # Exa MCP Server  
+  exa-mcp:
+    image: node:18-alpine
+    container_name: exa-mcp-server
+    ports:
+      - "8802:8080"
+    volumes:
+      - ./exa-mcp:/app
+    working_dir: /app
+    environment:
+      - EXA_API_KEY=${EXA_API_KEY}
+    command: >
+      sh -c "
+        npm install -g exa-mcp-server &&
+        exa-mcp-server --port 8080
+      "
+    networks:
+      - mcp-network
+    restart: unless-stopped
+
+  # Playwright MCP Server
+  playwright-mcp:
+    image: mcr.microsoft.com/playwright/mcp:latest
+    container_name: playwright-mcp-server
+    ports:
+      - "8803:8080"
+    volumes:
+      - ./playwright-data:/tmp/playwright-data
+    environment:
+      - PLAYWRIGHT_BROWSERS_PATH=/tmp/playwright-data/browsers
+    networks:
+      - mcp-network
+    restart: unless-stopped
+    init: true
+
+  # Ref Tools MCP Server (Custom Build)
+  ref-mcp:
+    build:
+      context: ./ref-mcp
+      dockerfile: Dockerfile
+    container_name: ref-mcp-server
+    ports:
+      - "8804:8080"
+    volumes:
+      - ${PWD}:/workspace:ro
+    working_dir: /workspace
+    networks:
+      - mcp-network
+    restart: unless-stopped
+
+  # MCP Proxy for Claude Code Integration
+  mcp-proxy:
+    image: nginx:alpine
+    container_name: mcp-proxy
+    ports:
+      - "8800:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - semgrep-mcp
+      - exa-mcp
+      - playwright-mcp
+      - ref-mcp
+    networks:
+      - mcp-network
+    restart: unless-stopped
+
+networks:
+  mcp-network:
+    driver: bridge
+
+volumes:
+  playwright-data:
+  mcp-data:

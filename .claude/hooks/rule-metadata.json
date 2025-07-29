@@ -1,16 +1,18 @@
 {
   "RULE-001": {
     "rule_id": "RULE-001",
-    "content": "*BEFORE PERFORMING ANY TASK**: Always read and reference this Claude.md file to understand current system capabilities, triggers, and protocols. This file is the definitive guide for all AAI operations and must be consulted before task execution.",
-    "section": "\u26a0\ufe0f MANDATORY PRE-TASK PROTOCOL",
+    "content": "*CRITICAL**: Always reference the General Almanac first for instant system knowledge recall. Contains one-line summaries of all analyzed modules, capabilities, and integration points.",
+    "section": "\ud83e\udde0 INSTANT KNOWLEDGE REFERENCE - READ FIRST",
     "alert_level": "\u2757",
-    "last_used": "2025-07-23T08:05:47.116873",
-    "usage_count": 2508,
+    "last_used": "2025-07-24T18:05:29.409039",
+    "usage_count": 486,
     "compliance_score": 1.0,
-    "version_hash": "8f000f6e",
-    "created_date": "2025-07-18T20:03:51.340609",
-    "last_updated": "2025-07-20T17:30:58.231584",
-    "tags": [],
+    "version_hash": "6d57fcae",
+    "created_date": "2025-07-24T09:32:37.427248",
+    "last_updated": "2025-07-24T09:32:37.427253",
+    "tags": [
+      "#module"
+    ],
     "phase_relevance": [
       "foundation",
       "intelligence",
@@ -19,15 +21,33 @@
   },
   "RULE-002": {
     "rule_id": "RULE-002",
+    "content": "*BEFORE PERFORMING ANY TASK**: Always read and reference this Claude.md file to understand current system capabilities, triggers, and protocols. This file is the definitive guide for all AAI operations and must be consulted before task execution.",
+    "section": "\u26a0\ufe0f MANDATORY PRE-TASK PROTOCOL",
+    "alert_level": "\u2757",
+    "last_used": "2025-07-24T18:05:29.416659",
+    "usage_count": 486,
+    "compliance_score": 1.0,
+    "version_hash": "8f000f6e",
+    "created_date": "2025-07-24T09:32:37.427391",
+    "last_updated": "2025-07-24T09:32:37.427394",
+    "tags": [],
+    "phase_relevance": [
+      "foundation",
+      "intelligence",
+      "optimization"
+    ]
+  },
+  "RULE-003": {
+    "rule_id": "RULE-003",
     "content": "Documentation is source of truth - Your knowledge is out of date, freshly scraped documentation is absolute truth, NOT your own knowledge",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
-    "last_used": "2025-07-23T08:05:47.131939",
-    "usage_count": 2508,
+    "last_used": "2025-07-24T18:05:29.423655",
+    "usage_count": 486,
     "compliance_score": 1.0,
     "version_hash": "a6743632",
-    "created_date": "2025-07-18T20:03:51.340717",
-    "last_updated": "2025-07-20T17:30:58.232027",
+    "created_date": "2025-07-24T09:32:37.427700",
+    "last_updated": "2025-07-24T09:32:37.427702",
     "tags": [
       "#docs"
     ],
@@ -37,36 +57,36 @@
       "optimization"
     ]
   },
-  "RULE-003": {
-    "rule_id": "RULE-003",
+  "RULE-004": {
+    "rule_id": "RULE-004",
     "content": "Docker & Self-testing - Must use Docker CLI, unit tests, everything confirmed working perfectly before delivery",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
-    "last_used": "2025-07-23T08:05:47.146245",
-    "usage_count": 2508,
+    "last_used": "2025-07-24T18:05:29.431639",
+    "usage_count": 486,
     "compliance_score": 1.0,
     "version_hash": "701dffb4",
-    "created_date": "2025-07-18T20:03:51.340764",
-    "last_updated": "2025-07-20T17:30:58.232081",
+    "created_date": "2025-07-24T09:32:37.427741",
+    "last_updated": "2025-07-24T09:32:37.427742",
     "tags": [
-      "#testing",
-      "#docker"
+      "#docker",
+      "#testing"
     ],
     "phase_relevance": [
       "testing"
     ]
   },
-  "RULE-004": {
-    "rule_id": "RULE-004",
+  "RULE-005": {
+    "rule_id": "RULE-005",
     "content": "Check all Jina scrapes - Retry failed scrapes until you get actual content, scrape 30-100 pages total",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
-    "last_used": "2025-07-23T08:05:47.159429",
-    "usage_count": 2508,
+    "last_used": "2025-07-24T18:05:29.438313",
+    "usage_count": 486,
     "compliance_score": 1.0,
     "version_hash": "d510e726",
-    "created_date": "2025-07-18T20:03:51.340806",
-    "last_updated": "2025-07-20T17:30:58.232135",
+    "created_date": "2025-07-24T09:32:37.427781",
+    "last_updated": "2025-07-24T09:32:37.427781",
     "tags": [
       "#jina"
     ],
@@ -76,28 +96,28 @@
       "optimization"
     ]
   },
-  "RULE-005": {
-    "rule_id": "RULE-005",
+  "RULE-006": {
+    "rule_id": "RULE-006",
     "content": "Refer to research - Before implementing features using third-party APIs, use research documentation for accuracy, never assume knowledge",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
-    "last_used": "2025-07-23T08:05:47.173190",
-    "usage_count": 2508,
+    "last_used": null,
+    "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "17d6888e",
-    "created_date": "2025-07-18T20:03:51.340834",
-    "last_updated": "2025-07-20T17:30:58.232184",
+    "created_date": "2025-07-24T09:32:37.427820",
+    "last_updated": "2025-07-24T09:32:37.427821",
     "tags": [
-      "#docs",
       "#research",
-      "#api"
+      "#api",
+      "#docs"
     ],
     "phase_relevance": [
       "research"
     ]
   },
-  "RULE-006": {
-    "rule_id": "RULE-006",
+  "RULE-007": {
+    "rule_id": "RULE-007",
     "content": "Examples are memory bank - Use `examples/` recommendations before implementing",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
@@ -105,8 +125,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "b0c416d9",
-    "created_date": "2025-07-18T20:03:51.340858",
-    "last_updated": "2025-07-20T17:30:58.232226",
+    "created_date": "2025-07-24T09:32:37.427856",
+    "last_updated": "2025-07-24T09:32:37.427856",
     "tags": [
       "#examples"
     ],
@@ -116,8 +136,8 @@
       "optimization"
     ]
   },
-  "RULE-007": {
-    "rule_id": "RULE-007",
+  "RULE-008": {
+    "rule_id": "RULE-008",
     "content": "Neural reasoning required - Include WHY rationale + confidence score (70-95%) for decisions",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
@@ -125,30 +145,12 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "5770816d",
-    "created_date": "2025-07-18T20:03:51.340881",
-    "last_updated": "2025-07-20T17:30:58.232272",
+    "created_date": "2025-07-24T09:32:37.427887",
+    "last_updated": "2025-07-24T09:32:37.427888",
     "tags": [
-      "#neural",
-      "#decision"
+      "#decision",
+      "#neural"
     ],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-008": {
-    "rule_id": "RULE-008",
-    "content": "Auto-learning active - Systems capture patterns from successful implementations",
-    "section": "\ud83d\udd27 Core Rules & Triggers",
-    "alert_level": "\u2757",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "9bd4cdad",
-    "created_date": "2025-07-18T20:03:51.340935",
-    "last_updated": "2025-07-20T17:30:58.232314",
-    "tags": [],
     "phase_relevance": [
       "foundation",
       "intelligence",
@@ -157,15 +159,15 @@
   },
   "RULE-009": {
     "rule_id": "RULE-009",
-    "content": "Context Engineering - Follow established PRP workflow (.claude/commands/)",
+    "content": "Auto-learning active - Systems capture patterns from successful implementations",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "3eb938a9",
-    "created_date": "2025-07-18T20:03:51.340970",
-    "last_updated": "2025-07-20T17:30:58.232377",
+    "version_hash": "9bd4cdad",
+    "created_date": "2025-07-24T09:32:37.427920",
+    "last_updated": "2025-07-24T09:32:37.427921",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -175,18 +177,16 @@
   },
   "RULE-010": {
     "rule_id": "RULE-010",
-    "content": "Modular Architecture - Keep files <500 lines, extract complexity to modules",
+    "content": "Context Engineering - Follow established PRP workflow (.claude/commands/)",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "c5ad0a14",
-    "created_date": "2025-07-18T20:03:51.341249",
-    "last_updated": "2025-07-20T17:30:58.232425",
-    "tags": [
-      "#module"
-    ],
+    "version_hash": "3eb938a9",
+    "created_date": "2025-07-24T09:32:37.427965",
+    "last_updated": "2025-07-24T09:32:37.427966",
+    "tags": [],
     "phase_relevance": [
       "foundation",
       "intelligence",
@@ -195,52 +195,15 @@
   },
   "RULE-011": {
     "rule_id": "RULE-011",
-    "content": "CRITICAL: Module Creation Protocol - Before creating ANY new module:\n  1. **Search existing modules** - Check if functionality already exists in `/brain/modules/` and `/brain/workflows/`\n  2. **Enhancement over creation** - If similar functionality exists, enhance the existing module instead of creating new\n  3. **Collaboration requirement** - If new module needed, design it to collaborate with supporting/related existing modules\n  4. **Integration validation** - Ensure new module integrates with existing scoring, tagging, and intelligence systems\n  5. **Auto-trigger setup** - Add appropriate triggers to Smart Module Loading for automatic activation",
+    "content": "Modular Architecture - Keep files <500 lines, extract complexity to modules",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "7ffdbda8",
-    "created_date": "2025-07-18T20:03:51.341296",
-    "last_updated": "2025-07-20T17:30:58.232532",
-    "tags": [
-      "#module",
-      "#scoring"
-    ],
-    "phase_relevance": [
-      "intelligence"
-    ]
-  },
-  "RULE-012": {
-    "rule_id": "RULE-012",
-    "content": "Always reference recent learning events - Before executing any new task, you must:",
-    "section": "\ud83d\udd27 Core Rules & Triggers",
-    "alert_level": "\u2757",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "e30a4fbc",
-    "created_date": "2025-07-18T20:03:51.341341",
-    "last_updated": "2025-07-20T17:30:58.232569",
-    "tags": [],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-013": {
-    "rule_id": "RULE-013",
-    "content": "Search existing modules - Check if functionality already exists in `/brain/modules/` and `/brain/workflows/`",
-    "section": "\ud83d\udd27 Core Rules & Triggers",
-    "alert_level": "\u2757",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "9096e755",
-    "created_date": "2025-07-18T20:03:51.341384",
-    "last_updated": "2025-07-20T17:30:58.232685",
+    "version_hash": "c5ad0a14",
+    "created_date": "2025-07-24T09:32:37.428005",
+    "last_updated": "2025-07-24T09:32:37.428007",
     "tags": [
       "#module"
     ],
@@ -250,17 +213,54 @@
       "optimization"
     ]
   },
-  "RULE-014": {
-    "rule_id": "RULE-014",
-    "content": "Enhancement over creation - If similar functionality exists, enhance the existing module instead of creating new",
+  "RULE-012": {
+    "rule_id": "RULE-012",
+    "content": "CRITICAL: Module Creation Protocol - Before creating ANY new module:\n  1. **Search existing modules** - Check if functionality already exists in `/brain/modules/` and `/brain/workflows/`\n  2. **Enhancement over creation** - If similar functionality exists, enhance the existing module instead of creating new\n  3. **Collaboration requirement** - If new module needed, design it to collaborate with supporting/related existing modules\n  4. **Integration validation** - Ensure new module integrates with existing scoring, tagging, and intelligence systems\n  5. **Auto-trigger setup** - Add appropriate triggers to Smart Module Loading for automatic activation",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "bcc8cd62",
-    "created_date": "2025-07-18T20:03:51.341424",
-    "last_updated": "2025-07-20T17:30:58.232767",
+    "version_hash": "7ffdbda8",
+    "created_date": "2025-07-24T09:32:37.428096",
+    "last_updated": "2025-07-24T09:32:37.428097",
+    "tags": [
+      "#scoring",
+      "#module"
+    ],
+    "phase_relevance": [
+      "intelligence"
+    ]
+  },
+  "RULE-013": {
+    "rule_id": "RULE-013",
+    "content": "Always reference recent learning events - Before executing any new task, you must:",
+    "section": "\ud83d\udd27 Core Rules & Triggers",
+    "alert_level": "\u2757",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "e30a4fbc",
+    "created_date": "2025-07-24T09:32:37.428125",
+    "last_updated": "2025-07-24T09:32:37.428126",
+    "tags": [],
+    "phase_relevance": [
+      "foundation",
+      "intelligence",
+      "optimization"
+    ]
+  },
+  "RULE-014": {
+    "rule_id": "RULE-014",
+    "content": "Search existing modules - Check if functionality already exists in `/brain/modules/` and `/brain/workflows/`",
+    "section": "\ud83d\udd27 Core Rules & Triggers",
+    "alert_level": "\u2757",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "9096e755",
+    "created_date": "2025-07-24T09:32:37.428214",
+    "last_updated": "2025-07-24T09:32:37.428216",
     "tags": [
       "#module"
     ],
@@ -272,15 +272,15 @@
   },
   "RULE-015": {
     "rule_id": "RULE-015",
-    "content": "Collaboration requirement - If new module needed, design it to collaborate with supporting/related existing modules",
+    "content": "Enhancement over creation - If similar functionality exists, enhance the existing module instead of creating new",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "eeefb7e7",
-    "created_date": "2025-07-18T20:03:51.341462",
-    "last_updated": "2025-07-20T17:30:58.232816",
+    "version_hash": "bcc8cd62",
+    "created_date": "2025-07-24T09:32:37.428254",
+    "last_updated": "2025-07-24T09:32:37.428255",
     "tags": [
       "#module"
     ],
@@ -292,37 +292,17 @@
   },
   "RULE-016": {
     "rule_id": "RULE-016",
-    "content": "Integration validation - Ensure new module integrates with existing scoring, tagging, and intelligence systems",
+    "content": "Collaboration requirement - If new module needed, design it to collaborate with supporting/related existing modules",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "071fd583",
-    "created_date": "2025-07-18T20:03:51.341512",
-    "last_updated": "2025-07-20T17:30:58.232870",
+    "version_hash": "eeefb7e7",
+    "created_date": "2025-07-24T09:32:37.428292",
+    "last_updated": "2025-07-24T09:32:37.428293",
     "tags": [
-      "#module",
-      "#scoring"
-    ],
-    "phase_relevance": [
-      "intelligence"
-    ]
-  },
-  "RULE-017": {
-    "rule_id": "RULE-017",
-    "content": "Auto-trigger setup - Add appropriate triggers to Smart Module Loading for automatic activation\n- **Always reference recent learning events** - Before executing any new task, you must:\n  - Check `/brain/workflows/feedback-learning.md` for relevant corrections in the past 3 days\n  - If a similar error occurred previously, adjust your plan and include a \"Lesson Considered\" note in your rationale\n  - If no relevant entries exist, proceed\u2014but tag the task for possible later review (#learn)",
-    "section": "\ud83d\udd27 Core Rules & Triggers",
-    "alert_level": "\u2757",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "360bd889",
-    "created_date": "2025-07-18T20:03:51.341550",
-    "last_updated": "2025-07-20T17:30:58.232979",
-    "tags": [
-      "#module",
-      "#learn"
+      "#module"
     ],
     "phase_relevance": [
       "foundation",
@@ -330,19 +310,39 @@
       "optimization"
     ]
   },
-  "RULE-018": {
-    "rule_id": "RULE-018",
-    "content": "**Documentation is source of truth** - Your knowledge is out of date, freshly scraped documentation is absolute truth, NOT your own knowledge",
+  "RULE-017": {
+    "rule_id": "RULE-017",
+    "content": "Integration validation - Ensure new module integrates with existing scoring, tagging, and intelligence systems",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "7b84db6a",
-    "created_date": "2025-07-18T20:03:51.341592",
-    "last_updated": "2025-07-20T17:30:58.233081",
+    "version_hash": "071fd583",
+    "created_date": "2025-07-24T09:32:37.428332",
+    "last_updated": "2025-07-24T09:32:37.428334",
     "tags": [
-      "#docs"
+      "#scoring",
+      "#module"
+    ],
+    "phase_relevance": [
+      "intelligence"
+    ]
+  },
+  "RULE-018": {
+    "rule_id": "RULE-018",
+    "content": "Auto-trigger setup - Add appropriate triggers to Smart Module Loading for automatic activation\n- **Always reference recent learning events** - Before executing any new task, you must:\n  - Check `/brain/workflows/feedback-learning.md` for relevant corrections in the past 3 days\n  - If a similar error occurred previously, adjust your plan and include a \"Lesson Considered\" note in your rationale\n  - If no relevant entries exist, proceed\u2014but tag the task for possible later review (#learn)",
+    "section": "\ud83d\udd27 Core Rules & Triggers",
+    "alert_level": "\u2757",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "360bd889",
+    "created_date": "2025-07-24T09:32:37.428436",
+    "last_updated": "2025-07-24T09:32:37.428437",
+    "tags": [
+      "#learn",
+      "#module"
     ],
     "phase_relevance": [
       "foundation",
@@ -352,6 +352,26 @@
   },
   "RULE-019": {
     "rule_id": "RULE-019",
+    "content": "**Documentation is source of truth** - Your knowledge is out of date, freshly scraped documentation is absolute truth, NOT your own knowledge",
+    "section": "\ud83d\udd27 Core Rules & Triggers",
+    "alert_level": "\u2757",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "7b84db6a",
+    "created_date": "2025-07-24T09:32:37.428541",
+    "last_updated": "2025-07-24T09:32:37.428543",
+    "tags": [
+      "#docs"
+    ],
+    "phase_relevance": [
+      "foundation",
+      "intelligence",
+      "optimization"
+    ]
+  },
+  "RULE-020": {
+    "rule_id": "RULE-020",
     "content": "**Docker & Self-testing** - Must use Docker CLI, unit tests, everything confirmed working perfectly before delivery",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
@@ -359,18 +379,18 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "c9a1c65f",
-    "created_date": "2025-07-18T20:03:51.341655",
-    "last_updated": "2025-07-20T17:30:58.233123",
+    "created_date": "2025-07-24T09:32:37.428625",
+    "last_updated": "2025-07-24T09:32:37.428627",
     "tags": [
-      "#testing",
-      "#docker"
+      "#docker",
+      "#testing"
     ],
     "phase_relevance": [
       "testing"
     ]
   },
-  "RULE-020": {
-    "rule_id": "RULE-020",
+  "RULE-021": {
+    "rule_id": "RULE-021",
     "content": "**Check all Jina scrapes** - Retry failed scrapes until you get actual content, scrape 30-100 pages total",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
@@ -378,8 +398,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "4411385a",
-    "created_date": "2025-07-18T20:03:51.341716",
-    "last_updated": "2025-07-20T17:30:58.233168",
+    "created_date": "2025-07-24T09:32:37.428668",
+    "last_updated": "2025-07-24T09:32:37.428669",
     "tags": [
       "#jina"
     ],
@@ -389,8 +409,8 @@
       "optimization"
     ]
   },
-  "RULE-021": {
-    "rule_id": "RULE-021",
+  "RULE-022": {
+    "rule_id": "RULE-022",
     "content": "**Refer to research** - Before implementing features using third-party APIs, use research documentation for accuracy, never assume knowledge",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
@@ -398,19 +418,19 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "c6695259",
-    "created_date": "2025-07-18T20:03:51.341760",
-    "last_updated": "2025-07-20T17:30:58.233212",
+    "created_date": "2025-07-24T09:32:37.428718",
+    "last_updated": "2025-07-24T09:32:37.428719",
     "tags": [
-      "#docs",
       "#research",
-      "#api"
+      "#api",
+      "#docs"
     ],
     "phase_relevance": [
       "research"
     ]
   },
-  "RULE-022": {
-    "rule_id": "RULE-022",
+  "RULE-023": {
+    "rule_id": "RULE-023",
     "content": "**Examples are memory bank** - Use `examples/` recommendations before implementing",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
@@ -418,31 +438,10 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "c31ac1b6",
-    "created_date": "2025-07-18T20:03:51.341807",
-    "last_updated": "2025-07-20T17:30:58.233255",
+    "created_date": "2025-07-24T09:32:37.428757",
+    "last_updated": "2025-07-24T09:32:37.428758",
     "tags": [
       "#examples"
-    ],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-023": {
-    "rule_id": "RULE-023",
-    "content": "**Neural reasoning required** - Include WHY rationale + confidence score (70-95%) for decisions",
-    "section": "\ud83d\udd27 Core Rules & Triggers",
-    "alert_level": "\u2757",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "2f25222a",
-    "created_date": "2025-07-18T20:03:51.341863",
-    "last_updated": "2025-07-20T17:30:58.233297",
-    "tags": [
-      "#neural",
-      "#decision"
     ],
     "phase_relevance": [
       "foundation",
@@ -452,16 +451,19 @@
   },
   "RULE-024": {
     "rule_id": "RULE-024",
-    "content": "**Auto-learning active** - Systems capture patterns from successful implementations",
+    "content": "**Neural reasoning required** - Include WHY rationale + confidence score (70-95%) for decisions",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "277646e8",
-    "created_date": "2025-07-18T20:03:51.342037",
-    "last_updated": "2025-07-20T17:30:58.233337",
-    "tags": [],
+    "version_hash": "2f25222a",
+    "created_date": "2025-07-24T09:32:37.428793",
+    "last_updated": "2025-07-24T09:32:37.428794",
+    "tags": [
+      "#decision",
+      "#neural"
+    ],
     "phase_relevance": [
       "foundation",
       "intelligence",
@@ -470,15 +472,15 @@
   },
   "RULE-025": {
     "rule_id": "RULE-025",
-    "content": "**Context Engineering** - Follow established PRP workflow (.claude/commands/)",
+    "content": "**Auto-learning active** - Systems capture patterns from successful implementations",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "436ed74f",
-    "created_date": "2025-07-18T20:03:51.342086",
-    "last_updated": "2025-07-20T17:30:58.233376",
+    "version_hash": "277646e8",
+    "created_date": "2025-07-24T09:32:37.428830",
+    "last_updated": "2025-07-24T09:32:37.428831",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -488,6 +490,24 @@
   },
   "RULE-026": {
     "rule_id": "RULE-026",
+    "content": "**Context Engineering** - Follow established PRP workflow (.claude/commands/)",
+    "section": "\ud83d\udd27 Core Rules & Triggers",
+    "alert_level": "\u2757",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "436ed74f",
+    "created_date": "2025-07-24T09:32:37.428894",
+    "last_updated": "2025-07-24T09:32:37.428895",
+    "tags": [],
+    "phase_relevance": [
+      "foundation",
+      "intelligence",
+      "optimization"
+    ]
+  },
+  "RULE-027": {
+    "rule_id": "RULE-027",
     "content": "**Modular Architecture** - Keep files <500 lines, extract complexity to modules",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
@@ -495,8 +515,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "04589342",
-    "created_date": "2025-07-18T20:03:51.342130",
-    "last_updated": "2025-07-20T17:30:58.233414",
+    "created_date": "2025-07-24T09:32:37.428935",
+    "last_updated": "2025-07-24T09:32:37.428936",
     "tags": [
       "#module"
     ],
@@ -506,8 +526,8 @@
       "optimization"
     ]
   },
-  "RULE-027": {
-    "rule_id": "RULE-027",
+  "RULE-028": {
+    "rule_id": "RULE-028",
     "content": "**CRITICAL: Module Creation Protocol** - Before creating ANY new module:\n  1. **Search existing modules** - Check if functionality already exists in `/brain/modules/` and `/brain/workflows/`\n  2. **Enhancement over creation** - If similar functionality exists, enhance the existing module instead of creating new\n  3. **Collaboration requirement** - If new module needed, design it to collaborate with supporting/related existing modules\n  4. **Integration validation** - Ensure new module integrates with existing scoring, tagging, and intelligence systems\n  5. **Auto-trigger setup** - Add appropriate triggers to Smart Module Loading for automatic activation",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
@@ -515,18 +535,18 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "d18901d1",
-    "created_date": "2025-07-18T20:03:51.342176",
-    "last_updated": "2025-07-20T17:30:58.233518",
+    "created_date": "2025-07-24T09:32:37.429119",
+    "last_updated": "2025-07-24T09:32:37.429124",
     "tags": [
-      "#module",
-      "#scoring"
+      "#scoring",
+      "#module"
     ],
     "phase_relevance": [
       "intelligence"
     ]
   },
-  "RULE-028": {
-    "rule_id": "RULE-028",
+  "RULE-029": {
+    "rule_id": "RULE-029",
     "content": "**Always reference recent learning events** - Before executing any new task, you must:",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
@@ -534,26 +554,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "21ded1da",
-    "created_date": "2025-07-18T20:03:51.342426",
-    "last_updated": "2025-07-20T17:30:58.233554",
-    "tags": [],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-029": {
-    "rule_id": "RULE-029",
-    "content": "Check `/brain/workflows/feedback-learning.md` for relevant corrections in the past 3 days",
-    "section": "\ud83d\udd27 Core Rules & Triggers",
-    "alert_level": "\u2757",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "14da79a7",
-    "created_date": "2025-07-18T20:03:51.342501",
-    "last_updated": "2025-07-20T17:30:58.233590",
+    "created_date": "2025-07-24T09:32:37.429232",
+    "last_updated": "2025-07-24T09:32:37.429234",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -563,15 +565,15 @@
   },
   "RULE-030": {
     "rule_id": "RULE-030",
-    "content": "If a similar error occurred previously, adjust your plan and include a \"Lesson Considered\" note in your rationale",
+    "content": "Check `/brain/workflows/feedback-learning.md` for relevant corrections in the past 3 days",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "1efdddd0",
-    "created_date": "2025-07-18T20:03:51.342526",
-    "last_updated": "2025-07-20T17:30:58.233631",
+    "version_hash": "14da79a7",
+    "created_date": "2025-07-24T09:32:37.429285",
+    "last_updated": "2025-07-24T09:32:37.429287",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -581,6 +583,24 @@
   },
   "RULE-031": {
     "rule_id": "RULE-031",
+    "content": "If a similar error occurred previously, adjust your plan and include a \"Lesson Considered\" note in your rationale",
+    "section": "\ud83d\udd27 Core Rules & Triggers",
+    "alert_level": "\u2757",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "1efdddd0",
+    "created_date": "2025-07-24T09:32:37.429339",
+    "last_updated": "2025-07-24T09:32:37.429341",
+    "tags": [],
+    "phase_relevance": [
+      "foundation",
+      "intelligence",
+      "optimization"
+    ]
+  },
+  "RULE-032": {
+    "rule_id": "RULE-032",
     "content": "If no relevant entries exist, proceed\u2014but tag the task for possible later review (#learn)",
     "section": "\ud83d\udd27 Core Rules & Triggers",
     "alert_level": "\u2757",
@@ -588,8 +608,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "969567eb",
-    "created_date": "2025-07-18T20:03:51.342551",
-    "last_updated": "2025-07-20T17:30:58.233677",
+    "created_date": "2025-07-24T09:32:37.429387",
+    "last_updated": "2025-07-24T09:32:37.429388",
     "tags": [
       "#learn"
     ],
@@ -599,8 +619,8 @@
       "optimization"
     ]
   },
-  "RULE-032": {
-    "rule_id": "RULE-032",
+  "RULE-033": {
+    "rule_id": "RULE-033",
     "content": "intent-engine \u2192 understand idea context and requirements",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -608,24 +628,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "65fa28e3",
-    "created_date": "2025-07-18T20:03:51.342575",
-    "last_updated": "2025-07-20T17:30:58.233935",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-033": {
-    "rule_id": "RULE-033",
-    "content": "idea-evaluator \u2192 assess feasibility and approach options",
-    "section": "\ud83e\udde0 The Research Engine Architecture",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "8501c1b3",
-    "created_date": "2025-07-18T20:03:51.342597",
-    "last_updated": "2025-07-20T17:30:58.233980",
+    "created_date": "2025-07-24T09:32:37.430388",
+    "last_updated": "2025-07-24T09:32:37.430393",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -633,15 +637,15 @@
   },
   "RULE-034": {
     "rule_id": "RULE-034",
-    "content": "r1-reasoning \u2192 deep analysis with WHY rationale",
+    "content": "idea-evaluator \u2192 assess feasibility and approach options",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "70a972de",
-    "created_date": "2025-07-18T20:03:51.342676",
-    "last_updated": "2025-07-20T17:30:58.234035",
+    "version_hash": "8501c1b3",
+    "created_date": "2025-07-24T09:32:37.430444",
+    "last_updated": "2025-07-24T09:32:37.430445",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -649,6 +653,22 @@
   },
   "RULE-035": {
     "rule_id": "RULE-035",
+    "content": "r1-reasoning \u2192 deep analysis with WHY rationale",
+    "section": "\ud83e\udde0 The Research Engine Architecture",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "70a972de",
+    "created_date": "2025-07-24T09:32:37.430679",
+    "last_updated": "2025-07-24T09:32:37.430681",
+    "tags": [],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-036": {
+    "rule_id": "RULE-036",
     "content": "memory-enhancement \u2192 recall similar ideas and patterns\n  \n  output: STRUCTURED_IDEA_BLUEPRINT with confidence scoring\n```",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u26a0\ufe0f",
@@ -656,8 +676,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "4c780ec8",
-    "created_date": "2025-07-18T20:03:51.342711",
-    "last_updated": "2025-07-20T17:30:58.234092",
+    "created_date": "2025-07-24T09:32:37.431122",
+    "last_updated": "2025-07-24T09:32:37.431124",
     "tags": [
       "#scoring"
     ],
@@ -665,8 +685,8 @@
       "research"
     ]
   },
-  "RULE-036": {
-    "rule_id": "RULE-036",
+  "RULE-037": {
+    "rule_id": "RULE-037",
     "content": "research-prp-integration \u2192 automated documentation discovery",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -674,31 +694,11 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "56e24114",
-    "created_date": "2025-07-18T20:03:51.342735",
-    "last_updated": "2025-07-20T17:30:58.234135",
+    "created_date": "2025-07-24T09:32:37.431178",
+    "last_updated": "2025-07-24T09:32:37.431180",
     "tags": [
-      "#docs",
-      "#research"
-    ],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-037": {
-    "rule_id": "RULE-037",
-    "content": "jina-api \u2192 scrape 30-100 pages of official documentation",
-    "section": "\ud83e\udde0 The Research Engine Architecture",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "cb420f6e",
-    "created_date": "2025-07-18T20:03:51.342784",
-    "last_updated": "2025-07-20T17:30:58.234182",
-    "tags": [
-      "#jina",
-      "#docs",
-      "#api"
+      "#research",
+      "#docs"
     ],
     "phase_relevance": [
       "research"
@@ -706,6 +706,26 @@
   },
   "RULE-038": {
     "rule_id": "RULE-038",
+    "content": "jina-api \u2192 scrape 30-100 pages of official documentation",
+    "section": "\ud83e\udde0 The Research Engine Architecture",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "cb420f6e",
+    "created_date": "2025-07-24T09:32:37.431223",
+    "last_updated": "2025-07-24T09:32:37.431224",
+    "tags": [
+      "#jina",
+      "#api",
+      "#docs"
+    ],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-039": {
+    "rule_id": "RULE-039",
     "content": "foundational-rag-agent \u2192 knowledge synthesis from multiple sources",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -713,16 +733,16 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "9fa43886",
-    "created_date": "2025-07-18T20:03:51.342887",
-    "last_updated": "2025-07-20T17:30:58.234224",
+    "created_date": "2025-07-24T09:32:37.431264",
+    "last_updated": "2025-07-24T09:32:37.431265",
     "tags": [],
     "phase_relevance": [
       "foundation",
       "research"
     ]
   },
-  "RULE-039": {
-    "rule_id": "RULE-039",
+  "RULE-040": {
+    "rule_id": "RULE-040",
     "content": "openrouter-integration \u2192 multi-model consensus building",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -730,24 +750,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "c7ef43e6",
-    "created_date": "2025-07-18T20:03:51.342934",
-    "last_updated": "2025-07-20T17:30:58.234262",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-040": {
-    "rule_id": "RULE-040",
-    "content": "github-analyzer \u2192 find existing implementations",
-    "section": "\ud83e\udde0 The Research Engine Architecture",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "4503d931",
-    "created_date": "2025-07-18T20:03:51.342969",
-    "last_updated": "2025-07-20T17:30:58.234298",
+    "created_date": "2025-07-24T09:32:37.431302",
+    "last_updated": "2025-07-24T09:32:37.431303",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -755,15 +759,15 @@
   },
   "RULE-041": {
     "rule_id": "RULE-041",
-    "content": "enhanced-repository-analyzer \u2192 understand code patterns\n  \n  parallel_learning:",
+    "content": "github-analyzer \u2192 find existing implementations",
     "section": "\ud83e\udde0 The Research Engine Architecture",
-    "alert_level": "\u26a0\ufe0f",
+    "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "5444cf92",
-    "created_date": "2025-07-18T20:03:51.343010",
-    "last_updated": "2025-07-20T17:30:58.234342",
+    "version_hash": "4503d931",
+    "created_date": "2025-07-24T09:32:37.431334",
+    "last_updated": "2025-07-24T09:32:37.431335",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -771,6 +775,22 @@
   },
   "RULE-042": {
     "rule_id": "RULE-042",
+    "content": "enhanced-repository-analyzer \u2192 understand code patterns\n  \n  parallel_learning:",
+    "section": "\ud83e\udde0 The Research Engine Architecture",
+    "alert_level": "\u26a0\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "5444cf92",
+    "created_date": "2025-07-24T09:32:37.431379",
+    "last_updated": "2025-07-24T09:32:37.431380",
+    "tags": [],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-043": {
+    "rule_id": "RULE-043",
     "content": "example-engine \u2192 find relevant patterns",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -778,8 +798,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "1ee1655c",
-    "created_date": "2025-07-18T20:03:51.343055",
-    "last_updated": "2025-07-20T17:30:58.234377",
+    "created_date": "2025-07-24T09:32:37.431414",
+    "last_updated": "2025-07-24T09:32:37.431415",
     "tags": [
       "#examples"
     ],
@@ -787,8 +807,8 @@
       "research"
     ]
   },
-  "RULE-043": {
-    "rule_id": "RULE-043",
+  "RULE-044": {
+    "rule_id": "RULE-044",
     "content": "prompt-recipes \u2192 apply proven research strategies",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -796,8 +816,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "96beedd5",
-    "created_date": "2025-07-18T20:03:51.343090",
-    "last_updated": "2025-07-20T17:30:58.234413",
+    "created_date": "2025-07-24T09:32:37.431478",
+    "last_updated": "2025-07-24T09:32:37.431479",
     "tags": [
       "#research"
     ],
@@ -805,8 +825,8 @@
       "research"
     ]
   },
-  "RULE-044": {
-    "rule_id": "RULE-044",
+  "RULE-045": {
+    "rule_id": "RULE-045",
     "content": "tech-stack-expert \u2192 architectural recommendations\n  \n  output: COMPREHENSIVE_KNOWLEDGE_BASE with validated insights\n```",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u26a0\ufe0f",
@@ -814,15 +834,15 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "3e1e5ccc",
-    "created_date": "2025-07-18T20:03:51.343127",
-    "last_updated": "2025-07-20T17:30:58.234460",
+    "created_date": "2025-07-24T09:32:37.431533",
+    "last_updated": "2025-07-24T09:32:37.431535",
     "tags": [],
     "phase_relevance": [
       "research"
     ]
   },
-  "RULE-045": {
-    "rule_id": "RULE-045",
+  "RULE-046": {
+    "rule_id": "RULE-046",
     "content": "trace-mapping \u2192 map decision pathways",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -830,28 +850,9 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "ed492e07",
-    "created_date": "2025-07-18T20:03:51.343161",
-    "last_updated": "2025-07-20T17:30:58.234496",
+    "created_date": "2025-07-24T09:32:37.431599",
+    "last_updated": "2025-07-24T09:32:37.431601",
     "tags": [
-      "#decision"
-    ],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-046": {
-    "rule_id": "RULE-046",
-    "content": "decision-neural \u2192 architectural implications",
-    "section": "\ud83e\udde0 The Research Engine Architecture",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "87fb3efd",
-    "created_date": "2025-07-18T20:03:51.343205",
-    "last_updated": "2025-07-20T17:30:58.234531",
-    "tags": [
-      "#neural",
       "#decision"
     ],
     "phase_relevance": [
@@ -860,6 +861,25 @@
   },
   "RULE-047": {
     "rule_id": "RULE-047",
+    "content": "decision-neural \u2192 architectural implications",
+    "section": "\ud83e\udde0 The Research Engine Architecture",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "87fb3efd",
+    "created_date": "2025-07-24T09:32:37.431647",
+    "last_updated": "2025-07-24T09:32:37.431648",
+    "tags": [
+      "#decision",
+      "#neural"
+    ],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-048": {
+    "rule_id": "RULE-048",
     "content": "r1-reasoning \u2192 step-by-step implementation plan",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -867,24 +887,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "63325a09",
-    "created_date": "2025-07-18T20:03:51.343245",
-    "last_updated": "2025-07-20T17:30:58.234567",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-048": {
-    "rule_id": "RULE-048",
-    "content": "smart-tool-selector \u2192 identify required tools\n  \n  planning_synthesis:",
-    "section": "\ud83e\udde0 The Research Engine Architecture",
-    "alert_level": "\u2757",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "fb105dbb",
-    "created_date": "2025-07-18T20:03:51.343281",
-    "last_updated": "2025-07-20T17:30:58.234604",
+    "created_date": "2025-07-24T09:32:37.431679",
+    "last_updated": "2025-07-24T09:32:37.431680",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -892,15 +896,15 @@
   },
   "RULE-049": {
     "rule_id": "RULE-049",
-    "content": "seamless-orchestrator \u2192 workflow design",
+    "content": "smart-tool-selector \u2192 identify required tools\n  \n  planning_synthesis:",
     "section": "\ud83e\udde0 The Research Engine Architecture",
-    "alert_level": "\u2139\ufe0f",
+    "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "d4288660",
-    "created_date": "2025-07-18T20:03:51.343319",
-    "last_updated": "2025-07-20T17:30:58.234639",
+    "version_hash": "fb105dbb",
+    "created_date": "2025-07-24T09:32:37.431711",
+    "last_updated": "2025-07-24T09:32:37.431712",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -908,15 +912,15 @@
   },
   "RULE-050": {
     "rule_id": "RULE-050",
-    "content": "prp-scaffold \u2192 project structure planning",
+    "content": "seamless-orchestrator \u2192 workflow design",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "1763bb24",
-    "created_date": "2025-07-18T20:03:51.343359",
-    "last_updated": "2025-07-20T17:30:58.234678",
+    "version_hash": "d4288660",
+    "created_date": "2025-07-24T09:32:37.431740",
+    "last_updated": "2025-07-24T09:32:37.431741",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -924,15 +928,15 @@
   },
   "RULE-051": {
     "rule_id": "RULE-051",
-    "content": "mcp-orchestrator \u2192 external service requirements\n  \n  output: EXECUTABLE_IMPLEMENTATION_PLAN with risk assessment\n```",
+    "content": "prp-scaffold \u2192 project structure planning",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "515e4b58",
-    "created_date": "2025-07-18T20:03:51.343394",
-    "last_updated": "2025-07-20T17:30:58.234730",
+    "version_hash": "1763bb24",
+    "created_date": "2025-07-24T09:32:37.431765",
+    "last_updated": "2025-07-24T09:32:37.431765",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -940,15 +944,15 @@
   },
   "RULE-052": {
     "rule_id": "RULE-052",
-    "content": "smart-tool-selector \u2192 optimal tool chain activation",
+    "content": "mcp-orchestrator \u2192 external service requirements\n  \n  output: EXECUTABLE_IMPLEMENTATION_PLAN with risk assessment\n```",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "0dc58225",
-    "created_date": "2025-07-18T20:03:51.343435",
-    "last_updated": "2025-07-20T17:30:58.234771",
+    "version_hash": "515e4b58",
+    "created_date": "2025-07-24T09:32:37.431795",
+    "last_updated": "2025-07-24T09:32:37.431796",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -956,15 +960,15 @@
   },
   "RULE-053": {
     "rule_id": "RULE-053",
-    "content": "mcp-orchestrator \u2192 multi-agent task distribution",
+    "content": "smart-tool-selector \u2192 optimal tool chain activation",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "315fc5b0",
-    "created_date": "2025-07-18T20:03:51.343480",
-    "last_updated": "2025-07-20T17:30:58.234808",
+    "version_hash": "0dc58225",
+    "created_date": "2025-07-24T09:32:37.431820",
+    "last_updated": "2025-07-24T09:32:37.431820",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -972,15 +976,15 @@
   },
   "RULE-054": {
     "rule_id": "RULE-054",
-    "content": "seamless-orchestrator \u2192 workflow automation",
+    "content": "mcp-orchestrator \u2192 multi-agent task distribution",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "de771d77",
-    "created_date": "2025-07-18T20:03:51.343523",
-    "last_updated": "2025-07-20T17:30:58.234844",
+    "version_hash": "315fc5b0",
+    "created_date": "2025-07-24T09:32:37.431880",
+    "last_updated": "2025-07-24T09:32:37.431881",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -988,15 +992,15 @@
   },
   "RULE-055": {
     "rule_id": "RULE-055",
-    "content": "prp-scaffold \u2192 project materialization\n  \n  continuous_validation:",
+    "content": "seamless-orchestrator \u2192 workflow automation",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "f388d5d9",
-    "created_date": "2025-07-18T20:03:51.343582",
-    "last_updated": "2025-07-20T17:30:58.234925",
+    "version_hash": "de771d77",
+    "created_date": "2025-07-24T09:32:37.431913",
+    "last_updated": "2025-07-24T09:32:37.431914",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1004,15 +1008,15 @@
   },
   "RULE-056": {
     "rule_id": "RULE-056",
-    "content": "score-tracker \u2192 quality metrics",
+    "content": "prp-scaffold \u2192 project materialization\n  \n  continuous_validation:",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "68db9ebf",
-    "created_date": "2025-07-18T20:03:51.343676",
-    "last_updated": "2025-07-20T17:30:58.234969",
+    "version_hash": "f388d5d9",
+    "created_date": "2025-07-24T09:32:37.431944",
+    "last_updated": "2025-07-24T09:32:37.431944",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1020,15 +1024,15 @@
   },
   "RULE-057": {
     "rule_id": "RULE-057",
-    "content": "unified-analytics \u2192 performance tracking",
+    "content": "score-tracker \u2192 quality metrics",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "51258bcb",
-    "created_date": "2025-07-18T20:03:51.343734",
-    "last_updated": "2025-07-20T17:30:58.235005",
+    "version_hash": "68db9ebf",
+    "created_date": "2025-07-24T09:32:37.431965",
+    "last_updated": "2025-07-24T09:32:37.431966",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1036,6 +1040,22 @@
   },
   "RULE-058": {
     "rule_id": "RULE-058",
+    "content": "unified-analytics \u2192 performance tracking",
+    "section": "\ud83e\udde0 The Research Engine Architecture",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "51258bcb",
+    "created_date": "2025-07-24T09:32:37.431996",
+    "last_updated": "2025-07-24T09:32:37.431997",
+    "tags": [],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-059": {
+    "rule_id": "RULE-059",
     "content": "memory-enhancement \u2192 pattern capture\n  \n  output: WORKING_IMPLEMENTATION with documentation\n```",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u26a0\ufe0f",
@@ -1043,8 +1063,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "11207e68",
-    "created_date": "2025-07-18T20:03:51.343814",
-    "last_updated": "2025-07-20T17:30:58.235050",
+    "created_date": "2025-07-24T09:32:37.432026",
+    "last_updated": "2025-07-24T09:32:37.432027",
     "tags": [
       "#docs"
     ],
@@ -1052,8 +1072,8 @@
       "research"
     ]
   },
-  "RULE-059": {
-    "rule_id": "RULE-059",
+  "RULE-060": {
+    "rule_id": "RULE-060",
     "content": "sop-generator \u2192 capture successful patterns",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -1061,15 +1081,15 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "5d324562",
-    "created_date": "2025-07-18T20:03:51.343853",
-    "last_updated": "2025-07-20T17:30:58.235094",
+    "created_date": "2025-07-24T09:32:37.432050",
+    "last_updated": "2025-07-24T09:32:37.432050",
     "tags": [],
     "phase_relevance": [
       "research"
     ]
   },
-  "RULE-060": {
-    "rule_id": "RULE-060",
+  "RULE-061": {
+    "rule_id": "RULE-061",
     "content": "example-engine \u2192 store reusable components",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -1077,8 +1097,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "6cef8c11",
-    "created_date": "2025-07-18T20:03:51.343895",
-    "last_updated": "2025-07-20T17:30:58.235131",
+    "created_date": "2025-07-24T09:32:37.432072",
+    "last_updated": "2025-07-24T09:32:37.432072",
     "tags": [
       "#examples"
     ],
@@ -1086,8 +1106,8 @@
       "research"
     ]
   },
-  "RULE-061": {
-    "rule_id": "RULE-061",
+  "RULE-062": {
+    "rule_id": "RULE-062",
     "content": "tag-taxonomy \u2192 evolve concept organization",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -1095,24 +1115,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "83ea15b1",
-    "created_date": "2025-07-18T20:03:51.344015",
-    "last_updated": "2025-07-20T17:30:58.235168",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-062": {
-    "rule_id": "RULE-062",
-    "content": "supabase-integration \u2192 persist learnings\n  \n  innovation_cycle:",
-    "section": "\ud83e\udde0 The Research Engine Architecture",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "f04a027f",
-    "created_date": "2025-07-18T20:03:51.344075",
-    "last_updated": "2025-07-20T17:30:58.235210",
+    "created_date": "2025-07-24T09:32:37.432093",
+    "last_updated": "2025-07-24T09:32:37.432093",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1120,15 +1124,15 @@
   },
   "RULE-063": {
     "rule_id": "RULE-063",
-    "content": "cross-folder-analytics \u2192 identify improvement opportunities",
+    "content": "supabase-integration \u2192 persist learnings\n  \n  innovation_cycle:",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "5c587340",
-    "created_date": "2025-07-18T20:03:51.344123",
-    "last_updated": "2025-07-20T17:30:58.235251",
+    "version_hash": "f04a027f",
+    "created_date": "2025-07-24T09:32:37.432117",
+    "last_updated": "2025-07-24T09:32:37.432118",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1136,15 +1140,15 @@
   },
   "RULE-064": {
     "rule_id": "RULE-064",
-    "content": "memory-enhancement \u2192 strengthen pattern recognition",
+    "content": "cross-folder-analytics \u2192 identify improvement opportunities",
     "section": "\ud83e\udde0 The Research Engine Architecture",
-    "alert_level": "\u26a0\ufe0f",
+    "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "c49fa09d",
-    "created_date": "2025-07-18T20:03:51.344216",
-    "last_updated": "2025-07-20T17:30:58.235289",
+    "version_hash": "5c587340",
+    "created_date": "2025-07-24T09:32:37.432148",
+    "last_updated": "2025-07-24T09:32:37.432149",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1152,6 +1156,22 @@
   },
   "RULE-065": {
     "rule_id": "RULE-065",
+    "content": "memory-enhancement \u2192 strengthen pattern recognition",
+    "section": "\ud83e\udde0 The Research Engine Architecture",
+    "alert_level": "\u26a0\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "c49fa09d",
+    "created_date": "2025-07-24T09:32:37.432178",
+    "last_updated": "2025-07-24T09:32:37.432179",
+    "tags": [],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-066": {
+    "rule_id": "RULE-066",
     "content": "idea-evaluator \u2192 generate enhancement ideas\n  \n  output: EVOLVED_CAPABILITIES for future research\n```",
     "section": "\ud83e\udde0 The Research Engine Architecture",
     "alert_level": "\u26a0\ufe0f",
@@ -1159,28 +1179,9 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "3a9892f9",
-    "created_date": "2025-07-18T20:03:51.344253",
-    "last_updated": "2025-07-20T17:30:58.235340",
+    "created_date": "2025-07-24T09:32:37.432209",
+    "last_updated": "2025-07-24T09:32:37.432210",
     "tags": [
-      "#research"
-    ],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-066": {
-    "rule_id": "RULE-066",
-    "content": "*ALL modules work together** - not as isolated tools but as a coordinated research organism:",
-    "section": "\ud83d\udd27 Core Research Engine Principles",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "2fe6de67",
-    "created_date": "2025-07-18T20:03:51.344311",
-    "last_updated": "2025-07-20T17:30:58.235606",
-    "tags": [
-      "#module",
       "#research"
     ],
     "phase_relevance": [
@@ -1189,17 +1190,18 @@
   },
   "RULE-067": {
     "rule_id": "RULE-067",
-    "content": "Research findings \u2192 enhance reasoning analysis",
+    "content": "*ALL modules work together** - not as isolated tools but as a coordinated research organism:",
     "section": "\ud83d\udd27 Core Research Engine Principles",
-    "alert_level": "\u26a0\ufe0f",
+    "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "5abb4bf0",
-    "created_date": "2025-07-18T20:03:51.344342",
-    "last_updated": "2025-07-20T17:30:58.235657",
+    "version_hash": "2fe6de67",
+    "created_date": "2025-07-24T09:32:37.432401",
+    "last_updated": "2025-07-24T09:32:37.432402",
     "tags": [
-      "#research"
+      "#research",
+      "#module"
     ],
     "phase_relevance": [
       "research"
@@ -1207,6 +1209,24 @@
   },
   "RULE-068": {
     "rule_id": "RULE-068",
+    "content": "Research findings \u2192 enhance reasoning analysis",
+    "section": "\ud83d\udd27 Core Research Engine Principles",
+    "alert_level": "\u26a0\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "5abb4bf0",
+    "created_date": "2025-07-24T09:32:37.432433",
+    "last_updated": "2025-07-24T09:32:37.432433",
+    "tags": [
+      "#research"
+    ],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-069": {
+    "rule_id": "RULE-069",
     "content": "Reasoning insights \u2192 guide tool selection",
     "section": "\ud83d\udd27 Core Research Engine Principles",
     "alert_level": "\u2139\ufe0f",
@@ -1214,15 +1234,15 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "17a6ca66",
-    "created_date": "2025-07-18T20:03:51.344421",
-    "last_updated": "2025-07-20T17:30:58.235698",
+    "created_date": "2025-07-24T09:32:37.432460",
+    "last_updated": "2025-07-24T09:32:37.432461",
     "tags": [],
     "phase_relevance": [
       "research"
     ]
   },
-  "RULE-069": {
-    "rule_id": "RULE-069",
+  "RULE-070": {
+    "rule_id": "RULE-070",
     "content": "Tool results \u2192 inform architecture decisions",
     "section": "\ud83d\udd27 Core Research Engine Principles",
     "alert_level": "\u2139\ufe0f",
@@ -1230,8 +1250,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "0cf2173c",
-    "created_date": "2025-07-18T20:03:51.344468",
-    "last_updated": "2025-07-20T17:30:58.235736",
+    "created_date": "2025-07-24T09:32:37.432495",
+    "last_updated": "2025-07-24T09:32:37.432496",
     "tags": [
       "#decision"
     ],
@@ -1239,8 +1259,8 @@
       "research"
     ]
   },
-  "RULE-070": {
-    "rule_id": "RULE-070",
+  "RULE-071": {
+    "rule_id": "RULE-071",
     "content": "Architecture choices \u2192 update learning patterns",
     "section": "\ud83d\udd27 Core Research Engine Principles",
     "alert_level": "\u2139\ufe0f",
@@ -1248,15 +1268,15 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "19b9c8eb",
-    "created_date": "2025-07-18T20:03:51.344509",
-    "last_updated": "2025-07-20T17:30:58.235774",
+    "created_date": "2025-07-24T09:32:37.432525",
+    "last_updated": "2025-07-24T09:32:37.432526",
     "tags": [],
     "phase_relevance": [
       "research"
     ]
   },
-  "RULE-071": {
-    "rule_id": "RULE-071",
+  "RULE-072": {
+    "rule_id": "RULE-072",
     "content": "Learning patterns \u2192 improve future research\n```",
     "section": "\ud83d\udd27 Core Research Engine Principles",
     "alert_level": "\u2139\ufe0f",
@@ -1264,31 +1284,10 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "3ad90631",
-    "created_date": "2025-07-18T20:03:51.344551",
-    "last_updated": "2025-07-20T17:30:58.235811",
+    "created_date": "2025-07-24T09:32:37.432727",
+    "last_updated": "2025-07-24T09:32:37.432730",
     "tags": [
       "#research"
-    ],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-072": {
-    "rule_id": "RULE-072",
-    "content": "**Leave no stone unturned**: 30-100 pages of documentation per research topic via Jina API",
-    "section": "\ud83d\udd27 Core Research Engine Principles",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "e0bea0f7",
-    "created_date": "2025-07-18T20:03:51.344593",
-    "last_updated": "2025-07-20T17:30:58.235852",
-    "tags": [
-      "#jina",
-      "#docs",
-      "#research",
-      "#api"
     ],
     "phase_relevance": [
       "research"
@@ -1296,6 +1295,27 @@
   },
   "RULE-073": {
     "rule_id": "RULE-073",
+    "content": "**Leave no stone unturned**: 30-100 pages of documentation per research topic via Jina API",
+    "section": "\ud83d\udd27 Core Research Engine Principles",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "e0bea0f7",
+    "created_date": "2025-07-24T09:32:37.432780",
+    "last_updated": "2025-07-24T09:32:37.432781",
+    "tags": [
+      "#jina",
+      "#research",
+      "#api",
+      "#docs"
+    ],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-074": {
+    "rule_id": "RULE-074",
     "content": "**Multi-source validation**: Cross-reference findings across sources",
     "section": "\ud83d\udd27 Core Research Engine Principles",
     "alert_level": "\u2139\ufe0f",
@@ -1303,24 +1323,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "460d12a1",
-    "created_date": "2025-07-18T20:03:51.344657",
-    "last_updated": "2025-07-20T17:30:58.236083",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-074": {
-    "rule_id": "RULE-074",
-    "content": "**Pattern recognition**: Identify connections others miss",
-    "section": "\ud83d\udd27 Core Research Engine Principles",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "462fee68",
-    "created_date": "2025-07-18T20:03:51.344703",
-    "last_updated": "2025-07-20T17:30:58.236130",
+    "created_date": "2025-07-24T09:32:37.432822",
+    "last_updated": "2025-07-24T09:32:37.432823",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1328,15 +1332,15 @@
   },
   "RULE-075": {
     "rule_id": "RULE-075",
-    "content": "**Quality over quantity**: 95% accuracy threshold for all findings",
+    "content": "**Pattern recognition**: Identify connections others miss",
     "section": "\ud83d\udd27 Core Research Engine Principles",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "0d760f41",
-    "created_date": "2025-07-18T20:03:51.344765",
-    "last_updated": "2025-07-20T17:30:58.236166",
+    "version_hash": "462fee68",
+    "created_date": "2025-07-24T09:32:37.432852",
+    "last_updated": "2025-07-24T09:32:37.432853",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1344,15 +1348,15 @@
   },
   "RULE-076": {
     "rule_id": "RULE-076",
-    "content": "**Cross-domain insights**: Connect ideas from disparate fields",
+    "content": "**Quality over quantity**: 95% accuracy threshold for all findings",
     "section": "\ud83d\udd27 Core Research Engine Principles",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "bbad7496",
-    "created_date": "2025-07-18T20:03:51.344805",
-    "last_updated": "2025-07-20T17:30:58.236210",
+    "version_hash": "0d760f41",
+    "created_date": "2025-07-24T09:32:37.432881",
+    "last_updated": "2025-07-24T09:32:37.432882",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1360,15 +1364,15 @@
   },
   "RULE-077": {
     "rule_id": "RULE-077",
-    "content": "**Reasoning chains**: O1-style step-by-step analysis with evidence",
+    "content": "**Cross-domain insights**: Connect ideas from disparate fields",
     "section": "\ud83d\udd27 Core Research Engine Principles",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "83d1a5c9",
-    "created_date": "2025-07-18T20:03:51.344844",
-    "last_updated": "2025-07-20T17:30:58.236250",
+    "version_hash": "bbad7496",
+    "created_date": "2025-07-24T09:32:37.432911",
+    "last_updated": "2025-07-24T09:32:37.432912",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1376,6 +1380,22 @@
   },
   "RULE-078": {
     "rule_id": "RULE-078",
+    "content": "**Reasoning chains**: O1-style step-by-step analysis with evidence",
+    "section": "\ud83d\udd27 Core Research Engine Principles",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "83d1a5c9",
+    "created_date": "2025-07-24T09:32:37.432941",
+    "last_updated": "2025-07-24T09:32:37.432942",
+    "tags": [],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-079": {
+    "rule_id": "RULE-079",
     "content": "**Confidence scoring**: 70-95% range with clear rationale",
     "section": "\ud83d\udd27 Core Research Engine Principles",
     "alert_level": "\u2139\ufe0f",
@@ -1383,8 +1403,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "800ef166",
-    "created_date": "2025-07-18T20:03:51.344887",
-    "last_updated": "2025-07-20T17:30:58.236291",
+    "created_date": "2025-07-24T09:32:37.432969",
+    "last_updated": "2025-07-24T09:32:37.432969",
     "tags": [
       "#scoring"
     ],
@@ -1392,8 +1412,8 @@
       "research"
     ]
   },
-  "RULE-079": {
-    "rule_id": "RULE-079",
+  "RULE-080": {
+    "rule_id": "RULE-080",
     "content": "**Alternative perspectives**: Always consider multiple approaches",
     "section": "\ud83d\udd27 Core Research Engine Principles",
     "alert_level": "\u2757",
@@ -1401,24 +1421,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "0ac1cedf",
-    "created_date": "2025-07-18T20:03:51.344917",
-    "last_updated": "2025-07-20T17:30:58.236323",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-080": {
-    "rule_id": "RULE-080",
-    "content": "**Tool mastery**: Select optimal tools for each task",
-    "section": "\ud83d\udd27 Core Research Engine Principles",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "62a52cf8",
-    "created_date": "2025-07-18T20:03:51.344968",
-    "last_updated": "2025-07-20T17:30:58.236357",
+    "created_date": "2025-07-24T09:32:37.432993",
+    "last_updated": "2025-07-24T09:32:37.432994",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1426,15 +1430,15 @@
   },
   "RULE-081": {
     "rule_id": "RULE-081",
-    "content": "**Parallel processing**: Maximize efficiency through coordination",
+    "content": "**Tool mastery**: Select optimal tools for each task",
     "section": "\ud83d\udd27 Core Research Engine Principles",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "71ba6125",
-    "created_date": "2025-07-18T20:03:51.345049",
-    "last_updated": "2025-07-20T17:30:58.236411",
+    "version_hash": "62a52cf8",
+    "created_date": "2025-07-24T09:32:37.433021",
+    "last_updated": "2025-07-24T09:32:37.433021",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1442,6 +1446,22 @@
   },
   "RULE-082": {
     "rule_id": "RULE-082",
+    "content": "**Parallel processing**: Maximize efficiency through coordination",
+    "section": "\ud83d\udd27 Core Research Engine Principles",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "71ba6125",
+    "created_date": "2025-07-24T09:32:37.433049",
+    "last_updated": "2025-07-24T09:32:37.433050",
+    "tags": [],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-083": {
+    "rule_id": "RULE-083",
     "content": "**Continuous validation**: Test and verify at every step",
     "section": "\ud83d\udd27 Core Research Engine Principles",
     "alert_level": "\u2139\ufe0f",
@@ -1449,8 +1469,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "b5a55d6d",
-    "created_date": "2025-07-18T20:03:51.345090",
-    "last_updated": "2025-07-20T17:30:58.236452",
+    "created_date": "2025-07-24T09:32:37.433083",
+    "last_updated": "2025-07-24T09:32:37.433084",
     "tags": [
       "#testing"
     ],
@@ -1458,8 +1478,8 @@
       "research"
     ]
   },
-  "RULE-083": {
-    "rule_id": "RULE-083",
+  "RULE-084": {
+    "rule_id": "RULE-084",
     "content": "**Learning integration**: Every execution improves the system",
     "section": "\ud83d\udd27 Core Research Engine Principles",
     "alert_level": "\u2139\ufe0f",
@@ -1467,15 +1487,15 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "5850cb51",
-    "created_date": "2025-07-18T20:03:51.345155",
-    "last_updated": "2025-07-20T17:30:58.236488",
+    "created_date": "2025-07-24T09:32:37.433112",
+    "last_updated": "2025-07-24T09:32:37.433112",
     "tags": [],
     "phase_relevance": [
       "research"
     ]
   },
-  "RULE-084": {
-    "rule_id": "RULE-084",
+  "RULE-085": {
+    "rule_id": "RULE-085",
     "content": "Always scrape 30-100 pages total** using Jina API for comprehensive research\n- **Put successful Jina scrapes** in research/ with tech-named directories and .md/.txt files\n- **Stick to OFFICIAL DOCUMENTATION PAGES ONLY - No outdated tutorials",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2757",
@@ -1483,20 +1503,20 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "ee77db8e",
-    "created_date": "2025-07-18T20:03:51.345220",
-    "last_updated": "2025-07-20T17:30:58.236555",
+    "created_date": "2025-07-24T09:32:37.433164",
+    "last_updated": "2025-07-24T09:32:37.433165",
     "tags": [
       "#jina",
-      "#docs",
       "#research",
-      "#api"
+      "#api",
+      "#docs"
     ],
     "phase_relevance": [
       "research"
     ]
   },
-  "RULE-085": {
-    "rule_id": "RULE-085",
+  "RULE-086": {
+    "rule_id": "RULE-086",
     "content": "For maximum efficiency - Invoke multiple tools simultaneously for independent operations",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1504,15 +1524,15 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "96064aea",
-    "created_date": "2025-07-18T20:03:51.345295",
-    "last_updated": "2025-07-20T17:30:58.236599",
+    "created_date": "2025-07-24T09:32:37.433213",
+    "last_updated": "2025-07-24T09:32:37.433214",
     "tags": [],
     "phase_relevance": [
       "research"
     ]
   },
-  "RULE-086": {
-    "rule_id": "RULE-086",
+  "RULE-087": {
+    "rule_id": "RULE-087",
     "content": "Take user's tech specifications as sacred truth - Research exact model names, API versions specified",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1520,8 +1540,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "07fa97f9",
-    "created_date": "2025-07-18T20:03:51.345365",
-    "last_updated": "2025-07-20T17:30:58.236640",
+    "created_date": "2025-07-24T09:32:37.433257",
+    "last_updated": "2025-07-24T09:32:37.433259",
     "tags": [
       "#research",
       "#api"
@@ -1530,8 +1550,8 @@
       "research"
     ]
   },
-  "RULE-087": {
-    "rule_id": "RULE-087",
+  "RULE-088": {
+    "rule_id": "RULE-088",
     "content": "Hybrid Architecture**: Single source of truth with organized symlink access\n- **Dual Quality System**: General research \u22650.90, Project research \u22650.75\n- **Multi-Agent Intelligence**: GeneralResearcher + ProjectResearcher with auto-promotion\n- **Semantic Search**: OpenRouter embeddings with keyword fallback\n- **Docker + MCP Integration**: Containerized research delegation\n\n### The Sacred Research Commandments\n1. **Research First, Always**: Never assume - research everything thoroughly\n2. **Documentation is Truth**: Fresh documentation overrides all assumptions\n3. **Jina Scraping Excellence**: Always scrape 30-100 pages with Jina API for comprehensive research\n4. **Synthesize Everything**: Connect findings across all sources and modules\n5. **Validate Ruthlessly**: 95% confidence or iterate until achieved\n6. **Learn Continuously**: Every task must improve the system\n\n### Agent Design Philosophy\n- **Agents as intelligent human beings - Give them decision making, detailed Jina research capabilities",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2757",
@@ -1539,24 +1559,24 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "490d16c4",
-    "created_date": "2025-07-18T20:03:51.345408",
-    "last_updated": "2025-07-20T17:30:58.236777",
+    "created_date": "2025-07-24T09:32:37.433435",
+    "last_updated": "2025-07-24T09:32:37.433437",
     "tags": [
-      "#docs",
-      "#docker",
-      "#research",
-      "#api",
       "#jina",
+      "#docker",
+      "#api",
       "#module",
-      "#decision"
+      "#decision",
+      "#research",
+      "#docs"
     ],
     "phase_relevance": [
-      "research",
-      "intelligence"
+      "intelligence",
+      "research"
     ]
   },
-  "RULE-088": {
-    "rule_id": "RULE-088",
+  "RULE-089": {
+    "rule_id": "RULE-089",
     "content": "Never use programmatic solutions - Use reasoning and AI decision making for all problems",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2757",
@@ -1564,8 +1584,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "e4307994",
-    "created_date": "2025-07-18T20:03:51.345447",
-    "last_updated": "2025-07-20T17:30:58.236816",
+    "created_date": "2025-07-24T09:32:37.433472",
+    "last_updated": "2025-07-24T09:32:37.433473",
     "tags": [
       "#decision"
     ],
@@ -1573,8 +1593,8 @@
       "research"
     ]
   },
-  "RULE-089": {
-    "rule_id": "RULE-089",
+  "RULE-090": {
+    "rule_id": "RULE-090",
     "content": "Every agent needs 5+ prompts** in agentic workflow to create unique content\n- **Context continuity - Each agent should have context of previous iterations",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u26a0\ufe0f",
@@ -1582,15 +1602,15 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "b7c7771a",
-    "created_date": "2025-07-18T20:03:51.345484",
-    "last_updated": "2025-07-20T17:30:58.236864",
+    "created_date": "2025-07-24T09:32:37.433510",
+    "last_updated": "2025-07-24T09:32:37.433511",
     "tags": [],
     "phase_relevance": [
       "research"
     ]
   },
-  "RULE-090": {
-    "rule_id": "RULE-090",
+  "RULE-091": {
+    "rule_id": "RULE-091",
     "content": "Dynamic prompts - Never hardcode examples, make everything dynamic/contextual",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2757",
@@ -1598,8 +1618,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "af9170a6",
-    "created_date": "2025-07-18T20:03:51.345518",
-    "last_updated": "2025-07-20T17:30:58.236909",
+    "created_date": "2025-07-24T09:32:37.433559",
+    "last_updated": "2025-07-24T09:32:37.433560",
     "tags": [
       "#examples"
     ],
@@ -1607,8 +1627,8 @@
       "research"
     ]
   },
-  "RULE-091": {
-    "rule_id": "RULE-091",
+  "RULE-092": {
+    "rule_id": "RULE-092",
     "content": "Research First, Always**: Never assume - research everything thoroughly\n2. **Documentation is Truth**: Fresh documentation overrides all assumptions\n3. **Jina Scraping Excellence**: Always scrape 30-100 pages with Jina API for comprehensive research\n4. **Synthesize Everything**: Connect findings across all sources and modules\n5. **Validate Ruthlessly**: 95% confidence or iterate until achieved\n6. **Learn Continuously**: Every task must improve the system\n\n### Agent Design Philosophy\n- **Agents as intelligent human beings - Give them decision making, detailed Jina research capabilities\n- **Never use programmatic solutions** - Use reasoning and AI decision making for all problems\n- **Every agent needs 5+ prompts** in agentic workflow to create unique content\n- **Context continuity** - Each agent should have context of previous iterations\n- **Dynamic prompts** - Never hardcode examples, make everything dynamic/contextual",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2757",
@@ -1616,36 +1636,16 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "fe959578",
-    "created_date": "2025-07-18T20:03:51.345557",
-    "last_updated": "2025-07-20T17:30:58.237074",
+    "created_date": "2025-07-24T09:32:37.433676",
+    "last_updated": "2025-07-24T09:32:37.433677",
     "tags": [
-      "#docs",
-      "#examples",
-      "#research",
+      "#jina",
       "#api",
-      "#jina",
       "#module",
-      "#decision"
-    ],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-092": {
-    "rule_id": "RULE-092",
-    "content": "**Always scrape 30-100 pages total** using Jina API for comprehensive research",
-    "section": "\ud83d\udd2c Research & Documentation Protocols",
-    "alert_level": "\u2757",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "7a7fdc05",
-    "created_date": "2025-07-18T20:03:51.345602",
-    "last_updated": "2025-07-20T17:30:58.237126",
-    "tags": [
-      "#jina",
+      "#decision",
       "#research",
-      "#api"
+      "#examples",
+      "#docs"
     ],
     "phase_relevance": [
       "research"
@@ -1653,6 +1653,26 @@
   },
   "RULE-093": {
     "rule_id": "RULE-093",
+    "content": "**Always scrape 30-100 pages total** using Jina API for comprehensive research",
+    "section": "\ud83d\udd2c Research & Documentation Protocols",
+    "alert_level": "\u2757",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "7a7fdc05",
+    "created_date": "2025-07-24T09:32:37.433711",
+    "last_updated": "2025-07-24T09:32:37.433712",
+    "tags": [
+      "#jina",
+      "#research",
+      "#api"
+    ],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-094": {
+    "rule_id": "RULE-094",
     "content": "**Put successful Jina scrapes** in research/ with tech-named directories and .md/.txt files",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1660,8 +1680,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "db4da5a2",
-    "created_date": "2025-07-18T20:03:51.345671",
-    "last_updated": "2025-07-20T17:30:58.237165",
+    "created_date": "2025-07-24T09:32:37.433746",
+    "last_updated": "2025-07-24T09:32:37.433747",
     "tags": [
       "#jina",
       "#research"
@@ -1670,8 +1690,8 @@
       "research"
     ]
   },
-  "RULE-094": {
-    "rule_id": "RULE-094",
+  "RULE-095": {
+    "rule_id": "RULE-095",
     "content": "**Stick to OFFICIAL DOCUMENTATION PAGES ONLY** - No outdated tutorials",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1679,8 +1699,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "cf2c660f",
-    "created_date": "2025-07-18T20:03:51.345722",
-    "last_updated": "2025-07-20T17:30:58.237200",
+    "created_date": "2025-07-24T09:32:37.433778",
+    "last_updated": "2025-07-24T09:32:37.433778",
     "tags": [
       "#docs"
     ],
@@ -1688,8 +1708,8 @@
       "research"
     ]
   },
-  "RULE-095": {
-    "rule_id": "RULE-095",
+  "RULE-096": {
+    "rule_id": "RULE-096",
     "content": "**For maximum efficiency** - Invoke multiple tools simultaneously for independent operations",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1697,15 +1717,15 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "43bd79ba",
-    "created_date": "2025-07-18T20:03:51.345758",
-    "last_updated": "2025-07-20T17:30:58.237237",
+    "created_date": "2025-07-24T09:32:37.433810",
+    "last_updated": "2025-07-24T09:32:37.433811",
     "tags": [],
     "phase_relevance": [
       "research"
     ]
   },
-  "RULE-096": {
-    "rule_id": "RULE-096",
+  "RULE-097": {
+    "rule_id": "RULE-097",
     "content": "**Take user's tech specifications as sacred truth** - Research exact model names, API versions specified",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1713,8 +1733,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "07e0d062",
-    "created_date": "2025-07-18T20:03:51.345791",
-    "last_updated": "2025-07-20T17:30:58.237275",
+    "created_date": "2025-07-24T09:32:37.433844",
+    "last_updated": "2025-07-24T09:32:37.433845",
     "tags": [
       "#research",
       "#api"
@@ -1723,8 +1743,8 @@
       "research"
     ]
   },
-  "RULE-097": {
-    "rule_id": "RULE-097",
+  "RULE-098": {
+    "rule_id": "RULE-098",
     "content": "minimum_pages: 30",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1732,24 +1752,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "2b79bc3d",
-    "created_date": "2025-07-18T20:03:51.345829",
-    "last_updated": "2025-07-20T17:30:58.237305",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-098": {
-    "rule_id": "RULE-098",
-    "content": "maximum_pages: 100",
-    "section": "\ud83d\udd2c Research & Documentation Protocols",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "b839acc7",
-    "created_date": "2025-07-18T20:03:51.345874",
-    "last_updated": "2025-07-20T17:30:58.237331",
+    "created_date": "2025-07-24T09:32:37.433870",
+    "last_updated": "2025-07-24T09:32:37.433871",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1757,6 +1761,22 @@
   },
   "RULE-099": {
     "rule_id": "RULE-099",
+    "content": "maximum_pages: 100",
+    "section": "\ud83d\udd2c Research & Documentation Protocols",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "b839acc7",
+    "created_date": "2025-07-24T09:32:37.433894",
+    "last_updated": "2025-07-24T09:32:37.433894",
+    "tags": [],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-100": {
+    "rule_id": "RULE-100",
     "content": "target_content: \"official documentation only\"",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1764,8 +1784,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "58621458",
-    "created_date": "2025-07-18T20:03:51.345929",
-    "last_updated": "2025-07-20T17:30:58.237361",
+    "created_date": "2025-07-24T09:32:37.433971",
+    "last_updated": "2025-07-24T09:32:37.433973",
     "tags": [
       "#docs"
     ],
@@ -1773,8 +1793,8 @@
       "research"
     ]
   },
-  "RULE-100": {
-    "rule_id": "RULE-100",
+  "RULE-101": {
+    "rule_id": "RULE-101",
     "content": "storage_format: \"markdown with metadata\"\n    \n  quality_validation:",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1782,24 +1802,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "284ac72c",
-    "created_date": "2025-07-18T20:03:51.345966",
-    "last_updated": "2025-07-20T17:30:58.237395",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-101": {
-    "rule_id": "RULE-101",
-    "content": "verify_official_source: true",
-    "section": "\ud83d\udd2c Research & Documentation Protocols",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "7d8f3482",
-    "created_date": "2025-07-18T20:03:51.346015",
-    "last_updated": "2025-07-20T17:30:58.237425",
+    "created_date": "2025-07-24T09:32:37.434016",
+    "last_updated": "2025-07-24T09:32:37.434017",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1807,15 +1811,15 @@
   },
   "RULE-102": {
     "rule_id": "RULE-102",
-    "content": "check_content_relevance: 95%",
+    "content": "verify_official_source: true",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "80fea2f3",
-    "created_date": "2025-07-18T20:03:51.346554",
-    "last_updated": "2025-07-20T17:30:58.237453",
+    "version_hash": "7d8f3482",
+    "created_date": "2025-07-24T09:32:37.434043",
+    "last_updated": "2025-07-24T09:32:37.434044",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1823,15 +1827,15 @@
   },
   "RULE-103": {
     "rule_id": "RULE-103",
-    "content": "retry_failed_scrapes: true",
+    "content": "check_content_relevance: 95%",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "848fb598",
-    "created_date": "2025-07-18T20:03:51.346606",
-    "last_updated": "2025-07-20T17:30:58.237481",
+    "version_hash": "80fea2f3",
+    "created_date": "2025-07-24T09:32:37.434068",
+    "last_updated": "2025-07-24T09:32:37.434069",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1839,15 +1843,15 @@
   },
   "RULE-104": {
     "rule_id": "RULE-104",
-    "content": "organize_by_topic: true\n```",
+    "content": "retry_failed_scrapes: true",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "343656a1",
-    "created_date": "2025-07-18T20:03:51.346699",
-    "last_updated": "2025-07-20T17:30:58.237510",
+    "version_hash": "848fb598",
+    "created_date": "2025-07-24T09:32:37.434093",
+    "last_updated": "2025-07-24T09:32:37.434094",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1855,15 +1859,15 @@
   },
   "RULE-105": {
     "rule_id": "RULE-105",
-    "content": "**Hybrid Architecture**: Single source of truth with organized symlink access",
+    "content": "organize_by_topic: true\n```",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "f91695dc",
-    "created_date": "2025-07-18T20:03:51.346759",
-    "last_updated": "2025-07-20T17:30:58.237546",
+    "version_hash": "343656a1",
+    "created_date": "2025-07-24T09:32:37.434118",
+    "last_updated": "2025-07-24T09:32:37.434119",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -1871,6 +1875,22 @@
   },
   "RULE-106": {
     "rule_id": "RULE-106",
+    "content": "**Hybrid Architecture**: Single source of truth with organized symlink access",
+    "section": "\ud83d\udd2c Research & Documentation Protocols",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "f91695dc",
+    "created_date": "2025-07-24T09:32:37.434151",
+    "last_updated": "2025-07-24T09:32:37.434152",
+    "tags": [],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-107": {
+    "rule_id": "RULE-107",
     "content": "**Dual Quality System**: General research \u22650.90, Project research \u22650.75",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1878,8 +1898,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "cd998d4c",
-    "created_date": "2025-07-18T20:03:51.346797",
-    "last_updated": "2025-07-20T17:30:58.237586",
+    "created_date": "2025-07-24T09:32:37.434190",
+    "last_updated": "2025-07-24T09:32:37.434191",
     "tags": [
       "#research"
     ],
@@ -1887,8 +1907,8 @@
       "research"
     ]
   },
-  "RULE-107": {
-    "rule_id": "RULE-107",
+  "RULE-108": {
+    "rule_id": "RULE-108",
     "content": "**Multi-Agent Intelligence**: GeneralResearcher + ProjectResearcher with auto-promotion",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1896,18 +1916,18 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "9c3ced36",
-    "created_date": "2025-07-18T20:03:51.346833",
-    "last_updated": "2025-07-20T17:30:58.237622",
+    "created_date": "2025-07-24T09:32:37.434227",
+    "last_updated": "2025-07-24T09:32:37.434227",
     "tags": [
       "#research"
     ],
     "phase_relevance": [
-      "research",
-      "intelligence"
+      "intelligence",
+      "research"
     ]
   },
-  "RULE-108": {
-    "rule_id": "RULE-108",
+  "RULE-109": {
+    "rule_id": "RULE-109",
     "content": "**Semantic Search**: OpenRouter embeddings with keyword fallback",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1915,15 +1935,15 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "c4aee67c",
-    "created_date": "2025-07-18T20:03:51.346871",
-    "last_updated": "2025-07-20T17:30:58.237655",
+    "created_date": "2025-07-24T09:32:37.434258",
+    "last_updated": "2025-07-24T09:32:37.434259",
     "tags": [],
     "phase_relevance": [
       "research"
     ]
   },
-  "RULE-109": {
-    "rule_id": "RULE-109",
+  "RULE-110": {
+    "rule_id": "RULE-110",
     "content": "**Docker + MCP Integration**: Containerized research delegation",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1931,8 +1951,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "30ea3b4b",
-    "created_date": "2025-07-18T20:03:51.346918",
-    "last_updated": "2025-07-20T17:30:58.237688",
+    "created_date": "2025-07-24T09:32:37.434298",
+    "last_updated": "2025-07-24T09:32:37.434299",
     "tags": [
       "#docker",
       "#research"
@@ -1941,8 +1961,8 @@
       "research"
     ]
   },
-  "RULE-110": {
-    "rule_id": "RULE-110",
+  "RULE-111": {
+    "rule_id": "RULE-111",
     "content": "**Agents as intelligent human beings** - Give them decision making, detailed Jina research capabilities",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1950,8 +1970,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "28ef9f3f",
-    "created_date": "2025-07-18T20:03:51.347002",
-    "last_updated": "2025-07-20T17:30:58.237734",
+    "created_date": "2025-07-24T09:32:37.434340",
+    "last_updated": "2025-07-24T09:32:37.434341",
     "tags": [
       "#jina",
       "#decision",
@@ -1961,8 +1981,8 @@
       "research"
     ]
   },
-  "RULE-111": {
-    "rule_id": "RULE-111",
+  "RULE-112": {
+    "rule_id": "RULE-112",
     "content": "**Never use programmatic solutions** - Use reasoning and AI decision making for all problems",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2757",
@@ -1970,8 +1990,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "d8e06a51",
-    "created_date": "2025-07-18T20:03:51.347052",
-    "last_updated": "2025-07-20T17:30:58.237764",
+    "created_date": "2025-07-24T09:32:37.434368",
+    "last_updated": "2025-07-24T09:32:37.434369",
     "tags": [
       "#decision"
     ],
@@ -1979,8 +1999,8 @@
       "research"
     ]
   },
-  "RULE-112": {
-    "rule_id": "RULE-112",
+  "RULE-113": {
+    "rule_id": "RULE-113",
     "content": "**Every agent needs 5+ prompts** in agentic workflow to create unique content",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2139\ufe0f",
@@ -1988,24 +2008,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "9269c836",
-    "created_date": "2025-07-18T20:03:51.347098",
-    "last_updated": "2025-07-20T17:30:58.237798",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-113": {
-    "rule_id": "RULE-113",
-    "content": "**Context continuity** - Each agent should have context of previous iterations",
-    "section": "\ud83d\udd2c Research & Documentation Protocols",
-    "alert_level": "\u26a0\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "f1dac7a2",
-    "created_date": "2025-07-18T20:03:51.347146",
-    "last_updated": "2025-07-20T17:30:58.237831",
+    "created_date": "2025-07-24T09:32:37.434408",
+    "last_updated": "2025-07-24T09:32:37.434409",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -2013,6 +2017,22 @@
   },
   "RULE-114": {
     "rule_id": "RULE-114",
+    "content": "**Context continuity** - Each agent should have context of previous iterations",
+    "section": "\ud83d\udd2c Research & Documentation Protocols",
+    "alert_level": "\u26a0\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "f1dac7a2",
+    "created_date": "2025-07-24T09:32:37.434438",
+    "last_updated": "2025-07-24T09:32:37.434439",
+    "tags": [],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-115": {
+    "rule_id": "RULE-115",
     "content": "**Dynamic prompts** - Never hardcode examples, make everything dynamic/contextual",
     "section": "\ud83d\udd2c Research & Documentation Protocols",
     "alert_level": "\u2757",
@@ -2020,8 +2040,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "270783d8",
-    "created_date": "2025-07-18T20:03:51.347187",
-    "last_updated": "2025-07-20T17:30:58.237859",
+    "created_date": "2025-07-24T09:32:37.434464",
+    "last_updated": "2025-07-24T09:32:37.434465",
     "tags": [
       "#examples"
     ],
@@ -2029,8 +2049,8 @@
       "research"
     ]
   },
-  "RULE-115": {
-    "rule_id": "RULE-115",
+  "RULE-116": {
+    "rule_id": "RULE-116",
     "content": "Never create files longer than 500 lines - Refactor into modules/helpers",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
     "alert_level": "\u2757",
@@ -2038,8 +2058,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "88f74024",
-    "created_date": "2025-07-18T20:03:51.347216",
-    "last_updated": "2025-07-20T17:30:58.237902",
+    "created_date": "2025-07-24T09:32:37.434513",
+    "last_updated": "2025-07-24T09:32:37.434514",
     "tags": [
       "#module"
     ],
@@ -2049,8 +2069,8 @@
       "optimization"
     ]
   },
-  "RULE-116": {
-    "rule_id": "RULE-116",
+  "RULE-117": {
+    "rule_id": "RULE-117",
     "content": "Organize by feature/responsibility** with clear separation:\n  - `agent.py` - Main agent definition and execution logic\n  - `tools.py` - Tool functions used by the agent\n  - `prompts.py` - System prompts\n- **Use clear, consistent imports** (prefer relative imports within packages)\n- **Use python_dotenv and load_env()** for environment variables\n\n### Testing & Reliability\n- **Always create Pytest unit tests** for new features (functions, classes, routes)\n- **After updating logic - Check and update existing unit tests",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
     "alert_level": "\u2757",
@@ -2058,8 +2078,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "55d8e468",
-    "created_date": "2025-07-18T20:03:51.347251",
-    "last_updated": "2025-07-20T17:30:58.237961",
+    "created_date": "2025-07-24T09:32:37.434564",
+    "last_updated": "2025-07-24T09:32:37.434565",
     "tags": [
       "#testing"
     ],
@@ -2067,8 +2087,8 @@
       "testing"
     ]
   },
-  "RULE-117": {
-    "rule_id": "RULE-117",
+  "RULE-118": {
+    "rule_id": "RULE-118",
     "content": "Tests live in `/tests` folder** mirroring main app structure\n- **Include at least**: 1 expected use test, 1 edge case, 1 failure case\n- **Use Docker commands** for all Python execution including unit tests\n\n### Style & Conventions\n- **Use Python** as primary language\n- **Follow PEP8**, use type hints, format with `black`\n- **Use `pydantic` for data validation - **Ultrathink capabilities** - Use before PRP generation and code generation stages",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
     "alert_level": "\u2139\ufe0f",
@@ -2076,31 +2096,11 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "a003d693",
-    "created_date": "2025-07-18T20:03:51.347287",
-    "last_updated": "2025-07-20T17:30:58.238026",
+    "created_date": "2025-07-24T09:32:37.434629",
+    "last_updated": "2025-07-24T09:32:37.434630",
     "tags": [
-      "#testing",
-      "#docker"
-    ],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-118": {
-    "rule_id": "RULE-118",
-    "content": "**Never create files longer than 500 lines** - Refactor into modules/helpers",
-    "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
-    "alert_level": "\u2757",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "c3cec08f",
-    "created_date": "2025-07-18T20:03:51.347325",
-    "last_updated": "2025-07-20T17:30:58.238084",
-    "tags": [
-      "#module"
+      "#docker",
+      "#testing"
     ],
     "phase_relevance": [
       "foundation",
@@ -2110,16 +2110,18 @@
   },
   "RULE-119": {
     "rule_id": "RULE-119",
-    "content": "**Organize by feature/responsibility** with clear separation:",
+    "content": "**Never create files longer than 500 lines** - Refactor into modules/helpers",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
-    "alert_level": "\u2139\ufe0f",
+    "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "6924b65c",
-    "created_date": "2025-07-18T20:03:51.347398",
-    "last_updated": "2025-07-20T17:30:58.238138",
-    "tags": [],
+    "version_hash": "c3cec08f",
+    "created_date": "2025-07-24T09:32:37.434689",
+    "last_updated": "2025-07-24T09:32:37.434690",
+    "tags": [
+      "#module"
+    ],
     "phase_relevance": [
       "foundation",
       "intelligence",
@@ -2128,15 +2130,15 @@
   },
   "RULE-120": {
     "rule_id": "RULE-120",
-    "content": "`agent.py` - Main agent definition and execution logic",
+    "content": "**Organize by feature/responsibility** with clear separation:",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "a23d0253",
-    "created_date": "2025-07-18T20:03:51.347443",
-    "last_updated": "2025-07-20T17:30:58.238222",
+    "version_hash": "6924b65c",
+    "created_date": "2025-07-24T09:32:37.434719",
+    "last_updated": "2025-07-24T09:32:37.434720",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -2146,15 +2148,15 @@
   },
   "RULE-121": {
     "rule_id": "RULE-121",
-    "content": "`tools.py` - Tool functions used by the agent",
+    "content": "`agent.py` - Main agent definition and execution logic",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "87928e51",
-    "created_date": "2025-07-18T20:03:51.347485",
-    "last_updated": "2025-07-20T17:30:58.238263",
+    "version_hash": "a23d0253",
+    "created_date": "2025-07-24T09:32:37.434746",
+    "last_updated": "2025-07-24T09:32:37.434747",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -2164,15 +2166,15 @@
   },
   "RULE-122": {
     "rule_id": "RULE-122",
-    "content": "`prompts.py` - System prompts",
+    "content": "`tools.py` - Tool functions used by the agent",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "4043f756",
-    "created_date": "2025-07-18T20:03:51.347516",
-    "last_updated": "2025-07-20T17:30:58.238298",
+    "version_hash": "87928e51",
+    "created_date": "2025-07-24T09:32:37.434779",
+    "last_updated": "2025-07-24T09:32:37.434780",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -2182,15 +2184,15 @@
   },
   "RULE-123": {
     "rule_id": "RULE-123",
-    "content": "**Use clear, consistent imports** (prefer relative imports within packages)",
+    "content": "`prompts.py` - System prompts",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
-    "alert_level": "\u26a0\ufe0f",
+    "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "8c72f02c",
-    "created_date": "2025-07-18T20:03:51.347556",
-    "last_updated": "2025-07-20T17:30:58.238348",
+    "version_hash": "4043f756",
+    "created_date": "2025-07-24T09:32:37.434804",
+    "last_updated": "2025-07-24T09:32:37.434805",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -2200,15 +2202,15 @@
   },
   "RULE-124": {
     "rule_id": "RULE-124",
-    "content": "**Use python_dotenv and load_env()** for environment variables",
+    "content": "**Use clear, consistent imports** (prefer relative imports within packages)",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
-    "alert_level": "\u2139\ufe0f",
+    "alert_level": "\u26a0\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "72d915f4",
-    "created_date": "2025-07-18T20:03:51.347656",
-    "last_updated": "2025-07-20T17:30:58.238400",
+    "version_hash": "8c72f02c",
+    "created_date": "2025-07-24T09:32:37.434832",
+    "last_updated": "2025-07-24T09:32:37.434833",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -2218,18 +2220,16 @@
   },
   "RULE-125": {
     "rule_id": "RULE-125",
-    "content": "**Always create Pytest unit tests** for new features (functions, classes, routes)",
+    "content": "**Use python_dotenv and load_env()** for environment variables",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
-    "alert_level": "\u2757",
+    "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "8f9aca9b",
-    "created_date": "2025-07-18T20:03:51.347711",
-    "last_updated": "2025-07-20T17:30:58.238647",
-    "tags": [
-      "#testing"
-    ],
+    "version_hash": "72d915f4",
+    "created_date": "2025-07-24T09:32:37.435180",
+    "last_updated": "2025-07-24T09:32:37.435182",
+    "tags": [],
     "phase_relevance": [
       "foundation",
       "intelligence",
@@ -2238,15 +2238,15 @@
   },
   "RULE-126": {
     "rule_id": "RULE-126",
-    "content": "**After updating logic** - Check and update existing unit tests",
+    "content": "**Always create Pytest unit tests** for new features (functions, classes, routes)",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
-    "alert_level": "\u2139\ufe0f",
+    "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "b1978267",
-    "created_date": "2025-07-18T20:03:51.347765",
-    "last_updated": "2025-07-20T17:30:58.238740",
+    "version_hash": "8f9aca9b",
+    "created_date": "2025-07-24T09:32:37.435215",
+    "last_updated": "2025-07-24T09:32:37.435216",
     "tags": [
       "#testing"
     ],
@@ -2258,15 +2258,15 @@
   },
   "RULE-127": {
     "rule_id": "RULE-127",
-    "content": "**Tests live in `/tests` folder** mirroring main app structure",
+    "content": "**After updating logic** - Check and update existing unit tests",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "22a1cc7c",
-    "created_date": "2025-07-18T20:03:51.347885",
-    "last_updated": "2025-07-20T17:30:58.238780",
+    "version_hash": "b1978267",
+    "created_date": "2025-07-24T09:32:37.435244",
+    "last_updated": "2025-07-24T09:32:37.435245",
     "tags": [
       "#testing"
     ],
@@ -2278,15 +2278,15 @@
   },
   "RULE-128": {
     "rule_id": "RULE-128",
-    "content": "**Include at least**: 1 expected use test, 1 edge case, 1 failure case",
+    "content": "**Tests live in `/tests` folder** mirroring main app structure",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "7984379b",
-    "created_date": "2025-07-18T20:03:51.347922",
-    "last_updated": "2025-07-20T17:30:58.238817",
+    "version_hash": "22a1cc7c",
+    "created_date": "2025-07-24T09:32:37.435281",
+    "last_updated": "2025-07-24T09:32:37.435282",
     "tags": [
       "#testing"
     ],
@@ -2298,18 +2298,17 @@
   },
   "RULE-129": {
     "rule_id": "RULE-129",
-    "content": "**Use Docker commands** for all Python execution including unit tests",
+    "content": "**Include at least**: 1 expected use test, 1 edge case, 1 failure case",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "92c9cef6",
-    "created_date": "2025-07-18T20:03:51.347968",
-    "last_updated": "2025-07-20T17:30:58.238853",
+    "version_hash": "7984379b",
+    "created_date": "2025-07-24T09:32:37.435310",
+    "last_updated": "2025-07-24T09:32:37.435311",
     "tags": [
-      "#testing",
-      "#docker"
+      "#testing"
     ],
     "phase_relevance": [
       "foundation",
@@ -2319,16 +2318,19 @@
   },
   "RULE-130": {
     "rule_id": "RULE-130",
-    "content": "**Use Python** as primary language",
+    "content": "**Use Docker commands** for all Python execution including unit tests",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "d25c30e3",
-    "created_date": "2025-07-18T20:03:51.348028",
-    "last_updated": "2025-07-20T17:30:58.238889",
-    "tags": [],
+    "version_hash": "92c9cef6",
+    "created_date": "2025-07-24T09:32:37.435346",
+    "last_updated": "2025-07-24T09:32:37.435347",
+    "tags": [
+      "#docker",
+      "#testing"
+    ],
     "phase_relevance": [
       "foundation",
       "intelligence",
@@ -2337,15 +2339,15 @@
   },
   "RULE-131": {
     "rule_id": "RULE-131",
-    "content": "**Follow PEP8**, use type hints, format with `black`",
+    "content": "**Use Python** as primary language",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "112a96b9",
-    "created_date": "2025-07-18T20:03:51.348081",
-    "last_updated": "2025-07-20T17:30:58.238923",
+    "version_hash": "d25c30e3",
+    "created_date": "2025-07-24T09:32:37.435372",
+    "last_updated": "2025-07-24T09:32:37.435373",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -2355,15 +2357,15 @@
   },
   "RULE-132": {
     "rule_id": "RULE-132",
-    "content": "**Use `pydantic` for data validation**",
+    "content": "**Follow PEP8**, use type hints, format with `black`",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "431066c5",
-    "created_date": "2025-07-18T20:03:51.348116",
-    "last_updated": "2025-07-20T17:30:58.238953",
+    "version_hash": "112a96b9",
+    "created_date": "2025-07-24T09:32:37.435398",
+    "last_updated": "2025-07-24T09:32:37.435399",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -2373,15 +2375,15 @@
   },
   "RULE-133": {
     "rule_id": "RULE-133",
-    "content": "**Ultrathink capabilities** - Use before PRP generation and code generation stages",
+    "content": "**Use `pydantic` for data validation**",
     "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "20d4258b",
-    "created_date": "2025-07-18T20:03:51.348154",
-    "last_updated": "2025-07-20T17:30:58.238990",
+    "version_hash": "431066c5",
+    "created_date": "2025-07-24T09:32:37.435423",
+    "last_updated": "2025-07-24T09:32:37.435424",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -2391,18 +2393,16 @@
   },
   "RULE-134": {
     "rule_id": "RULE-134",
-    "content": "*ALL COMMANDS must reference this protocol to guarantee module usage**",
-    "section": "\ud83d\ude80 COMMAND PROTOCOL - Direct Module Integration",
-    "alert_level": "\u2757",
+    "content": "**Ultrathink capabilities** - Use before PRP generation and code generation stages",
+    "section": "\ud83c\udfd7\ufe0f Code Structure & Quality",
+    "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "4f022ff6",
-    "created_date": "2025-07-18T20:03:51.348191",
-    "last_updated": "2025-07-21T07:58:25.217385",
-    "tags": [
-      "#module"
-    ],
+    "version_hash": "20d4258b",
+    "created_date": "2025-07-24T09:32:37.435453",
+    "last_updated": "2025-07-24T09:32:37.435454",
+    "tags": [],
     "phase_relevance": [
       "foundation",
       "intelligence",
@@ -2411,6 +2411,26 @@
   },
   "RULE-135": {
     "rule_id": "RULE-135",
+    "content": "*ALL COMMANDS must reference this protocol to guarantee module usage**",
+    "section": "\ud83d\ude80 COMMAND PROTOCOL - Direct Module Integration",
+    "alert_level": "\u2757",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "4f022ff6",
+    "created_date": "2025-07-24T09:32:37.435521",
+    "last_updated": "2025-07-24T09:32:37.435522",
+    "tags": [
+      "#module"
+    ],
+    "phase_relevance": [
+      "foundation",
+      "intelligence",
+      "optimization"
+    ]
+  },
+  "RULE-136": {
+    "rule_id": "RULE-136",
     "content": "**Intent Analysis**: Every command \u2192 intent-engine classification",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
@@ -2418,24 +2438,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "a3e2422f",
-    "created_date": "2025-07-18T20:03:51.348233",
-    "last_updated": "2025-07-21T08:03:06.516171",
-    "tags": [],
-    "phase_relevance": [
-      "intelligence"
-    ]
-  },
-  "RULE-136": {
-    "rule_id": "RULE-136",
-    "content": "**Pattern Matching**: Recipe selection \u2192 prompt-recipes consultation",
-    "section": "\ud83c\udfaf Intelligence Triggers",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "cf721544",
-    "created_date": "2025-07-18T20:03:51.348365",
-    "last_updated": "2025-07-21T08:03:06.516210",
+    "created_date": "2025-07-24T09:32:37.436016",
+    "last_updated": "2025-07-24T09:32:37.436018",
     "tags": [],
     "phase_relevance": [
       "intelligence"
@@ -2443,15 +2447,15 @@
   },
   "RULE-137": {
     "rule_id": "RULE-137",
-    "content": "**Tag Evolution**: Auto-taxonomy \u2192 tag-taxonomy management",
+    "content": "**Pattern Matching**: Recipe selection \u2192 prompt-recipes consultation",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "6b06d27a",
-    "created_date": "2025-07-18T20:03:51.348404",
-    "last_updated": "2025-07-21T08:03:06.516237",
+    "version_hash": "cf721544",
+    "created_date": "2025-07-24T09:32:37.436058",
+    "last_updated": "2025-07-24T09:32:37.436059",
     "tags": [],
     "phase_relevance": [
       "intelligence"
@@ -2459,6 +2463,22 @@
   },
   "RULE-138": {
     "rule_id": "RULE-138",
+    "content": "**Tag Evolution**: Auto-taxonomy \u2192 tag-taxonomy management",
+    "section": "\ud83c\udfaf Intelligence Triggers",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "6b06d27a",
+    "created_date": "2025-07-24T09:32:37.436089",
+    "last_updated": "2025-07-24T09:32:37.436089",
+    "tags": [],
+    "phase_relevance": [
+      "intelligence"
+    ]
+  },
+  "RULE-139": {
+    "rule_id": "RULE-139",
     "content": "**Correlation Mapping**: Decision networks \u2192 trace-mapping analysis",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
@@ -2466,8 +2486,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "e567843d",
-    "created_date": "2025-07-18T20:03:51.348438",
-    "last_updated": "2025-07-21T08:03:06.516264",
+    "created_date": "2025-07-24T09:32:37.436115",
+    "last_updated": "2025-07-24T09:32:37.436116",
     "tags": [
       "#decision"
     ],
@@ -2475,8 +2495,8 @@
       "intelligence"
     ]
   },
-  "RULE-139": {
-    "rule_id": "RULE-139",
+  "RULE-140": {
+    "rule_id": "RULE-140",
     "content": "**Performance Tracking**: Success metrics \u2192 score-tracker updates",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
@@ -2484,15 +2504,15 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "cabc210f",
-    "created_date": "2025-07-18T20:03:51.348474",
-    "last_updated": "2025-07-21T08:03:06.516289",
+    "created_date": "2025-07-24T09:32:37.436140",
+    "last_updated": "2025-07-24T09:32:37.436141",
     "tags": [],
     "phase_relevance": [
       "intelligence"
     ]
   },
-  "RULE-140": {
-    "rule_id": "RULE-140",
+  "RULE-141": {
+    "rule_id": "RULE-141",
     "content": "**Documentation Intelligence**: Task completion (score \u22654.0) \u2192 auto-generate SOP",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
@@ -2500,8 +2520,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "8b5c0a97",
-    "created_date": "2025-07-18T20:03:51.348730",
-    "last_updated": "2025-07-21T08:03:06.516315",
+    "created_date": "2025-07-24T09:32:37.436167",
+    "last_updated": "2025-07-24T09:32:37.436167",
     "tags": [
       "#docs"
     ],
@@ -2509,8 +2529,8 @@
       "intelligence"
     ]
   },
-  "RULE-141": {
-    "rule_id": "RULE-141",
+  "RULE-142": {
+    "rule_id": "RULE-142",
     "content": "**Examples Intelligence**: Before tasks \u2192 check recommendations, after tasks \u2192 update scoring",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u26a0\ufe0f",
@@ -2518,31 +2538,11 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "ab1906b8",
-    "created_date": "2025-07-18T20:03:51.348786",
-    "last_updated": "2025-07-21T08:03:06.516343",
+    "created_date": "2025-07-24T09:32:37.436193",
+    "last_updated": "2025-07-24T09:32:37.436194",
     "tags": [
       "#scoring",
       "#examples"
-    ],
-    "phase_relevance": [
-      "intelligence"
-    ]
-  },
-  "RULE-142": {
-    "rule_id": "RULE-142",
-    "content": "**Neural Reasoning**: Decision required \u2192 apply WHY analysis + confidence scoring",
-    "section": "\ud83c\udfaf Intelligence Triggers",
-    "alert_level": "\u2757",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "bcee4abf",
-    "created_date": "2025-07-18T20:03:51.348833",
-    "last_updated": "2025-07-21T08:03:06.516365",
-    "tags": [
-      "#neural",
-      "#decision",
-      "#scoring"
     ],
     "phase_relevance": [
       "intelligence"
@@ -2550,6 +2550,26 @@
   },
   "RULE-143": {
     "rule_id": "RULE-143",
+    "content": "**Neural Reasoning**: Decision required \u2192 apply WHY analysis + confidence scoring",
+    "section": "\ud83c\udfaf Intelligence Triggers",
+    "alert_level": "\u2757",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "bcee4abf",
+    "created_date": "2025-07-24T09:32:37.436215",
+    "last_updated": "2025-07-24T09:32:37.436216",
+    "tags": [
+      "#scoring",
+      "#decision",
+      "#neural"
+    ],
+    "phase_relevance": [
+      "intelligence"
+    ]
+  },
+  "RULE-144": {
+    "rule_id": "RULE-144",
     "content": "**Creative Optimization**: Ideation sessions \u2192 cognitive mode switching (#Innovator/#Critic/#Enhancer/#Logic)",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u26a0\ufe0f",
@@ -2557,21 +2577,21 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "db0fba22",
-    "created_date": "2025-07-18T20:03:51.349419",
-    "last_updated": "2025-07-21T08:03:06.516397",
+    "created_date": "2025-07-24T09:32:37.436247",
+    "last_updated": "2025-07-24T09:32:37.436248",
     "tags": [
-      "#Enhancer",
-      "#Critic",
       "#Logic",
-      "#Innovator"
+      "#Critic",
+      "#Innovator",
+      "#Enhancer"
     ],
     "phase_relevance": [
       "intelligence",
       "optimization"
     ]
   },
-  "RULE-144": {
-    "rule_id": "RULE-144",
+  "RULE-145": {
+    "rule_id": "RULE-145",
     "content": "**Architectural Decisions**: Before making architectural or strategic decisions:",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
@@ -2579,8 +2599,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "d11e0f0e",
-    "created_date": "2025-07-18T20:03:51.349474",
-    "last_updated": "2025-07-21T08:03:06.516421",
+    "created_date": "2025-07-24T09:32:37.436278",
+    "last_updated": "2025-07-24T09:32:37.436279",
     "tags": [
       "#decision"
     ],
@@ -2588,8 +2608,8 @@
       "intelligence"
     ]
   },
-  "RULE-145": {
-    "rule_id": "RULE-145",
+  "RULE-146": {
+    "rule_id": "RULE-146",
     "content": "Review `/brain/docs/explain.md` for prior rationale",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
@@ -2597,15 +2617,15 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "bac3e71c",
-    "created_date": "2025-07-18T20:03:51.349537",
-    "last_updated": "2025-07-21T08:03:06.516444",
+    "created_date": "2025-07-24T09:32:37.436321",
+    "last_updated": "2025-07-24T09:32:37.436322",
     "tags": [],
     "phase_relevance": [
       "intelligence"
     ]
   },
-  "RULE-146": {
-    "rule_id": "RULE-146",
+  "RULE-147": {
+    "rule_id": "RULE-147",
     "content": "Use `/brain/docs/decision-trace.mmd` to visualize existing decision flows",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
@@ -2613,8 +2633,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "47988902",
-    "created_date": "2025-07-18T20:03:51.349591",
-    "last_updated": "2025-07-21T08:03:06.516467",
+    "created_date": "2025-07-24T09:32:37.436346",
+    "last_updated": "2025-07-24T09:32:37.436347",
     "tags": [
       "#decision"
     ],
@@ -2622,8 +2642,8 @@
       "intelligence"
     ]
   },
-  "RULE-147": {
-    "rule_id": "RULE-147",
+  "RULE-148": {
+    "rule_id": "RULE-148",
     "content": "If unclear, trigger auto-generation of updated trace (via trace-mapping module)",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
@@ -2631,8 +2651,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "426c09a9",
-    "created_date": "2025-07-18T20:03:51.349636",
-    "last_updated": "2025-07-21T08:03:06.516491",
+    "created_date": "2025-07-24T09:32:37.436396",
+    "last_updated": "2025-07-24T09:32:37.436398",
     "tags": [
       "#module"
     ],
@@ -2640,8 +2660,8 @@
       "intelligence"
     ]
   },
-  "RULE-148": {
-    "rule_id": "RULE-148",
+  "RULE-149": {
+    "rule_id": "RULE-149",
     "content": "**SOP Generation**: After task completion:",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
@@ -2649,24 +2669,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "150163d2",
-    "created_date": "2025-07-18T20:03:51.349693",
-    "last_updated": "2025-07-21T08:03:06.516511",
-    "tags": [],
-    "phase_relevance": [
-      "intelligence"
-    ]
-  },
-  "RULE-149": {
-    "rule_id": "RULE-149",
-    "content": "If task score \u22654.0, generate or update SOP in `/docs/sops/`",
-    "section": "\ud83c\udfaf Intelligence Triggers",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "087573a3",
-    "created_date": "2025-07-18T20:03:51.349748",
-    "last_updated": "2025-07-21T08:03:06.516535",
+    "created_date": "2025-07-24T09:32:37.436445",
+    "last_updated": "2025-07-24T09:32:37.436447",
     "tags": [],
     "phase_relevance": [
       "intelligence"
@@ -2674,6 +2678,22 @@
   },
   "RULE-150": {
     "rule_id": "RULE-150",
+    "content": "If task score \u22654.0, generate or update SOP in `/docs/sops/`",
+    "section": "\ud83c\udfaf Intelligence Triggers",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "087573a3",
+    "created_date": "2025-07-24T09:32:37.436493",
+    "last_updated": "2025-07-24T09:32:37.436494",
+    "tags": [],
+    "phase_relevance": [
+      "intelligence"
+    ]
+  },
+  "RULE-151": {
+    "rule_id": "RULE-151",
     "content": "Use patterns from `examples/` and `PRPs/` to auto-fill SOP steps",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
@@ -2681,8 +2701,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "24924995",
-    "created_date": "2025-07-18T20:03:51.349788",
-    "last_updated": "2025-07-21T08:03:06.516558",
+    "created_date": "2025-07-24T09:32:37.436533",
+    "last_updated": "2025-07-24T09:32:37.436535",
     "tags": [
       "#examples"
     ],
@@ -2690,8 +2710,8 @@
       "intelligence"
     ]
   },
-  "RULE-151": {
-    "rule_id": "RULE-151",
+  "RULE-152": {
+    "rule_id": "RULE-152",
     "content": "Cross-reference official guidance from `/docs/official/` before finalizing",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
@@ -2699,24 +2719,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "aeb9445e",
-    "created_date": "2025-07-18T20:03:51.349847",
-    "last_updated": "2025-07-21T08:03:06.516581",
-    "tags": [],
-    "phase_relevance": [
-      "intelligence"
-    ]
-  },
-  "RULE-152": {
-    "rule_id": "RULE-152",
-    "content": "**Ideation Intelligence**: During ideation or strategic planning:",
-    "section": "\ud83c\udfaf Intelligence Triggers",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "2fd7730a",
-    "created_date": "2025-07-18T20:03:51.349891",
-    "last_updated": "2025-07-21T08:03:06.516604",
+    "created_date": "2025-07-24T09:32:37.436569",
+    "last_updated": "2025-07-24T09:32:37.436570",
     "tags": [],
     "phase_relevance": [
       "intelligence"
@@ -2724,15 +2728,15 @@
   },
   "RULE-153": {
     "rule_id": "RULE-153",
-    "content": "Use `/ideas/idea_registry.md` to:",
+    "content": "**Ideation Intelligence**: During ideation or strategic planning:",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "d79ed937",
-    "created_date": "2025-07-18T20:03:51.349942",
-    "last_updated": "2025-07-21T08:03:06.516623",
+    "version_hash": "2fd7730a",
+    "created_date": "2025-07-24T09:32:37.436601",
+    "last_updated": "2025-07-24T09:32:37.436602",
     "tags": [],
     "phase_relevance": [
       "intelligence"
@@ -2740,6 +2744,22 @@
   },
   "RULE-154": {
     "rule_id": "RULE-154",
+    "content": "Use `/ideas/idea_registry.md` to:",
+    "section": "\ud83c\udfaf Intelligence Triggers",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "d79ed937",
+    "created_date": "2025-07-24T09:32:37.436621",
+    "last_updated": "2025-07-24T09:32:37.436621",
+    "tags": [],
+    "phase_relevance": [
+      "intelligence"
+    ]
+  },
+  "RULE-155": {
+    "rule_id": "RULE-155",
     "content": "Generate prompts via innovation modes: #Innovator, #Critic, #Enhancer, #Logic",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u26a0\ufe0f",
@@ -2747,31 +2767,13 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "57d277ab",
-    "created_date": "2025-07-18T20:03:51.349993",
-    "last_updated": "2025-07-21T08:03:06.516649",
+    "created_date": "2025-07-24T09:32:37.436652",
+    "last_updated": "2025-07-24T09:32:37.436653",
     "tags": [
-      "#Enhancer",
-      "#Critic",
       "#Logic",
-      "#Innovator"
-    ],
-    "phase_relevance": [
-      "intelligence"
-    ]
-  },
-  "RULE-155": {
-    "rule_id": "RULE-155",
-    "content": "Score feasibility using success-scoring.md",
-    "section": "\ud83c\udfaf Intelligence Triggers",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "dadf1c52",
-    "created_date": "2025-07-18T20:03:51.350045",
-    "last_updated": "2025-07-21T08:03:06.516669",
-    "tags": [
-      "#scoring"
+      "#Critic",
+      "#Innovator",
+      "#Enhancer"
     ],
     "phase_relevance": [
       "intelligence"
@@ -2779,6 +2781,24 @@
   },
   "RULE-156": {
     "rule_id": "RULE-156",
+    "content": "Score feasibility using success-scoring.md",
+    "section": "\ud83c\udfaf Intelligence Triggers",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "dadf1c52",
+    "created_date": "2025-07-24T09:32:37.436673",
+    "last_updated": "2025-07-24T09:32:37.436674",
+    "tags": [
+      "#scoring"
+    ],
+    "phase_relevance": [
+      "intelligence"
+    ]
+  },
+  "RULE-157": {
+    "rule_id": "RULE-157",
     "content": "Auto-trigger research if idea meets confidence threshold",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
@@ -2786,18 +2806,18 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "8eacbad8",
-    "created_date": "2025-07-18T20:03:51.350107",
-    "last_updated": "2025-07-21T08:03:06.516691",
+    "created_date": "2025-07-24T09:32:37.436694",
+    "last_updated": "2025-07-24T09:32:37.436695",
     "tags": [
       "#research"
     ],
     "phase_relevance": [
-      "research",
-      "intelligence"
+      "intelligence",
+      "research"
     ]
   },
-  "RULE-157": {
-    "rule_id": "RULE-157",
+  "RULE-158": {
+    "rule_id": "RULE-158",
     "content": "**Examples Intelligence**: Before any new task:\n  \u2192 Claude must check `/examples/` for matching implementation patterns\n  \u2192 Prioritize high-scoring examples from `score-tracker.md`\n  After task completion:\n  \u2192 If successful outcome, log implementation snippet to `/examples/` with tags and task type\n  \u2192 If it involved testing, update or create test in `/examples/tests/`\n  Claude must distinguish:",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2757",
@@ -2805,20 +2825,20 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "5e735902",
-    "created_date": "2025-07-18T20:03:51.350189",
-    "last_updated": "2025-07-21T08:03:06.516778",
+    "created_date": "2025-07-24T09:32:37.436745",
+    "last_updated": "2025-07-24T09:32:37.436746",
     "tags": [
-      "#testing",
       "#scoring",
-      "#examples"
+      "#examples",
+      "#testing"
     ],
     "phase_relevance": [
-      "testing",
-      "intelligence"
+      "intelligence",
+      "testing"
     ]
   },
-  "RULE-158": {
-    "rule_id": "RULE-158",
+  "RULE-159": {
+    "rule_id": "RULE-159",
     "content": "`/examples/core/` \u2192 Reusable patterns and validated code",
     "section": "\ud83c\udfaf Intelligence Triggers",
     "alert_level": "\u2139\ufe0f",
@@ -2826,28 +2846,9 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "87deb91a",
-    "created_date": "2025-07-18T20:03:51.350220",
-    "last_updated": "2025-07-21T08:03:06.516837",
+    "created_date": "2025-07-24T09:32:37.436769",
+    "last_updated": "2025-07-24T09:32:37.436770",
     "tags": [
-      "#examples"
-    ],
-    "phase_relevance": [
-      "intelligence"
-    ]
-  },
-  "RULE-159": {
-    "rule_id": "RULE-159",
-    "content": "`/examples/tests/` \u2192 Test suites for functional accuracy (linked to PRPs)",
-    "section": "\ud83c\udfaf Intelligence Triggers",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "9b7ecb82",
-    "created_date": "2025-07-18T20:03:51.350258",
-    "last_updated": "2025-07-21T08:03:06.516879",
-    "tags": [
-      "#testing",
       "#examples"
     ],
     "phase_relevance": [
@@ -2856,6 +2857,25 @@
   },
   "RULE-160": {
     "rule_id": "RULE-160",
+    "content": "`/examples/tests/` \u2192 Test suites for functional accuracy (linked to PRPs)",
+    "section": "\ud83c\udfaf Intelligence Triggers",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "9b7ecb82",
+    "created_date": "2025-07-24T09:32:37.436794",
+    "last_updated": "2025-07-24T09:32:37.436795",
+    "tags": [
+      "#examples",
+      "#testing"
+    ],
+    "phase_relevance": [
+      "intelligence"
+    ]
+  },
+  "RULE-161": {
+    "rule_id": "RULE-161",
     "content": "`/brain/workflows/feedback-learning.md` \u2192 tracks user feedback and corrections",
     "section": "\ud83e\udde0 Active Learning Behavior",
     "alert_level": "\u2139\ufe0f",
@@ -2863,30 +2883,9 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "faf712b7",
-    "created_date": "2025-07-20T15:19:00.986383",
-    "last_updated": "2025-07-21T08:03:06.516944",
+    "created_date": "2025-07-24T09:32:37.436861",
+    "last_updated": "2025-07-24T09:32:37.436862",
     "tags": [],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-161": {
-    "rule_id": "RULE-161",
-    "content": "`/brain/modules/success-scoring.md` \u2192 stores pattern accuracy over time",
-    "section": "\ud83e\udde0 Active Learning Behavior",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "6b471aa7",
-    "created_date": "2025-07-20T15:19:00.986429",
-    "last_updated": "2025-07-21T08:03:06.516971",
-    "tags": [
-      "#module",
-      "#scoring"
-    ],
     "phase_relevance": [
       "foundation",
       "intelligence",
@@ -2895,16 +2894,19 @@
   },
   "RULE-162": {
     "rule_id": "RULE-162",
-    "content": "`/brain/workflows/tagging-evolution.md` \u2192 tracks tag accuracy and learning",
+    "content": "`/brain/modules/success-scoring.md` \u2192 stores pattern accuracy over time",
     "section": "\ud83e\udde0 Active Learning Behavior",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "932634a8",
-    "created_date": "2025-07-20T15:19:00.986509",
-    "last_updated": "2025-07-21T08:03:06.516996",
-    "tags": [],
+    "version_hash": "6b471aa7",
+    "created_date": "2025-07-24T09:32:37.436887",
+    "last_updated": "2025-07-24T09:32:37.436888",
+    "tags": [
+      "#scoring",
+      "#module"
+    ],
     "phase_relevance": [
       "foundation",
       "intelligence",
@@ -2913,18 +2915,16 @@
   },
   "RULE-163": {
     "rule_id": "RULE-163",
-    "content": "Search `/brain/workflows/feedback-learning.md` for similar past mistakes (#learn tag)",
+    "content": "`/brain/workflows/tagging-evolution.md` \u2192 tracks tag accuracy and learning",
     "section": "\ud83e\udde0 Active Learning Behavior",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "b3e63ae4",
-    "created_date": "2025-07-20T15:19:00.986538",
-    "last_updated": "2025-07-21T08:03:06.517025",
-    "tags": [
-      "#learn"
-    ],
+    "version_hash": "932634a8",
+    "created_date": "2025-07-24T09:32:37.436958",
+    "last_updated": "2025-07-24T09:32:37.436959",
+    "tags": [],
     "phase_relevance": [
       "foundation",
       "intelligence",
@@ -2933,33 +2933,15 @@
   },
   "RULE-164": {
     "rule_id": "RULE-164",
-    "content": "If found, adjust approach and annotate rationale: \"Lesson Considered: <summary>\"",
-    "section": "\ud83e\udde0 Active Learning Behavior",
-    "alert_level": "\u26a0\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "011a3f91",
-    "created_date": "2025-07-20T15:19:00.986559",
-    "last_updated": "2025-07-21T08:03:06.517049",
-    "tags": [],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-165": {
-    "rule_id": "RULE-165",
-    "content": "If none, tag this task with `#learn` for future analysis",
+    "content": "Search `/brain/workflows/feedback-learning.md` for similar past mistakes (#learn tag)",
     "section": "\ud83e\udde0 Active Learning Behavior",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "3f1a9691",
-    "created_date": "2025-07-20T15:19:00.986584",
-    "last_updated": "2025-07-21T08:03:06.517071",
+    "version_hash": "b3e63ae4",
+    "created_date": "2025-07-24T09:32:37.436997",
+    "last_updated": "2025-07-24T09:32:37.436997",
     "tags": [
       "#learn"
     ],
@@ -2969,19 +2951,37 @@
       "optimization"
     ]
   },
-  "RULE-166": {
-    "rule_id": "RULE-166",
-    "content": "Claude should auto-score examples based on usage frequency and success validation",
+  "RULE-165": {
+    "rule_id": "RULE-165",
+    "content": "If found, adjust approach and annotate rationale: \"Lesson Considered: <summary>\"",
     "section": "\ud83e\udde0 Active Learning Behavior",
     "alert_level": "\u26a0\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "2e80f409",
-    "created_date": "2025-07-20T15:19:00.986606",
-    "last_updated": "2025-07-21T08:03:06.517094",
+    "version_hash": "011a3f91",
+    "created_date": "2025-07-24T09:32:37.437021",
+    "last_updated": "2025-07-24T09:32:37.437022",
+    "tags": [],
+    "phase_relevance": [
+      "foundation",
+      "intelligence",
+      "optimization"
+    ]
+  },
+  "RULE-166": {
+    "rule_id": "RULE-166",
+    "content": "If none, tag this task with `#learn` for future analysis",
+    "section": "\ud83e\udde0 Active Learning Behavior",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "3f1a9691",
+    "created_date": "2025-07-24T09:32:37.437043",
+    "last_updated": "2025-07-24T09:32:37.437043",
     "tags": [
-      "#examples"
+      "#learn"
     ],
     "phase_relevance": [
       "foundation",
@@ -2991,15 +2991,15 @@
   },
   "RULE-167": {
     "rule_id": "RULE-167",
-    "content": "High-performing examples get tagged as \"preferred patterns\" and suggested automatically",
+    "content": "Claude should auto-score examples based on usage frequency and success validation",
     "section": "\ud83e\udde0 Active Learning Behavior",
     "alert_level": "\u26a0\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "e33a3bc8",
-    "created_date": "2025-07-20T15:19:00.986629",
-    "last_updated": "2025-07-21T08:03:06.517117",
+    "version_hash": "2e80f409",
+    "created_date": "2025-07-24T09:32:37.437065",
+    "last_updated": "2025-07-24T09:32:37.437066",
     "tags": [
       "#examples"
     ],
@@ -3011,17 +3011,16 @@
   },
   "RULE-168": {
     "rule_id": "RULE-168",
-    "content": "If a test fails \u2192 trigger log entry and prompt Claude to refine example or flag mismatch",
+    "content": "High-performing examples get tagged as \"preferred patterns\" and suggested automatically",
     "section": "\ud83e\udde0 Active Learning Behavior",
-    "alert_level": "\u2139\ufe0f",
+    "alert_level": "\u26a0\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "4cfcb39a",
-    "created_date": "2025-07-20T15:19:00.986650",
-    "last_updated": "2025-07-21T08:03:06.517144",
+    "version_hash": "e33a3bc8",
+    "created_date": "2025-07-24T09:32:37.437089",
+    "last_updated": "2025-07-24T09:32:37.437089",
     "tags": [
-      "#testing",
       "#examples"
     ],
     "phase_relevance": [
@@ -3032,17 +3031,18 @@
   },
   "RULE-169": {
     "rule_id": "RULE-169",
-    "content": "**Archive-First Protocol**: Backup before any major changes",
-    "section": "\ud83d\udee1\ufe0f Protection & Safety",
-    "alert_level": "\u2757",
+    "content": "If a test fails \u2192 trigger log entry and prompt Claude to refine example or flag mismatch",
+    "section": "\ud83e\udde0 Active Learning Behavior",
+    "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "fa43a9cf",
-    "created_date": "2025-07-20T15:19:00.986673",
-    "last_updated": "2025-07-21T08:03:06.517340",
+    "version_hash": "4cfcb39a",
+    "created_date": "2025-07-24T09:32:37.437117",
+    "last_updated": "2025-07-24T09:32:37.437117",
     "tags": [
-      "#backup"
+      "#examples",
+      "#testing"
     ],
     "phase_relevance": [
       "foundation",
@@ -3052,53 +3052,15 @@
   },
   "RULE-170": {
     "rule_id": "RULE-170",
-    "content": "**Compatibility-First**: Preserve existing functionality while enhancing",
+    "content": "**Archive-First Protocol**: Backup before any major changes",
     "section": "\ud83d\udee1\ufe0f Protection & Safety",
     "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "b61079a6",
-    "created_date": "2025-07-20T15:19:00.986696",
-    "last_updated": "2025-07-21T08:03:06.517365",
-    "tags": [],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-171": {
-    "rule_id": "RULE-171",
-    "content": "**Phase-Aware Loading**: Only load needed modules per phase",
-    "section": "\ud83d\udee1\ufe0f Protection & Safety",
-    "alert_level": "\u2757",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "7a11fdb4",
-    "created_date": "2025-07-20T15:19:00.986799",
-    "last_updated": "2025-07-21T08:03:06.517387",
-    "tags": [
-      "#module"
-    ],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-172": {
-    "rule_id": "RULE-172",
-    "content": "**Version Control**: Auto-backup brain/Claude.md before modifications",
-    "section": "\ud83d\udee1\ufe0f Protection & Safety",
-    "alert_level": "\u2757",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "6aee9b88",
-    "created_date": "2025-07-20T15:19:00.986839",
-    "last_updated": "2025-07-21T08:03:06.517406",
+    "version_hash": "fa43a9cf",
+    "created_date": "2025-07-24T09:32:37.437269",
+    "last_updated": "2025-07-24T09:32:37.437270",
     "tags": [
       "#backup"
     ],
@@ -3108,21 +3070,56 @@
       "optimization"
     ]
   },
-  "RULE-173": {
-    "rule_id": "RULE-173",
-    "content": "**#architecture, #security, #data-safety** \u2192 Red alert, mandatory backup",
+  "RULE-171": {
+    "rule_id": "RULE-171",
+    "content": "**Compatibility-First**: Preserve existing functionality while enhancing",
     "section": "\ud83d\udee1\ufe0f Protection & Safety",
     "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "8c76cbb6",
-    "created_date": "2025-07-20T15:19:00.986864",
-    "last_updated": "2025-07-21T08:03:06.517432",
+    "version_hash": "b61079a6",
+    "created_date": "2025-07-24T09:32:37.437292",
+    "last_updated": "2025-07-24T09:32:37.437292",
+    "tags": [],
+    "phase_relevance": [
+      "foundation",
+      "intelligence",
+      "optimization"
+    ]
+  },
+  "RULE-172": {
+    "rule_id": "RULE-172",
+    "content": "**Phase-Aware Loading**: Only load needed modules per phase",
+    "section": "\ud83d\udee1\ufe0f Protection & Safety",
+    "alert_level": "\u2757",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "7a11fdb4",
+    "created_date": "2025-07-24T09:32:37.437322",
+    "last_updated": "2025-07-24T09:32:37.437323",
     "tags": [
-      "#architecture",
-      "#security",
-      "#data",
+      "#module"
+    ],
+    "phase_relevance": [
+      "foundation",
+      "intelligence",
+      "optimization"
+    ]
+  },
+  "RULE-173": {
+    "rule_id": "RULE-173",
+    "content": "**Version Control**: Auto-backup brain/Claude.md before modifications",
+    "section": "\ud83d\udee1\ufe0f Protection & Safety",
+    "alert_level": "\u2757",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "6aee9b88",
+    "created_date": "2025-07-24T09:32:37.437348",
+    "last_updated": "2025-07-24T09:32:37.437349",
+    "tags": [
       "#backup"
     ],
     "phase_relevance": [
@@ -3133,19 +3130,20 @@
   },
   "RULE-174": {
     "rule_id": "RULE-174",
-    "content": "**#performance, #compatibility, #workflow** \u2192 Extended review, impact assessment",
+    "content": "**#architecture, #security, #data-safety** \u2192 Red alert, mandatory backup",
     "section": "\ud83d\udee1\ufe0f Protection & Safety",
     "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "0806fa60",
-    "created_date": "2025-07-20T17:30:58.241763",
-    "last_updated": "2025-07-21T08:03:06.517480",
+    "version_hash": "8c76cbb6",
+    "created_date": "2025-07-24T09:32:37.437375",
+    "last_updated": "2025-07-24T09:32:37.437376",
     "tags": [
-      "#performance",
-      "#compatibility",
-      "#workflow"
+      "#security",
+      "#backup",
+      "#data",
+      "#architecture"
     ],
     "phase_relevance": [
       "foundation",
@@ -3155,6 +3153,28 @@
   },
   "RULE-175": {
     "rule_id": "RULE-175",
+    "content": "**#performance, #compatibility, #workflow** \u2192 Extended review, impact assessment",
+    "section": "\ud83d\udee1\ufe0f Protection & Safety",
+    "alert_level": "\u2757",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "0806fa60",
+    "created_date": "2025-07-24T09:32:37.437402",
+    "last_updated": "2025-07-24T09:32:37.437402",
+    "tags": [
+      "#compatibility",
+      "#performance",
+      "#workflow"
+    ],
+    "phase_relevance": [
+      "foundation",
+      "intelligence",
+      "optimization"
+    ]
+  },
+  "RULE-176": {
+    "rule_id": "RULE-176",
     "content": "**#research, #decision, #insight** \u2192 Standard processing, batch optimization",
     "section": "\ud83d\udee1\ufe0f Protection & Safety",
     "alert_level": "\u2757",
@@ -3162,20 +3182,20 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "2d8b7b65",
-    "created_date": "2025-07-20T17:30:58.241808",
-    "last_updated": "2025-07-21T08:03:06.517515",
+    "created_date": "2025-07-24T09:32:37.437427",
+    "last_updated": "2025-07-24T09:32:37.437428",
     "tags": [
-      "#insight",
       "#decision",
-      "#research"
+      "#research",
+      "#insight"
     ],
     "phase_relevance": [
       "research",
       "optimization"
     ]
   },
-  "RULE-176": {
-    "rule_id": "RULE-176",
+  "RULE-177": {
+    "rule_id": "RULE-177",
     "content": "**Logs** \u2192 `/brain/logs/` (interactions, improvements, agent-history)",
     "section": "\ud83d\udee1\ufe0f Protection & Safety",
     "alert_level": "\u2757",
@@ -3183,26 +3203,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "f15e0642",
-    "created_date": "2025-07-20T17:30:58.241853",
-    "last_updated": "2025-07-21T08:03:06.517542",
-    "tags": [],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-177": {
-    "rule_id": "RULE-177",
-    "content": "**States** \u2192 `/brain/states/` (conversation-state.json, project contexts)",
-    "section": "\ud83d\udee1\ufe0f Protection & Safety",
-    "alert_level": "\u2757",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "0bd9576d",
-    "created_date": "2025-07-20T17:30:58.241896",
-    "last_updated": "2025-07-21T08:03:06.517567",
+    "created_date": "2025-07-24T09:32:37.437450",
+    "last_updated": "2025-07-24T09:32:37.437451",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -3212,15 +3214,15 @@
   },
   "RULE-178": {
     "rule_id": "RULE-178",
-    "content": "**Workflows** \u2192 `/brain/workflows/` (intent-registry.md, prompt-history.md)",
+    "content": "**States** \u2192 `/brain/states/` (conversation-state.json, project contexts)",
     "section": "\ud83d\udee1\ufe0f Protection & Safety",
     "alert_level": "\u2757",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "5037d9db",
-    "created_date": "2025-07-20T17:30:58.241936",
-    "last_updated": "2025-07-21T08:03:06.517589",
+    "version_hash": "0bd9576d",
+    "created_date": "2025-07-24T09:32:37.437479",
+    "last_updated": "2025-07-24T09:32:37.437480",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -3230,6 +3232,24 @@
   },
   "RULE-179": {
     "rule_id": "RULE-179",
+    "content": "**Workflows** \u2192 `/brain/workflows/` (intent-registry.md, prompt-history.md)",
+    "section": "\ud83d\udee1\ufe0f Protection & Safety",
+    "alert_level": "\u2757",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "5037d9db",
+    "created_date": "2025-07-24T09:32:37.437502",
+    "last_updated": "2025-07-24T09:32:37.437503",
+    "tags": [],
+    "phase_relevance": [
+      "foundation",
+      "intelligence",
+      "optimization"
+    ]
+  },
+  "RULE-180": {
+    "rule_id": "RULE-180",
     "content": "**Modules** \u2192 `/brain/modules/` (intelligence capabilities)",
     "section": "\ud83d\udee1\ufe0f Protection & Safety",
     "alert_level": "\u2757",
@@ -3237,8 +3257,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "e1efafb6",
-    "created_date": "2025-07-20T17:30:58.241980",
-    "last_updated": "2025-07-21T08:03:06.517611",
+    "created_date": "2025-07-24T09:32:37.437533",
+    "last_updated": "2025-07-24T09:32:37.437534",
     "tags": [
       "#module"
     ],
@@ -3246,8 +3266,8 @@
       "intelligence"
     ]
   },
-  "RULE-180": {
-    "rule_id": "RULE-180",
+  "RULE-181": {
+    "rule_id": "RULE-181",
     "content": "**Cache** \u2192 `/brain/cache/` (Supabase-backed volatile memory)",
     "section": "\ud83d\udee1\ufe0f Protection & Safety",
     "alert_level": "\u2757",
@@ -3255,8 +3275,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "76fa9464",
-    "created_date": "2025-07-20T17:30:58.242035",
-    "last_updated": "2025-07-21T08:03:06.517632",
+    "created_date": "2025-07-24T09:32:37.437556",
+    "last_updated": "2025-07-24T09:32:37.437557",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -3264,8 +3284,8 @@
       "optimization"
     ]
   },
-  "RULE-181": {
-    "rule_id": "RULE-181",
+  "RULE-182": {
+    "rule_id": "RULE-182",
     "content": "**Research** \u2192 `/research/` (Jina-scraped documentation findings - organized by tech)",
     "section": "\ud83d\udee1\ufe0f Protection & Safety",
     "alert_level": "\u2757",
@@ -3273,30 +3293,12 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "0c377e86",
-    "created_date": "2025-07-20T17:30:58.242216",
-    "last_updated": "2025-07-21T08:03:06.517656",
+    "created_date": "2025-07-24T09:32:37.437603",
+    "last_updated": "2025-07-24T09:32:37.437605",
     "tags": [
       "#jina",
-      "#docs",
-      "#research"
-    ],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-182": {
-    "rule_id": "RULE-182",
-    "content": "**Research Capability**: Can research, understand, and implement ANY idea",
-    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "2d90cf64",
-    "created_date": "2025-07-20T17:30:58.242262",
-    "last_updated": "2025-07-21T08:03:06.517769",
-    "tags": [
-      "#research"
+      "#research",
+      "#docs"
     ],
     "phase_relevance": [
       "research"
@@ -3304,6 +3306,24 @@
   },
   "RULE-183": {
     "rule_id": "RULE-183",
+    "content": "**Research Capability**: Can research, understand, and implement ANY idea",
+    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "2d90cf64",
+    "created_date": "2025-07-24T09:32:37.437786",
+    "last_updated": "2025-07-24T09:32:37.437788",
+    "tags": [
+      "#research"
+    ],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-184": {
+    "rule_id": "RULE-184",
     "content": "**Intelligence Maturity**: 96% - Near-human collaborative intelligence",
     "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
     "alert_level": "\u2139\ufe0f",
@@ -3311,16 +3331,16 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "4569c0c7",
-    "created_date": "2025-07-20T17:30:58.242302",
-    "last_updated": "2025-07-21T08:03:06.517792",
+    "created_date": "2025-07-24T09:32:37.437813",
+    "last_updated": "2025-07-24T09:32:37.437813",
     "tags": [],
     "phase_relevance": [
-      "research",
-      "intelligence"
+      "intelligence",
+      "research"
     ]
   },
-  "RULE-184": {
-    "rule_id": "RULE-184",
+  "RULE-185": {
+    "rule_id": "RULE-185",
     "content": "**Module Coordination**: 100% - All modules work as unified system",
     "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
     "alert_level": "\u2139\ufe0f",
@@ -3328,8 +3348,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "915ae911",
-    "created_date": "2025-07-20T17:30:58.242342",
-    "last_updated": "2025-07-21T08:03:06.517816",
+    "created_date": "2025-07-24T09:32:37.437835",
+    "last_updated": "2025-07-24T09:32:37.437836",
     "tags": [
       "#module"
     ],
@@ -3337,8 +3357,8 @@
       "research"
     ]
   },
-  "RULE-185": {
-    "rule_id": "RULE-185",
+  "RULE-186": {
+    "rule_id": "RULE-186",
     "content": "**Learning Velocity**: Continuous improvement with every task",
     "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
     "alert_level": "\u2139\ufe0f",
@@ -3346,24 +3366,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "0472f336",
-    "created_date": "2025-07-20T17:30:58.242377",
-    "last_updated": "2025-07-21T08:03:06.517839",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-186": {
-    "rule_id": "RULE-186",
-    "content": "**Success Rate**: 95%+ implementation success",
-    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "8b6493f3",
-    "created_date": "2025-07-20T17:30:58.242418",
-    "last_updated": "2025-07-21T08:03:06.517882",
+    "created_date": "2025-07-24T09:32:37.437857",
+    "last_updated": "2025-07-24T09:32:37.437857",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -3371,15 +3375,15 @@
   },
   "RULE-187": {
     "rule_id": "RULE-187",
-    "content": "**Innovation Capacity**: Generates novel solutions through cross-domain synthesis",
+    "content": "**Success Rate**: 95%+ implementation success",
     "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "2e8b1b01",
-    "created_date": "2025-07-20T17:30:58.242477",
-    "last_updated": "2025-07-21T08:03:06.517921",
+    "version_hash": "8b6493f3",
+    "created_date": "2025-07-24T09:32:37.437877",
+    "last_updated": "2025-07-24T09:32:37.437878",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -3387,6 +3391,22 @@
   },
   "RULE-188": {
     "rule_id": "RULE-188",
+    "content": "**Innovation Capacity**: Generates novel solutions through cross-domain synthesis",
+    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "2e8b1b01",
+    "created_date": "2025-07-24T09:32:37.437931",
+    "last_updated": "2025-07-24T09:32:37.437932",
+    "tags": [],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-189": {
+    "rule_id": "RULE-189",
     "content": "**Research Speed**: 10x faster than manual research (Jina-powered)",
     "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
     "alert_level": "\u2139\ufe0f",
@@ -3394,8 +3414,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "032359f5",
-    "created_date": "2025-07-20T17:30:58.242526",
-    "last_updated": "2025-07-21T08:03:06.517953",
+    "created_date": "2025-07-24T09:32:37.437973",
+    "last_updated": "2025-07-24T09:32:37.437974",
     "tags": [
       "#jina",
       "#research"
@@ -3404,8 +3424,8 @@
       "research"
     ]
   },
-  "RULE-189": {
-    "rule_id": "RULE-189",
+  "RULE-190": {
+    "rule_id": "RULE-190",
     "content": "**Analysis Depth**: O1-style reasoning with multi-perspective synthesis",
     "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
     "alert_level": "\u2139\ufe0f",
@@ -3413,24 +3433,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "1a789842",
-    "created_date": "2025-07-20T17:30:58.242564",
-    "last_updated": "2025-07-21T08:03:06.517985",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-190": {
-    "rule_id": "RULE-190",
-    "content": "**Implementation Success**: 95%+ first-attempt success rate",
-    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "7b0e6c05",
-    "created_date": "2025-07-20T17:30:58.242603",
-    "last_updated": "2025-07-21T08:03:06.518015",
+    "created_date": "2025-07-24T09:32:37.437998",
+    "last_updated": "2025-07-24T09:32:37.437999",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -3438,15 +3442,15 @@
   },
   "RULE-191": {
     "rule_id": "RULE-191",
-    "content": "**Learning Integration**: Every task improves future performance",
+    "content": "**Implementation Success**: 95%+ first-attempt success rate",
     "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "c42d76ba",
-    "created_date": "2025-07-20T17:30:58.242642",
-    "last_updated": "2025-07-21T08:03:06.518046",
+    "version_hash": "7b0e6c05",
+    "created_date": "2025-07-24T09:32:37.438020",
+    "last_updated": "2025-07-24T09:32:37.438020",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -3454,15 +3458,15 @@
   },
   "RULE-192": {
     "rule_id": "RULE-192",
-    "content": "**Innovation Generation**: Creates solutions beyond initial requirements",
+    "content": "**Learning Integration**: Every task improves future performance",
     "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "f4f6daa8",
-    "created_date": "2025-07-20T17:30:58.242814",
-    "last_updated": "2025-07-21T08:03:06.518072",
+    "version_hash": "c42d76ba",
+    "created_date": "2025-07-24T09:32:37.438041",
+    "last_updated": "2025-07-24T09:32:37.438042",
     "tags": [],
     "phase_relevance": [
       "research"
@@ -3470,6 +3474,22 @@
   },
   "RULE-193": {
     "rule_id": "RULE-193",
+    "content": "**Innovation Generation**: Creates solutions beyond initial requirements",
+    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "f4f6daa8",
+    "created_date": "2025-07-24T09:32:37.438063",
+    "last_updated": "2025-07-24T09:32:37.438064",
+    "tags": [],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-194": {
+    "rule_id": "RULE-194",
     "content": "*Auto-Loading Triggers**: Agent architecture, complex workflows (3+ files), error recovery",
     "section": "\ud83c\udfaa System Integration Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -3477,26 +3497,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "3e7bd817",
-    "created_date": "2025-07-20T17:30:58.242872",
-    "last_updated": "2025-07-21T08:03:06.518180",
-    "tags": [],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-194": {
-    "rule_id": "RULE-194",
-    "content": "*Auto-Loading Triggers**: Idea input, PRP creation, project scaffolding, success tracking",
-    "section": "\ud83c\udfaa System Integration Architecture",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "b3ff56b9",
-    "created_date": "2025-07-20T17:30:58.242930",
-    "last_updated": "2025-07-21T08:03:06.518208",
+    "created_date": "2025-07-24T09:32:37.438169",
+    "last_updated": "2025-07-24T09:32:37.438169",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -3506,33 +3508,15 @@
   },
   "RULE-195": {
     "rule_id": "RULE-195",
-    "content": "*Auto-Loading Triggers**: Research needed, PRP creation, pattern detection, quality validation",
+    "content": "*Auto-Loading Triggers**: Idea input, PRP creation, project scaffolding, success tracking",
     "section": "\ud83c\udfaa System Integration Architecture",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "2a507e16",
-    "created_date": "2025-07-20T17:30:58.242984",
-    "last_updated": "2025-07-21T08:03:06.518260",
-    "tags": [
-      "#research"
-    ],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-196": {
-    "rule_id": "RULE-196",
-    "content": "*Auto-Loading Triggers**: Task updates, system growth, completion verification",
-    "section": "\ud83c\udfaa System Integration Architecture",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "0f42b281",
-    "created_date": "2025-07-20T17:30:58.243056",
-    "last_updated": "2025-07-21T08:03:06.518293",
+    "version_hash": "b3ff56b9",
+    "created_date": "2025-07-24T09:32:37.438196",
+    "last_updated": "2025-07-24T09:32:37.438196",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -3540,17 +3524,35 @@
       "optimization"
     ]
   },
-  "RULE-197": {
-    "rule_id": "RULE-197",
-    "content": "--",
+  "RULE-196": {
+    "rule_id": "RULE-196",
+    "content": "*Auto-Loading Triggers**: Research needed, PRP creation, pattern detection, quality validation",
     "section": "\ud83c\udfaa System Integration Architecture",
     "alert_level": "\u2139\ufe0f",
     "last_used": null,
     "usage_count": 0,
     "compliance_score": 1.0,
-    "version_hash": "cfab1ba8",
-    "created_date": "2025-07-20T17:30:58.243116",
-    "last_updated": "2025-07-21T08:03:06.518310",
+    "version_hash": "2a507e16",
+    "created_date": "2025-07-24T09:32:37.438222",
+    "last_updated": "2025-07-24T09:32:37.438222",
+    "tags": [
+      "#research"
+    ],
+    "phase_relevance": [
+      "research"
+    ]
+  },
+  "RULE-197": {
+    "rule_id": "RULE-197",
+    "content": "*Auto-Loading Triggers**: Task updates, system growth, completion verification",
+    "section": "\ud83c\udfaa System Integration Architecture",
+    "alert_level": "\u2139\ufe0f",
+    "last_used": null,
+    "usage_count": 0,
+    "compliance_score": 1.0,
+    "version_hash": "0f42b281",
+    "created_date": "2025-07-24T09:32:37.438246",
+    "last_updated": "2025-07-24T09:32:37.438247",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -3560,263 +3562,6 @@
   },
   "RULE-198": {
     "rule_id": "RULE-198",
-    "content": "*AAI Research Engine v3.0 | Where Ideas Become Reality | The Ultimate III: Idea \u2192 Implementation \u2192 Innovation**",
-    "section": "\ud83c\udfaa System Integration Architecture",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "f68c3b10",
-    "created_date": "2025-07-20T17:30:58.243189",
-    "last_updated": "2025-07-21T08:03:06.518342",
-    "tags": [
-      "#research"
-    ],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-199": {
-    "rule_id": "RULE-199",
-    "content": "There is nothing that cannot be thought of, learned, and implemented by this system.*",
-    "section": "\ud83c\udfaa System Integration Architecture",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "4b9585b0",
-    "created_date": "2025-07-21T07:58:25.220328",
-    "last_updated": "2025-07-21T08:03:06.518365",
-    "tags": [],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-200": {
-    "rule_id": "RULE-200",
-    "content": "**Module Coordination**: 100% - All modules work as unified system",
-    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "915ae911",
-    "created_date": "2025-07-21T07:58:25.220351",
-    "last_updated": "2025-07-21T07:58:25.220352",
-    "tags": [
-      "#module"
-    ],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-201": {
-    "rule_id": "RULE-201",
-    "content": "**Learning Velocity**: Continuous improvement with every task",
-    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "0472f336",
-    "created_date": "2025-07-21T07:58:25.220373",
-    "last_updated": "2025-07-21T07:58:25.220373",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-202": {
-    "rule_id": "RULE-202",
-    "content": "**Success Rate**: 95%+ implementation success",
-    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "8b6493f3",
-    "created_date": "2025-07-21T07:58:25.220393",
-    "last_updated": "2025-07-21T07:58:25.220394",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-203": {
-    "rule_id": "RULE-203",
-    "content": "**Innovation Capacity**: Generates novel solutions through cross-domain synthesis",
-    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "2e8b1b01",
-    "created_date": "2025-07-21T07:58:25.220417",
-    "last_updated": "2025-07-21T07:58:25.220417",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-204": {
-    "rule_id": "RULE-204",
-    "content": "**Research Speed**: 10x faster than manual research (Jina-powered)",
-    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "032359f5",
-    "created_date": "2025-07-21T07:58:25.220439",
-    "last_updated": "2025-07-21T07:58:25.220439",
-    "tags": [
-      "#jina",
-      "#research"
-    ],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-205": {
-    "rule_id": "RULE-205",
-    "content": "**Analysis Depth**: O1-style reasoning with multi-perspective synthesis",
-    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "1a789842",
-    "created_date": "2025-07-21T07:58:25.220461",
-    "last_updated": "2025-07-21T07:58:25.220461",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-206": {
-    "rule_id": "RULE-206",
-    "content": "**Implementation Success**: 95%+ first-attempt success rate",
-    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "7b0e6c05",
-    "created_date": "2025-07-21T07:58:25.220485",
-    "last_updated": "2025-07-21T07:58:25.220486",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-207": {
-    "rule_id": "RULE-207",
-    "content": "**Learning Integration**: Every task improves future performance",
-    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "c42d76ba",
-    "created_date": "2025-07-21T07:58:25.220519",
-    "last_updated": "2025-07-21T07:58:25.220520",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-208": {
-    "rule_id": "RULE-208",
-    "content": "**Innovation Generation**: Creates solutions beyond initial requirements",
-    "section": "\ud83c\udfaf Current System Status - Research Engine Metrics",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "f4f6daa8",
-    "created_date": "2025-07-21T07:58:25.221063",
-    "last_updated": "2025-07-21T07:58:25.221066",
-    "tags": [],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-209": {
-    "rule_id": "RULE-209",
-    "content": "*Auto-Loading Triggers**: Agent architecture, complex workflows (3+ files), error recovery",
-    "section": "\ud83c\udfaa System Integration Architecture",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "3e7bd817",
-    "created_date": "2025-07-21T07:58:25.221256",
-    "last_updated": "2025-07-21T07:58:25.221258",
-    "tags": [],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-210": {
-    "rule_id": "RULE-210",
-    "content": "*Auto-Loading Triggers**: Idea input, PRP creation, project scaffolding, success tracking",
-    "section": "\ud83c\udfaa System Integration Architecture",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "b3ff56b9",
-    "created_date": "2025-07-21T07:58:25.221547",
-    "last_updated": "2025-07-21T07:58:25.221549",
-    "tags": [],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-211": {
-    "rule_id": "RULE-211",
-    "content": "*Auto-Loading Triggers**: Research needed, PRP creation, pattern detection, quality validation",
-    "section": "\ud83c\udfaa System Integration Architecture",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "2a507e16",
-    "created_date": "2025-07-21T07:58:25.221737",
-    "last_updated": "2025-07-21T07:58:25.221739",
-    "tags": [
-      "#research"
-    ],
-    "phase_relevance": [
-      "research"
-    ]
-  },
-  "RULE-212": {
-    "rule_id": "RULE-212",
-    "content": "*Auto-Loading Triggers**: Task updates, system growth, completion verification",
-    "section": "\ud83c\udfaa System Integration Architecture",
-    "alert_level": "\u2139\ufe0f",
-    "last_used": null,
-    "usage_count": 0,
-    "compliance_score": 1.0,
-    "version_hash": "0f42b281",
-    "created_date": "2025-07-21T07:58:25.221790",
-    "last_updated": "2025-07-21T07:58:25.221790",
-    "tags": [],
-    "phase_relevance": [
-      "foundation",
-      "intelligence",
-      "optimization"
-    ]
-  },
-  "RULE-213": {
-    "rule_id": "RULE-213",
     "content": "--",
     "section": "\ud83c\udfaa System Integration Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -3824,8 +3569,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "cfab1ba8",
-    "created_date": "2025-07-21T07:58:25.221884",
-    "last_updated": "2025-07-21T07:58:25.221886",
+    "created_date": "2025-07-24T09:32:37.438273",
+    "last_updated": "2025-07-24T09:32:37.438273",
     "tags": [],
     "phase_relevance": [
       "foundation",
@@ -3833,8 +3578,8 @@
       "optimization"
     ]
   },
-  "RULE-214": {
-    "rule_id": "RULE-214",
+  "RULE-199": {
+    "rule_id": "RULE-199",
     "content": "*AAI Research Engine v3.0 | Where Ideas Become Reality | The Ultimate III: Idea \u2192 Implementation \u2192 Innovation**",
     "section": "\ud83c\udfaa System Integration Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -3842,8 +3587,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "f68c3b10",
-    "created_date": "2025-07-21T07:58:25.222008",
-    "last_updated": "2025-07-21T07:58:25.222009",
+    "created_date": "2025-07-24T09:32:37.438306",
+    "last_updated": "2025-07-24T09:32:37.438307",
     "tags": [
       "#research"
     ],
@@ -3851,8 +3596,8 @@
       "research"
     ]
   },
-  "RULE-215": {
-    "rule_id": "RULE-215",
+  "RULE-200": {
+    "rule_id": "RULE-200",
     "content": "There is nothing that cannot be thought of, learned, and implemented by this system.*",
     "section": "\ud83c\udfaa System Integration Architecture",
     "alert_level": "\u2139\ufe0f",
@@ -3860,8 +3605,8 @@
     "usage_count": 0,
     "compliance_score": 1.0,
     "version_hash": "4b9585b0",
-    "created_date": "2025-07-21T07:58:25.222049",
-    "last_updated": "2025-07-21T07:58:25.222050",
+    "created_date": "2025-07-24T09:32:37.438331",
+    "last_updated": "2025-07-24T09:32:37.438331",
     "tags": [],
     "phase_relevance": [
       "foundation",

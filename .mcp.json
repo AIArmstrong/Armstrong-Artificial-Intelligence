@@ -1,0 +1,49 @@
+{
+  "mcpServers": {
+    "semgrep": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "--init",
+        "--pull=always",
+        "-v",
+        "/mnt/c/Users/Brandon/AAI:/workspace:ro",
+        "-w",
+        "/workspace",
+        "-e",
+        "SEMGREP_APP_TOKEN",
+        "ghcr.io/semgrep/mcp:latest",
+        "-t",
+        "stdio"
+      ],
+      "env": {
+        "SEMGREP_APP_TOKEN": "${SEMGREP_APP_TOKEN}"
+      }
+    },
+    "playwright": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "--init",
+        "--pull=always",
+        "-v",
+        "/mnt/c/Users/Brandon/AAI/playwright-data:/tmp/playwright-data",
+        "mcr.microsoft.com/playwright/mcp:latest"
+      ]
+    },
+    "ref": {
+      "type": "http",
+      "url": "https://api.ref.tools/mcp?apiKey=ref-cf5e4f388d481fe913a6"
+    },
+    "context7": {
+      "command": "npx",
+      "args": [
+        "@upstash/context7-mcp@latest"
+      ]
+    }
+  }
+}

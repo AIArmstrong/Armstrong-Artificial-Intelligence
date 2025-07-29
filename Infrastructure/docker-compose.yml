@@ -1,0 +1,43 @@
+version: '3.8'
+
+services:
+  aai-app:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    container_name: aai-development
+    ports:
+      - "8000:8000"
+      - "5000:5000"
+    volumes:
+      - .:/workspace
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - PYTHONPATH=/workspace
+      - DOCKER_HOST=unix:///var/run/docker.sock
+    working_dir: /workspace
+    command: tail -f /dev/null
+
+  postgres:
+    image: postgres:15
+    container_name: aai-postgres
+    environment:
+      POSTGRES_DB: aai_db
+      POSTGRES_USER: aai_user
+      POSTGRES_PASSWORD: aai_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+    container_name: aai-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
+volumes:
+  postgres_data:
+  redis_data:

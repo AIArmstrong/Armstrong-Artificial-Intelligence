@@ -1,0 +1,52 @@
+{
+  "mcpServers": {
+    "semgrep": {
+      "command": "docker",
+      "args": [
+        "run", "-i", "--rm", "--init", 
+        "--pull=always",
+        "-v", "${PWD}:/workspace:ro",
+        "-w", "/workspace",
+        "-e", "SEMGREP_APP_TOKEN",
+        "ghcr.io/semgrep/mcp:latest",
+        "-t", "stdio"
+      ],
+      "env": {
+        "SEMGREP_APP_TOKEN": "${SEMGREP_APP_TOKEN}"
+      }
+    },
+    "exa": {
+      "command": "docker",
+      "args": [
+        "run", "-i", "--rm", "--init",
+        "--pull=always",
+        "-e", "EXA_API_KEY",
+        "node:18-alpine",
+        "sh", "-c",
+        "npm install -g exa-mcp-server && exa-mcp-server"
+      ],
+      "env": {
+        "EXA_API_KEY": "${EXA_API_KEY}"
+      }
+    },
+    "playwright": {
+      "command": "docker", 
+      "args": [
+        "run", "-i", "--rm", "--init",
+        "--pull=always",
+        "-v", "./playwright-data:/tmp/playwright-data",
+        "mcr.microsoft.com/playwright/mcp:latest"
+      ]
+    },
+    "ref": {
+      "type": "http",
+      "url": "https://api.ref.tools/mcp?apiKey=ref-cf5e4f388d481fe913a6"
+    },
+    "context7": {
+      "command": "npx",
+      "args": [
+        "@upstash/context7-mcp@latest"
+      ]
+    }
+  }
+}

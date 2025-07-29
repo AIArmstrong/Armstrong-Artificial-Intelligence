@@ -1,5 +1,7 @@
 # /log Command - Intelligent Context Management System
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## Purpose
 Intelligent logging system that auto-routes content based on tags, detects contradictions, and maintains dynamic system memory.
 

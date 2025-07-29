@@ -5,6 +5,8 @@ description: "Load and analyze project context, configurations, and dependencies
 
 # /sc:load - Project Context Loading
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## Purpose
 Load and analyze project context, configurations, dependencies, and environment setup.
 

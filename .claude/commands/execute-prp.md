@@ -1,5 +1,7 @@
 # Execute BASE PRP
 
+**IMPORTANT: First read /mnt/c/Users/Brandon/AAI/CLAUDE.md for system context and protocols.**
+
 Implement a feature using using the PRP file.
 
 ## PRP File: $ARGUMENTS

@@ -1,0 +1,38 @@
+# YouTube Multi-Video Analyzer Dependencies
+# Core framework dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# HTTP and API dependencies
+aiohttp==3.9.1
+aiofiles==23.2.1
+httpx==0.25.2
+
+# Data processing and analysis
+asyncio-throttle==1.0.2
+tenacity==8.2.3
+
+# Testing dependencies
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-mock==3.12.0
+
+# Development and quality assurance
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1
+
+# AAI Brain integration (optional)
+# openrouter-python==1.0.0  # Custom package when available
+
+# Video content extraction
+youtube-transcript-api==1.2.1
+yt-dlp==2025.7.21
+
+# Additional utilities
+click==8.1.7
+rich==13.7.0
+structlog==23.2.0

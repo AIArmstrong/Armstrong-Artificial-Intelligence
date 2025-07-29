@@ -1,0 +1,54 @@
+{
+  "mcpServers": {
+    "semgrep": {
+      "command": "docker",
+      "args": [
+        "run", "-i", "--rm", "--init",
+        "--pull=always",
+        "-v", "C:\\Users\\Brandon\\AAI:/workspace:ro",
+        "-w", "/workspace",
+        "-e", "SEMGREP_APP_TOKEN",
+        "ghcr.io/semgrep/mcp:latest",
+        "-t", "stdio"
+      ],
+      "env": {
+        "SEMGREP_APP_TOKEN": "YOUR_SEMGREP_TOKEN_HERE"
+      }
+    },
+    "exa": {
+      "command": "docker",
+      "args": [
+        "run", "-i", "--rm", "--init",
+        "-e", "EXA_API_KEY",
+        "node:18-alpine",
+        "sh", "-c",
+        "npm install -g exa-mcp-server && exa-mcp-server"
+      ],
+      "env": {
+        "EXA_API_KEY": "YOUR_EXA_API_KEY_HERE"
+      }
+    },
+    "playwright": {
+      "command": "docker",
+      "args": [
+        "run", "-i", "--rm", "--init",
+        "--pull=always",
+        "-v", "C:\\Users\\Brandon\\AAI\\mcp-servers\\playwright-data:/tmp/playwright-data",
+        "mcr.microsoft.com/playwright/mcp:latest"
+      ]
+    },
+    "ref": {
+      "command": "docker",
+      "args": [
+        "run", "-i", "--rm", "--init",
+        "-e", "REF_API_KEY",
+        "node:18-alpine",
+        "sh", "-c",
+        "npm install -g ref-tools-mcp@latest && npx ref-tools-mcp@latest"
+      ],
+      "env": {
+        "REF_API_KEY": "YOUR_REF_API_KEY_HERE"
+      }
+    }
+  }
+}

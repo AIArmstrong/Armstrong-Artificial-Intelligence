@@ -7,6 +7,8 @@ creative-cortex: [Content_Intelligence, Technical_Analysis, Multi_Format_Output]
 
 # 🎥 /youtube - AI-POWERED VIDEO ANALYSIS ENGINE
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## 🧠 INTELLIGENCE SYSTEM
 **Stage 1**: YouTube video processing with transcript extraction  
 **Stage 2**: 4 Intelligence layers (MEMORY + REASONING + RESEARCH + FOUNDATION)  

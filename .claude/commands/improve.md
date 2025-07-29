@@ -5,6 +5,8 @@ description: "Apply systematic improvements to code quality, performance, and ma
 
 # /sc:improve - Code Improvement
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## Purpose
 Apply systematic improvements to code quality, performance, maintainability, and best practices.
 

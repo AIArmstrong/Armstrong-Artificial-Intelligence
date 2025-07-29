@@ -7,6 +7,8 @@ compatibility: ["1.0.0", "2.0.0", "3.0.0"]
 
 # 🏛️ SUPREME COMMAND SYSTEM CONFIGURATION
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## 🔄 BACKWARD COMPATIBILITY FRAMEWORK
 
 ### Stage-Based Execution Architecture

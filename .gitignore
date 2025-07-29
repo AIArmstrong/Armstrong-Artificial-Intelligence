@@ -33,6 +33,11 @@ venv/
 env/
 ENV/
 github-analyzer-env/
+neural_env/
+*/venv/
+projects/*/venv/
+supabase/venv/
+aai_r1_env/
 
 # IDE
 .vscode/

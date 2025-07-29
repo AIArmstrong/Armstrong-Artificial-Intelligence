@@ -5,6 +5,8 @@ description: "Break complex tasks into coordinated subtasks with efficient execu
 
 # /sc:spawn - Task Orchestration
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## Purpose
 Decompose complex requests into manageable subtasks and coordinate their execution.
 

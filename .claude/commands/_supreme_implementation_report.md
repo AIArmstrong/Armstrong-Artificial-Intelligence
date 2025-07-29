@@ -1,5 +1,7 @@
 # 🏆 SUPREME COMMAND IMPLEMENTATION REPORT
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## 📊 IMPLEMENTATION SUMMARY
 
 ### ✅ **COMPLETED ENHANCEMENTS**

@@ -5,6 +5,8 @@ description: "Generate comprehensive project documentation and knowledge base"
 
 # /sc:index - Project Documentation
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## Purpose
 Create and maintain comprehensive project documentation, indexes, and knowledge bases.
 

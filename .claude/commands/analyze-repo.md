@@ -1,5 +1,7 @@
 # /analyze-repo - Enhanced Repository Analysis
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## Purpose
 Perform comprehensive intelligent repository analysis using the Enhanced Repository Analyzer system. Provides deep code understanding, semantic analysis, performance metrics, and integration recommendations with 60-80% I/O performance improvements.
 

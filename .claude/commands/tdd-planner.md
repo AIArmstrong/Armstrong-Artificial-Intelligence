@@ -5,6 +5,8 @@ description: "Test-driven development planning with dependency mapping and tacti
 
 # /sc:tdd-planner - TDD Planning & Dashboard Management
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## Purpose
 Analyze requirements and generate structured test-driven development plans with dependency mapping, while maintaining tactical dashboard synchronization.
 

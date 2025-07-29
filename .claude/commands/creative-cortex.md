@@ -1,5 +1,7 @@
 # Creative Cortex - Enhanced Ideation System
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## Description
 Activates the enhanced Creative Cortex system with neural thinking modes, divergence trees, lifecycle tracking, and research integration.
 

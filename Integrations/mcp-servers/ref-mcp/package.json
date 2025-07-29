@@ -1,0 +1,13 @@
+{
+  "name": "ref-mcp-server-wrapper",
+  "version": "1.0.0",
+  "description": "Ref Tools MCP Server Docker Wrapper",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.18.2",
+    "http-proxy-middleware": "^2.0.6"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}

@@ -5,6 +5,8 @@ description: "Build, compile, and package projects with error handling and optim
 
 # /sc:build - Project Building
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## Purpose
 Build, compile, and package projects with comprehensive error handling and optimization.
 

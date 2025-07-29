@@ -5,6 +5,8 @@ description: "Create focused documentation for specific components or features"
 
 # /sc:document - Focused Documentation
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## Purpose
 Generate precise, focused documentation for specific components, functions, or features.
 

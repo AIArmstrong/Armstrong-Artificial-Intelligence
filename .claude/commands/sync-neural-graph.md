@@ -1,5 +1,7 @@
 # Sync Neural Decision Graph
 
+**IMPORTANT: First read /mnt/c/Users/Brandon/AAI/CLAUDE.md for system context and protocols.**
+
 ## Description
 Automatically synchronizes the neural decision graph (decision-trace.mmd) with the latest entries from explain.md, incorporating confidence scoring, WHY rationale journaling, and feedback loop integration.
 

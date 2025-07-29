@@ -7,6 +7,8 @@ creative-cortex: [Root_Cause_Diff_Mapper, Proactive_Alert_Generator, Automated_R
 
 # 🚀 SUPREME /troubleshoot - ULTRA-INTELLIGENT DIAGNOSTIC SYSTEM
 
+**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+
 ## 🧠 TRIPLE-LAYER INTELLIGENCE SYSTEM
 **Stage 1**: Core diagnostic capabilities with systematic troubleshooting  
 **Stage 2**: 5 Intelligence layers (REASONING + RESEARCH + MEMORY + FOUNDATION + HYBRID_RAG)  
