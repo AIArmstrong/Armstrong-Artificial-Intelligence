@@ -1,0 +1,104 @@
+# Hearth & Home Website - Docker Compose Configuration
+# Production-ready setup with HTTPS and monitoring
+
+version: '3.8'
+
+services:
+  # Main Website Service
+  hearth-home-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: production
+    container_name: hearth-home-website
+    restart: unless-stopped
+    
+    ports:
+      - "80:80"       # HTTP (redirects to HTTPS)
+      - "8443:8443"   # HTTPS (main port)
+      - "443:443"     # Standard HTTPS port
+    
+    volumes:
+      # Persistent logs
+      - ./logs:/var/log/nginx
+      # SSL certificates (for production, mount real certificates)
+      - ./ssl:/etc/nginx/ssl:ro
+      # Website content (for development hot-reload)
+      - ./:/usr/share/nginx/html:ro
+    
+    environment:
+      - NGINX_ENVSUBST_OUTPUT_DIR=/etc/nginx/conf.d
+      - NGINX_ENVSUBST_TEMPLATE_DIR=/etc/nginx/templates
+      - SERVER_NAME=localhost
+      - SSL_PROTOCOLS=TLSv1.2 TLSv1.3
+    
+    healthcheck:
+      test: ["CMD", "curl", "-f", "https://localhost:8443/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    
+    labels:
+      - "com.docker.compose.service=hearth-home-web"
+      - "description=Hearth & Home Real Estate Investment Website"
+      - "maintainer=Hearth & Home IT Team"
+      - "version=1.0.0"
+    
+    # Security settings
+    security_opt:
+      - no-new-privileges:true
+    
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+          cpus: '1.0'
+        reservations:
+          memory: 256M
+          cpus: '0.5'
+    
+    networks:
+      - hearth-home-network
+
+  # Log monitoring (optional)
+  log-viewer:
+    image: amir20/dozzle:latest
+    container_name: hearth-home-logs
+    restart: unless-stopped
+    ports:
+      - "9999:8080"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    environment:
+      - DOZZLE_LEVEL=info
+      - DOZZLE_TAILSIZE=300
+    networks:
+      - hearth-home-network
+    profiles:
+      - monitoring
+
+  # Redis for caching (optional, for future use)
+  redis-cache:
+    image: redis:7-alpine
+    container_name: hearth-home-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+    networks:
+      - hearth-home-network
+    profiles:
+      - caching
+
+networks:
+  hearth-home-network:
+    driver: bridge
+    name: hearth-home-network
+
+volumes:
+  redis-data:
+    name: hearth-home-redis-data

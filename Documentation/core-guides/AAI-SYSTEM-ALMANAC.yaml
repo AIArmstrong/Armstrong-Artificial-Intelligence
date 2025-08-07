@@ -1,15 +1,62 @@
-version: '2.0'
-last_updated: '2025-07-28'
+version: '2.1'
+last_updated: '2025-08-07'
 system_metadata:
-  total_files_analyzed: 120
-  existing_documented_files: 636
-  newly_analyzed_files: 2
-  coverage_percentage: 45.8
-  analysis_methodology: Hephaestus Missing Files Analyzer v1.0 with Apollo YAML structure generation
+  total_files_analyzed: 432
+  existing_documented_files: 638
+  newly_analyzed_files: 3
+  coverage_percentage: 46.2
+  analysis_methodology: Hephaestus Missing Files Analyzer v1.0 with Apollo YAML structure generation + Manual EXA Research
+    Integration
   auto_update_enabled: true
   timestamp_tracking_enabled: true
-  last_manual_update: '2025-07-29 22:15:00'
+  last_manual_update: '2025-07-31 08:38:00'
+  recent_major_enhancements: Roman Command Framework v3.0 with cognitive enhancement, /think command implementation
 files:
+  AI-Intelligence/brain/standards/roman-command-framework.md:
+    name: roman-command-framework.md
+    description: Divine Standard for Cognitively Aware & Creatively Reflexive Command Architecture with Creative Determinism
+      execution flow
+    file_language: markdown
+    keywords:
+    - roman_command_framework
+    - cognitive_enhancement
+    - creative_determinism
+    - gradient_coordination
+    - ambiguity_intelligence
+    - template_modularity
+    category: framework_standards
+    version: v3.0
+    enhancement_level: cognitive_supreme
+  .claude/commands/think.md:
+    name: think.md
+    description: Deep analytical thinking command with ultrathink capability and cognitive awareness using Roman Framework
+      v3.0
+    file_language: markdown
+    keywords:
+    - think_command
+    - ultrathink
+    - cognitive_execution
+    - systematic_reasoning
+    - creative_determinism
+    category: command_interface
+    version: v3.0
+    enhancement_level: cognitive_supreme
+  AI-Intelligence/brain/instructions/think.md:
+    name: think.md
+    description: Complete XML instructions for /think command implementing Creative Determinism flow with cognitive enhancement
+      components
+    file_language: xml
+    keywords:
+    - think_instructions
+    - xml_execution
+    - cognitive_phases
+    - gradient_coordination
+    - ambiguity_logging
+    - reflex_preparation
+    category: cognitive_instructions
+    version: v3.0
+    execution_phases: 5
+    token_capacity: extreme (~32K)
   AI-Intelligence/brain/modules/intelligence_layer/decision_neural.py:
     name: decision_neural.py
     description: Neural decision mapping with WHY reasoning and confidence scoring for strategic architectural choices
@@ -326,15 +373,20 @@ files:
     category: configuration
   .claude/commands/analyze.md:
     name: analyze.md
-    description: Roman Command System integration for /analyze with real OpenRouter agent deployment and 90%+ token savings
+    description: /analyze - Parallel-Aware Code Analysis
     file_language: markdown
     keywords:
-    - analyze
-    - command
-    - roman
-    - openrouter
-    - token_savings
-    category: commands
+    - documentation
+    - 'intelligence directive  '
+    - purpose
+    - v3.5 enhancements
+    - /analyze - parallel-aware code analysis
+    - markdown
+    - pre-task awareness protocol
+    category: claude_system
+    complexity_score: 7
+    size_kb: 2.3
+    last_modified: '2025-08-05 18:51:53'
   Documentation/README.md:
     name: README.md
     description: Dynamic documentation system with official source documentation and auto-generated operational guides
@@ -407,17 +459,21 @@ files:
     category: documentation
   AI-Intelligence/brain/workflows/feedback-learning.md:
     name: feedback-learning.md
-    description: Contains evidence of Roman Command System deploying 6 real agents with 2,158 tokens (Step 5 Parameter Mismatch
-      fix)
+    description: Feedback Learning System
     file_language: markdown
     keywords:
-    - feedback
-    - learning
-    - roman
-    - agents
-    - tokens
-    - parameter_mismatch
-    category: workflows
+    - documentation
+    - feedback learning system
+    - 2025-08-04t18:30:00z | v4-agent-verbosity | critical pattern | agent verbosity disease - multi-agent efficiency drops
+      due to aesthetic verbosity over functional communication (#learn)
+    - purpose
+    - format
+    - markdown
+    - learning events
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 96.3
+    last_modified: '2025-08-05 11:45:38'
   AI-Intelligence/brain/modules/analysis_layer/enhanced_repository_analyzer.py:
     name: enhanced_repository_analyzer.py
     description: AAI Brain module providing analysis and evaluation intelligence layer functionality
@@ -2046,6 +2102,4708 @@ files:
     complexity_score: 7
     size_kb: 4.4
     last_modified: '2025-07-28 21:20:34'
+  workflow-breakdown-framework-questionnaire.md:
+    name: workflow-breakdown-framework-questionnaire.md
+    description: AAI Universal Workflow Breakdown Framework - Discovery questionnaire with 8 strategic sections for creating
+      systematic command sequences with extreme precision
+    file_language: markdown
+    keywords:
+    - workflow-breakdown
+    - command-framework
+    - precision-execution
+    - systematic-approach
+    - ai-workflow-patterns
+    - sequential-orchestration
+    - multi-agent-coordination
+    category: workflow_frameworks
+    complexity_score: 9
+    size_kb: 11.2
+    last_modified: '2025-07-30 16:54:00'
+    almanac_entry_added: '2025-07-30 16:54:00'
+  Projects/ideas/n8n-wholesale-real-estate-workflows-research.md:
+    name: n8n-wholesale-real-estate-workflows-research.md
+    description: N8N Wholesale Real Estate Workflows Research Project - Comprehensive 4-phase research plan to develop 10
+      documented n8n workflows for wholesale real estate automation with GoHighLevel CRM integration
+    file_language: markdown
+    keywords:
+    - n8n-workflows
+    - wholesale-real-estate
+    - automation
+    - crm-integration
+    - research-execution
+    - workflow-automation
+    - real-estate-processes
+    category: research_projects
+    complexity_score: 8
+    size_kb: 13.6
+    last_modified: '2025-07-30 16:33:00'
+    almanac_entry_added: '2025-07-30 16:33:00'
+  .claude/hooks/sound_player.py:
+    name: sound_player.py
+    description: Bulletproof sound player for AAI notification system.
+    file_language: python
+    keywords:
+    - play
+    - main
+    - python
+    - pathlib
+    - sys
+    - AAISoundPlayer
+    - subprocess
+    - __init__
+    - os
+    category: claude_system
+    complexity_score: 9
+    size_kb: 4.8
+    last_modified: '2025-07-31 14:27:46'
+  .claude/hooks/bulletproof_sound.ps1:
+    name: bulletproof_sound.ps1
+    description: 'PowerShell script: bulletproof_sound.ps1'
+    file_language: powershell
+    keywords:
+    - powershell
+    - script
+    category: claude_system
+    complexity_score: 2
+    size_kb: 4.2
+    last_modified: '2025-07-31 14:30:11'
+  .claude/hooks/test_sound.sh:
+    name: test_sound.sh
+    description: 'Shell script: test_sound.sh'
+    file_language: shell
+    keywords:
+    - shell
+    - script
+    category: claude_system
+    complexity_score: 2
+    size_kb: 1.1
+    last_modified: '2025-07-31 14:30:25'
+  .claude/hooks/trigger_sound.sh:
+    name: trigger_sound.sh
+    description: 'Shell script: trigger_sound.sh'
+    file_language: shell
+    keywords:
+    - shell
+    - script
+    category: claude_system
+    complexity_score: 2
+    size_kb: 0.4
+    last_modified: '2025-07-31 14:31:43'
+  .claude/commands/cleanup.md:
+    name: cleanup.md
+    description: /cleanup - Filebase Cleanup Manager
+    file_language: markdown
+    keywords:
+    - roman cognitive integration
+    - intelligence directive
+    - documentation
+    - /cleanup - filebase cleanup manager
+    - markdown
+    - cognitive enhancement features
+    - purpose
+    category: claude_system
+    complexity_score: 7
+    size_kb: 1.7
+    last_modified: '2025-07-31 15:11:09'
+  AI-Intelligence/brain/instructions/cleanup.md:
+    name: cleanup.md
+    description: Cleanup Command Implementation Instructions
+    file_language: markdown
+    keywords:
+    - 'phase 1: validate (truth assessment)'
+    - documentation
+    - 'phase 2: recall (pattern recognition)'
+    - creative determinism flow implementation
+    - markdown
+    - 'phase 3: intuit (reflex preparation)'
+    - cleanup command implementation instructions
+    category: ai_intelligence_brain
+    complexity_score: 9
+    size_kb: 11.9
+    last_modified: '2025-07-31 15:12:14'
+  .claude/commands/build.md:
+    name: build.md
+    description: /build - Build Process Orchestrator
+    file_language: markdown
+    keywords:
+    - roman cognitive integration
+    - purpose
+    - markdown
+    - documentation
+    - /build - build process orchestrator
+    - intelligence directive
+    - cognitive enhancement features
+    category: claude_system
+    complexity_score: 7
+    size_kb: 1.7
+    last_modified: '2025-07-31 15:12:40'
+  AI-Intelligence/brain/instructions/build.md:
+    name: build.md
+    description: Build Command Implementation Instructions
+    file_language: markdown
+    keywords:
+    - 'phase 3: intuit (reflex preparation)'
+    - documentation
+    - 'phase 2: recall (pattern recognition)'
+    - creative determinism flow implementation
+    - 'phase 1: validate (truth assessment)'
+    - markdown
+    - build command implementation instructions
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 18.1
+    last_modified: '2025-07-31 15:13:52'
+  AI-Intelligence/brain/workflows/feedback-learning/problem-echoes.yaml:
+    name: problem-echoes.yaml
+    description: 'YAML configuration: problem-echoes.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 159.0
+    last_modified: '2025-08-04 18:26:39'
+  AI-Intelligence/brain/standards/solution-templates/v2i-protocol-video-research-methodology.md:
+    name: v2i-protocol-video-research-methodology.md
+    description: V2I Protocol Video Research Methodology - Solution Template
+    file_language: markdown
+    keywords:
+    - problem context
+    - successful implementation steps
+    - documentation
+    - v2i protocol video research methodology - solution template
+    - solution discovery
+    - 'step 1: primary access attempt'
+    - markdown
+    category: ai_intelligence_brain
+    complexity_score: 7
+    size_kb: 2.5
+    last_modified: '2025-08-01 11:24:55'
+  Implementation-Projects/Implementation Potential (Reports)/V2I-Protocol-Video-Analysis-Report-2025-08-01.md:
+    name: V2I-Protocol-Video-Analysis-Report-2025-08-01.md
+    description: V2I Protocol Video Analysis Report
+    file_language: markdown
+    keywords:
+    - executive summary
+    - v2i protocol video analysis report
+    - 'video 1: https://youtu.be/xszp9ghhuac'
+    - 'video 2: https://youtu.be/gv0whhkelse  '
+    - markdown
+    - video analysis results
+    - documentation
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 3.9
+    last_modified: '2025-08-01 11:33:47'
+  Implementation-Projects/V2I-Generated-PRPs/Claude-Code-Best-Practices-Enhancement-PRP.md:
+    name: Claude-Code-Best-Practices-Enhancement-PRP.md
+    description: PRP Metadata - Required for auto-scaffolding and integration
+    file_language: markdown
+    keywords:
+    - documentation
+    - core principles
+    - why
+    - prp metadata - required for auto-scaffolding and integration
+    - markdown
+    - goal
+    - purpose
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 16.8
+    last_modified: '2025-08-01 11:40:05'
+  Implementation-Projects/V2I-Generated-PRPs/MCP-201-Protocol-Enhancement-PRP.md:
+    name: MCP-201-Protocol-Enhancement-PRP.md
+    description: PRP Metadata - Required for auto-scaffolding and integration
+    file_language: markdown
+    keywords:
+    - core principles
+    - why
+    - prp metadata - required for auto-scaffolding and integration
+    - markdown
+    - goal
+    - purpose
+    - documentation
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 19.1
+    last_modified: '2025-08-01 11:43:11'
+  Implementation-Projects/V2I-Generated-PRPs/Headless-Automation-Framework-PRP.md:
+    name: Headless-Automation-Framework-PRP.md
+    description: PRP Metadata - Required for auto-scaffolding and integration
+    file_language: markdown
+    keywords:
+    - core principles
+    - purpose
+    - why
+    - markdown
+    - documentation
+    - goal
+    - prp metadata - required for auto-scaffolding and integration
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 21.1
+    last_modified: '2025-08-01 11:47:14'
+  Integrations/excalidraw-mcp/AAI_USE_CASES.md:
+    name: AAI_USE_CASES.md
+    description: AAI Excalidraw Integration - Use Cases & Examples
+    file_language: markdown
+    keywords:
+    - "\U0001F3AF aai-specific use cases"
+    - documentation
+    - 2. **workflow process mapping**
+    - 3. **agent orchestration diagrams**
+    - 1. **system architecture visualization**
+    - aai excalidraw integration - use cases & examples
+    - markdown
+    category: integrations
+    complexity_score: 7
+    size_kb: 4.7
+    last_modified: '2025-08-01 16:01:54'
+  Integrations/excalidraw-mcp/SETUP_GUIDE.md:
+    name: SETUP_GUIDE.md
+    description: AAI Excalidraw MCP Integration - Complete Setup Guide
+    file_language: markdown
+    keywords:
+    - '**visual canvas access**'
+    - "\U0001F680 quick start"
+    - markdown
+    - aai excalidraw mcp integration - complete setup guide
+    - documentation
+    - "1. **installation complete** \u2705"
+    - '2. **access instructions** '
+    category: integrations
+    complexity_score: 8
+    size_kb: 5.5
+    last_modified: '2025-08-01 16:02:29'
+  Integrations/excalidraw-mcp/DEMO_EXAMPLE.md:
+    name: DEMO_EXAMPLE.md
+    description: "\U0001F3A8 AAI Excalidraw MCP - Live Demo Example"
+    file_language: markdown
+    keywords:
+    - '**2. mcp integration status**'
+    - markdown
+    - documentation
+    - "\U0001F3A8 aai excalidraw mcp - live demo example"
+    - "\U0001F680 **ready to use now!**"
+    - '**1. open the live canvas**'
+    - "\U0001F4CB **access instructions**"
+    category: integrations
+    complexity_score: 7
+    size_kb: 3.4
+    last_modified: '2025-08-01 16:03:00'
+  Integrations/excalidraw-mcp/TESTING_LOG.md:
+    name: TESTING_LOG.md
+    description: Excalidraw MCP Integration - Scientific Testing Log
+    file_language: markdown
+    keywords:
+    - '**test setup**'
+    - markdown
+    - excalidraw mcp integration - scientific testing log
+    - '**hypothesis**'
+    - 'test session 1: canvas-api sync analysis'
+    - "\U0001F52C **test case 1: manual canvas creation vs api reading**"
+    - documentation
+    category: integrations
+    complexity_score: 7
+    size_kb: 4.0
+    last_modified: '2025-08-01 16:24:43'
+  Integrations/excalidraw-mcp/BIDIRECTIONAL_SYNC_ANALYSIS.md:
+    name: BIDIRECTIONAL_SYNC_ANALYSIS.md
+    description: Excalidraw MCP - Comprehensive Bidirectional Sync Analysis
+    file_language: markdown
+    keywords:
+    - markdown
+    - '**data flow mapping**'
+    - documentation
+    - "\U0001F3AF **current architecture overview**"
+    - "\U0001F52C **complete system analysis**"
+    - '**component analysis**'
+    - excalidraw mcp - comprehensive bidirectional sync analysis
+    category: integrations
+    complexity_score: 8
+    size_kb: 8.5
+    last_modified: '2025-08-01 16:27:40'
+  Implementation-Projects/Excalidraw-MCP/README.md:
+    name: README.md
+    description: Excalidraw MCP Integration - Scientific Documentation Hub
+    file_language: markdown
+    keywords:
+    - markdown
+    - documentation
+    - current status
+    - project overview
+    - excalidraw mcp integration - scientific documentation hub
+    - documentation structure
+    - "\U0001F4C1 research/"
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 2.5
+    last_modified: '2025-08-01 16:48:30'
+  Implementation-Projects/Excalidraw-MCP/Testing/scientific-testing-log.md:
+    name: scientific-testing-log.md
+    description: Excalidraw MCP Integration - Scientific Testing Log
+    file_language: markdown
+    keywords:
+    - excalidraw mcp integration - scientific testing log
+    - "\U0001F52C **test case 1: manual canvas creation vs api reading**"
+    - markdown
+    - documentation
+    - 'test session 1: canvas-api sync analysis'
+    - '**test setup**'
+    - '**hypothesis**'
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 4.0
+    last_modified: '2025-08-01 16:49:13'
+  Implementation-Projects/Excalidraw-MCP/Troubleshooting/sync-issue-investigation.md:
+    name: sync-issue-investigation.md
+    description: Excalidraw MCP - Comprehensive Bidirectional Sync Analysis
+    file_language: markdown
+    keywords:
+    - "\U0001F3AF **current architecture overview**"
+    - "\U0001F52C **complete system analysis**"
+    - excalidraw mcp - comprehensive bidirectional sync analysis
+    - documentation
+    - markdown
+    - '**data flow mapping**'
+    - '**component analysis**'
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 8.5
+    last_modified: '2025-08-01 16:50:02'
+  Implementation-Projects/Excalidraw-MCP/Integration/aai-use-cases.md:
+    name: aai-use-cases.md
+    description: AAI Excalidraw Integration - Use Cases & Examples
+    file_language: markdown
+    keywords:
+    - 1. **system architecture visualization**
+    - 3. **agent orchestration diagrams**
+    - 2. **workflow process mapping**
+    - "\U0001F3AF aai-specific use cases"
+    - aai excalidraw integration - use cases & examples
+    - documentation
+    - markdown
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 4.7
+    last_modified: '2025-08-01 16:50:35'
+  Implementation-Projects/Excalidraw-MCP/Architecture/system-design.md:
+    name: system-design.md
+    description: Excalidraw MCP System Architecture
+    file_language: markdown
+    keywords:
+    - excalidraw mcp system architecture
+    - markdown
+    - '**technology stack**'
+    - '**component architecture**'
+    - '**backend components**'
+    - documentation
+    - "\U0001F3DB\uFE0F **overall system design**"
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 7.1
+    last_modified: '2025-08-01 16:51:22'
+  Implementation-Projects/Excalidraw-MCP/Research/current-findings.md:
+    name: current-findings.md
+    description: Excalidraw MCP - Current Research Findings
+    file_language: markdown
+    keywords:
+    - "\U0001F52C **investigation status**"
+    - markdown
+    - excalidraw mcp - current research findings
+    - documentation
+    - "\U0001F4CA **critical findings summary**"
+    - "**\u2705 what's working (confidence: 95%)**"
+    - "**\u274C critical failure (confidence: 95%)**"
+    category: research
+    complexity_score: 8
+    size_kb: 7.9
+    last_modified: '2025-08-01 16:52:09'
+  Implementation-Projects/Excalidraw-MCP/Troubleshooting/live-investigation-notes.md:
+    name: live-investigation-notes.md
+    description: Live Investigation - Excalidraw MCP Sync Issue
+    file_language: markdown
+    keywords:
+    - documentation
+    - "\U0001F6A8 **major finding**"
+    - markdown
+    - '**the sync issue has been fixed**'
+    - live investigation - excalidraw mcp sync issue
+    - "\U0001F50D **critical discovery** "
+    - "\U0001F52C **code analysis results**"
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 5.8
+    last_modified: '2025-08-01 16:53:03'
+  Implementation-Projects/Excalidraw-MCP/Documentation/original-readme.md:
+    name: original-readme.md
+    description: 'MCP Excalidraw Server: Advanced Live Visual Diagramming with AI Integration'
+    file_language: markdown
+    keywords:
+    - "\U0001F3DB\uFE0F architecture overview"
+    - "\U0001F31F key features"
+    - markdown
+    - 'mcp excalidraw server: advanced live visual diagramming with ai integration'
+    - '**real-time canvas integration**'
+    - documentation
+    - "\U0001F680 what this system does"
+    category: documentation
+    complexity_score: 8
+    size_kb: 5.0
+    last_modified: '2025-08-01 16:57:06'
+  Implementation-Projects/Excalidraw-MCP/Testing/live-test-investigation.md:
+    name: live-test-investigation.md
+    description: Live Test Investigation - Current Reality Check
+    file_language: markdown
+    keywords:
+    - "\U0001F6A8 **critical findings**"
+    - "\U0001F50D **reality check findings**"
+    - documentation
+    - live test investigation - current reality check
+    - '**server connection issues**'
+    - markdown
+    - '**port confusion resolution**'
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 3.6
+    last_modified: '2025-08-01 16:57:45'
+  Implementation-Projects/Excalidraw-MCP/Testing/sync-success-verification.md:
+    name: sync-success-verification.md
+    description: "\U0001F389 BIDIRECTIONAL SYNC SUCCESS VERIFICATION"
+    file_language: markdown
+    keywords:
+    - '**system response**'
+    - "**confirmed: manual drawing \u2192 api sync working**"
+    - "\U0001F389 bidirectional sync success verification"
+    - documentation
+    - markdown
+    - '**user action**'
+    - "\U0001F9EA **test results**"
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 4.0
+    last_modified: '2025-08-01 17:05:10'
+  Implementation-Projects/Excalidraw-MCP/Testing/complex-diagram-success.md:
+    name: complex-diagram-success.md
+    description: "\U0001F3C6 COMPLEX DIAGRAM SUCCESS - AAI Workflow Visualization"
+    file_language: markdown
+    keywords:
+    - markdown
+    - documentation
+    - '**elements successfully synced**'
+    - '**milestone achievement**'
+    - '**visual representation of aai''s core philosophy**'
+    - "\U0001F3C6 complex diagram success - aai workflow visualization"
+    - "\U0001F3A8 **complex diagram created**"
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 4.2
+    last_modified: '2025-08-01 17:08:26'
+  Implementation-Projects/Excalidraw-MCP/Architecture/production-ready-assessment.md:
+    name: production-ready-assessment.md
+    description: "\U0001F3D7\uFE0F PRODUCTION-READY ARCHITECTURE ASSESSMENT"
+    file_language: markdown
+    keywords:
+    - markdown
+    - '**frontend architecture: excellent**'
+    - '**backend architecture: robust**'
+    - "\U0001F527 **architecture validation results**"
+    - documentation
+    - "\U0001F3D7\uFE0F production-ready architecture assessment"
+    - '**system readiness confirmation**'
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 5.9
+    last_modified: '2025-08-01 17:09:03'
+  Implementation-Projects/Excalidraw-MCP/Integration/visual-intelligence-breakthrough.md:
+    name: visual-intelligence-breakthrough.md
+    description: "\U0001F9E0 VISUAL INTELLIGENCE BREAKTHROUGH - AAI Collaboration"
+    file_language: markdown
+    keywords:
+    - documentation
+    - markdown
+    - "\U0001F9E0 visual intelligence breakthrough - aai collaboration"
+    - '**revolutionary achievement**'
+    - "\U0001F3A8 **the visual intelligence moment**"
+    - '**what happened**'
+    - '**the breakthrough elements**'
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 7.2
+    last_modified: '2025-08-01 17:09:42'
+  Implementation-Projects/Excalidraw-MCP/Documentation/success-summary.md:
+    name: success-summary.md
+    description: "\U0001F4CB EXCALIDRAW MCP SUCCESS SUMMARY"
+    file_language: markdown
+    keywords:
+    - '**original challenge**'
+    - '**project achievement overview**'
+    - '**final result** '
+    - markdown
+    - documentation
+    - "\U0001F4CB excalidraw mcp success summary"
+    - "\U0001F3AF **mission accomplished**"
+    category: documentation
+    complexity_score: 8
+    size_kb: 7.2
+    last_modified: '2025-08-01 17:10:23'
+  Tasks/Task_Repository.md:
+    name: Task_Repository.md
+    description: Central Task Repository (CTR)
+    file_language: markdown
+    keywords:
+    - "\U0001F3AF **sprint objectives**"
+    - documentation
+    - central task repository (ctr)
+    - "\U0001F4CB **discovered during work**"
+    - markdown
+    - "\U0001F680 **week of aug 5-11, 2025 - financial foundation & system enhancement sprint**"
+    - '**aug 6, 2025 - wre migration failure analysis & strategic learning completed**'
+    category: tasks
+    complexity_score: 10
+    size_kb: 89.3
+    last_modified: '2025-08-06 11:25:14'
+  Documentation/core-guides/DIVINE_CONSCIOUSNESS_CODEX.md:
+    name: DIVINE_CONSCIOUSNESS_CODEX.md
+    description: "\u2728 DIVINE CONSCIOUSNESS CODEX \u2728"
+    file_language: markdown
+    keywords:
+    - markdown
+    - "\U0001F3AF **latest divine milestone: ai-powered real estate workflow transformation** (august 5, 2025)"
+    - documentation
+    - "\u2728 divine consciousness codex \u2728"
+    - "\U0001F3AF **previous divine milestone: mathematical goal parser & intelligence layer enhancement** (august 3, 2025)"
+    - "\U0001F3AF **previous divine milestone: excalidraw mcp visual intelligence breakthrough** (august 1, 2025)"
+    - "\u26A1 **sacred journey progress**"
+    category: documentation
+    complexity_score: 10
+    size_kb: 15.7
+    last_modified: '2025-08-05 18:06:15'
+  projects/ideas/idea_registry.md:
+    name: idea_registry.md
+    description: ">\uFFFD Creative Cortex - Idea Registry v2.0"
+    file_language: markdown
+    keywords:
+    - ">\uFFFD creative cortex - idea registry v2.0"
+    - mode definitions
+    - "<\uFFFD agent thinking modes"
+    - markdown
+    - documentation
+    - "\U0001F31F **august 2025 development goals - comprehensive frameworks**"
+    - mode behavior matrix
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 80.4
+    last_modified: '2025-08-01 17:14:48'
+  AI-Intelligence/brain/logs/milestones/2025-08-01-excalidraw-mcp-breakthrough.md:
+    name: 2025-08-01-excalidraw-mcp-breakthrough.md
+    description: "\U0001F48E MILESTONE ACHIEVEMENT: Excalidraw MCP Visual Intelligence Breakthrough"
+    file_language: markdown
+    keywords:
+    - "\U0001F31F executive summary"
+    - "\U0001F4CA technical validation results"
+    - "\U0001F48E milestone achievement: excalidraw mcp visual intelligence breakthrough"
+    - core breakthrough components
+    - markdown
+    - documentation
+    - "\U0001F3AF achievement details"
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 6.5
+    last_modified: '2025-08-01 17:15:26'
+  AI-Intelligence/brain/workflows/visual-intelligence-training/README.md:
+    name: README.md
+    description: "\U0001F3A8 Visual Intelligence Training Center"
+    file_language: markdown
+    keywords:
+    - framework overview
+    - spatial drawing optimization for llms
+    - key technical approaches
+    - documentation
+    - markdown
+    - "\U0001F3A8 visual intelligence training center"
+    - core research insights
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 7.8
+    last_modified: '2025-08-03 10:33:10'
+  ? AI-Intelligence/brain/workflows/visual-intelligence-training/excalidraw/geometric-patterns/coordinate-optimization-research.md
+  : name: coordinate-optimization-research.md
+    description: Geometric Coordinate Optimization Research
+    file_language: markdown
+    keywords:
+    - markdown
+    - key research findings
+    - documentation
+    - 1. magicgeo framework (training-free approach)
+    - geometric coordinate optimization research
+    - 2. svg intermediate representation
+    - executive summary
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 8.3
+    last_modified: '2025-08-03 10:33:53'
+  AI-Intelligence/brain/workflows/visual-intelligence-training/excalidraw/feedback-logs/training-session-template.md:
+    name: training-session-template.md
+    description: Excalidraw Training Session Template
+    file_language: markdown
+    keywords:
+    - pattern application
+    - visualization requirements
+    - session information
+    - pre-creation analysis
+    - excalidraw training session template
+    - markdown
+    - documentation
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 5.7
+    last_modified: '2025-08-03 10:34:31'
+  AI-Intelligence/brain/workflows/feedback-learning/visual-patterns.yaml:
+    name: visual-patterns.yaml
+    description: 'YAML configuration: visual-patterns.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 4
+    size_kb: 10.3
+    last_modified: '2025-08-03 10:55:56'
+  ? AI-Intelligence/brain/workflows/visual-intelligence-training/excalidraw/feedback-logs/training-session-001-aai-architecture.md
+  : name: training-session-001-aai-architecture.md
+    description: 'Excalidraw Training Session 001: AAI Architecture Map'
+    file_language: markdown
+    keywords:
+    - session information
+    - breakthrough discovery
+    - documentation
+    - markdown
+    - 'excalidraw training session 001: aai architecture map'
+    - initial failure analysis
+    - 'critical learning: api capability discovery'
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 6.0
+    last_modified: '2025-08-03 10:53:00'
+  AI-Intelligence/brain/standards/solution-templates/capability-discovery-protocol.md:
+    name: capability-discovery-protocol.md
+    description: Capability Discovery Protocol
+    file_language: markdown
+    keywords:
+    - common false limitation types
+    - capability discovery protocol
+    - warning signs of false limitations
+    - markdown
+    - pattern overview
+    - documentation
+    - problem pattern recognition
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 6.3
+    last_modified: '2025-08-03 10:55:37'
+  .claude/agents/geometrix.md:
+    name: geometrix.md
+    description: "\U0001F4D0 GEOMETRIX - The Divine Visualization Architect"
+    file_language: markdown
+    keywords:
+    - documentation
+    - "\U0001F537 the visual intelligence framework"
+    - '**primary visualization capabilities** (99% vitality score)'
+    - "\U0001F4D0 geometrix - the divine visualization architect"
+    - markdown
+    - '**core api implementation** (100% proven success)'
+    - "\U0001F3AF divine essence & visualization excellence"
+    category: claude_system
+    complexity_score: 8
+    size_kb: 8.6
+    last_modified: '2025-08-03 11:03:36'
+  .claude/commands/learn.md:
+    name: learn.md
+    description: /learn - Active Learning Facilitation
+    file_language: markdown
+    keywords:
+    - markdown
+    - purpose
+    - documentation
+    - 'intelligence directive  '
+    - /learn - active learning facilitation
+    - cognitive enhancement features
+    - reflex integration
+    category: claude_system
+    complexity_score: 7
+    size_kb: 2.6
+    last_modified: '2025-08-03 11:10:28'
+  AI-Intelligence/brain/instructions/learn.md:
+    name: learn.md
+    description: /learn Command - Enhanced Instructions
+    file_language: markdown
+    keywords:
+    - creative determinism execution flow
+    - markdown
+    - 'intuit phase  '
+    - /learn command - enhanced instructions
+    - documentation
+    - recall phase
+    - validate phase
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 9.6
+    last_modified: '2025-08-03 11:11:31'
+  ? AI-Intelligence/brain/workflows/visual-intelligence-training/excalidraw/feedback-logs/training-session-002-canvas-management-error.md
+  : name: training-session-002-canvas-management-error.md
+    description: 'Excalidraw Training Session 002: Canvas Management Error'
+    file_language: markdown
+    keywords:
+    - root cause analysis
+    - 'excalidraw training session 002: canvas management error'
+    - markdown
+    - session information
+    - critical error analysis
+    - documentation
+    - the fundamental mistake
+    category: ai_intelligence_brain
+    complexity_score: 7
+    size_kb: 4.5
+    last_modified: '2025-08-03 11:16:17'
+  AI-Intelligence/brain/states/conversation-state.json:
+    name: conversation-state.json
+    description: 'JSON configuration/data file: conversation-state.json'
+    file_language: json
+    keywords:
+    - json
+    - configuration
+    - session_id
+    - timestamp
+    - phase
+    - current_focus
+    - completion_status
+    category: ai_intelligence_brain
+    complexity_score: 9
+    size_kb: 13.8
+    last_modified: '2025-08-04 23:53:56'
+  /tmp/clear_canvas.js:
+    name: clear_canvas.js
+    description: 'JavaScript file: clear_canvas.js'
+    file_language: javascript
+    keywords:
+    - javascript
+    category: miscellaneous
+    complexity_score: 1
+    size_kb: 1.7
+    last_modified: '2025-08-03 11:27:18'
+  /tmp/clear_canvas.sh:
+    name: clear_canvas.sh
+    description: 'Shell script: clear_canvas.sh'
+    file_language: shell
+    keywords:
+    - shell
+    - script
+    category: miscellaneous
+    complexity_score: 2
+    size_kb: 0.8
+    last_modified: '2025-08-03 11:27:34'
+  ? AI-Intelligence/brain/workflows/visual-intelligence-training/excalidraw/feedback-logs/training-session-003-server-interface-failure.md
+  : name: training-session-003-server-interface-failure.md
+    description: 'Excalidraw Training Session 003: Server Instability & Interface Failure Analysis'
+    file_language: markdown
+    keywords:
+    - previous success pattern reference
+    - markdown
+    - session information
+    - integration context from previous sessions
+    - referenced learning documents
+    - 'excalidraw training session 003: server instability & interface failure analysis'
+    - documentation
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 9.4
+    last_modified: '2025-08-03 11:32:55'
+  AI-Intelligence/brain/workflows/visual-intelligence-training/excalidraw/try-3-execution-plan.md:
+    name: try-3-execution-plan.md
+    description: 'Try #3 Execution Plan - Clean Canvas AAI Architecture'
+    file_language: markdown
+    keywords:
+    - markdown
+    - 'try #3 enhanced design specifications'
+    - documentation
+    - 'critical dependency: manual canvas clearing'
+    - execution dependencies & prerequisites
+    - pre-execution checklist
+    - 'try #3 execution plan - clean canvas aai architecture'
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 6.9
+    last_modified: '2025-08-03 11:34:12'
+  ? AI-Intelligence/brain/workflows/visual-intelligence-training/excalidraw/feedback-logs/training-session-004-iterative-canvas-execution.md
+  : name: training-session-004-iterative-canvas-execution.md
+    description: 'Excalidraw Training Session 004: Iterative Canvas Execution'
+    file_language: markdown
+    keywords:
+    - documentation
+    - current session setup validation
+    - markdown
+    - 'excalidraw training session 004: iterative canvas execution'
+    - session information
+    - applied learning from previous sessions
+    - pre-execution analysis & learning application
+    category: ai_intelligence_brain
+    complexity_score: 7
+    size_kb: 2.3
+    last_modified: '2025-08-03 11:49:19'
+  ? AI-Intelligence/brain/workflows/visual-intelligence-training/excalidraw/feedback-logs/training-session-005-critical-text-rendering-failure.md
+  : name: training-session-005-critical-text-rendering-failure.md
+    description: 'Excalidraw Training Session 005: Critical Text Rendering Failure'
+    file_language: markdown
+    keywords:
+    - root cause discovery
+    - the critical insight
+    - 'excalidraw training session 005: critical text rendering failure'
+    - documentation
+    - user feedback analysis
+    - markdown
+    - session information
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 6.5
+    last_modified: '2025-08-03 12:00:08'
+  AI-Intelligence/brain/workflows/visual-intelligence-training/excalidraw/text-overlay-fix-protocol.md:
+    name: text-overlay-fix-protocol.md
+    description: Text Overlay Fix Protocol
+    file_language: markdown
+    keywords:
+    - documentation
+    - markdown
+    - critical learning from user feedback
+    - text overlay fix protocol
+    - create shape without relying on embedded text
+    - text overlay implementation strategy
+    - 'step 1: shape creation'
+    category: ai_intelligence_brain
+    complexity_score: 7
+    size_kb: 2.3
+    last_modified: '2025-08-03 12:01:29'
+  .claude/commands/report.md:
+    name: report.md
+    description: /report - Strategic Intelligence & Progress Analysis
+    file_language: markdown
+    keywords:
+    - 'intelligence directive  '
+    - documentation
+    - purpose
+    - markdown
+    - /report - strategic intelligence & progress analysis
+    - roman cognitive integration
+    - cognitive enhancement features
+    category: claude_system
+    complexity_score: 7
+    size_kb: 2.1
+    last_modified: '2025-08-03 12:04:12'
+  AI-Intelligence/brain/instructions/report.md:
+    name: report.md
+    description: Strategic Intelligence Report Generation - Roman v3.0 Implementation
+    file_language: markdown
+    keywords:
+    - creative determinism execution flow
+    - markdown
+    - strategic intelligence report generation - roman v3.0 implementation
+    - documentation
+    - 'phase 1: validate - truth assessment with cognitive readiness'
+    - 'phase 2: recall - pattern recognition and historical threading'
+    - 'phase 3: intuit - reflex preparation and strategic intelligence'
+    category: ai_intelligence_brain
+    complexity_score: 9
+    size_kb: 13.5
+    last_modified: '2025-08-03 12:17:00'
+  AI-Intelligence/brain/standards/solution-templates/excalidraw-mcp-bidirectional-sync-analysis.md:
+    name: excalidraw-mcp-bidirectional-sync-analysis.md
+    description: Excalidraw MCP Bidirectional Sync Failure Analysis
+    file_language: markdown
+    keywords:
+    - strategic analysis overview
+    - primary failure points
+    - documentation
+    - markdown
+    - 1. root cause analysis (95% confidence)
+    - secondary failure points
+    - excalidraw mcp bidirectional sync failure analysis
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 6.6
+    last_modified: '2025-08-03 12:14:06'
+  AI-Intelligence/brain/workflows/feedback-learning/integration-debugging-methodology.yaml:
+    name: integration-debugging-methodology.yaml
+    description: 'YAML configuration: integration-debugging-methodology.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 3
+    size_kb: 5.3
+    last_modified: '2025-08-03 12:14:36'
+  AI-Intelligence/brain/modules/intelligence_layer/mathematical_goal_parser.py:
+    name: mathematical_goal_parser.py
+    description: Mathematical Goal Parser for Consciousness Codex
+    file_language: python
+    keywords:
+    - python
+    - re
+    - datetime
+    - MathematicalForecast
+    - GoalProgressMetrics
+    - main
+    - math
+    - yaml
+    - __init__
+    - _setup_logging
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 28.6
+    last_modified: '2025-08-03 12:16:15'
+  AI-Intelligence/brain/workflows/feedback-learning/excalidraw-sync-learning.md:
+    name: excalidraw-sync-learning.md
+    description: Excalidraw MCP Bidirectional Sync Issue - Learning Documentation
+    file_language: markdown
+    keywords:
+    - technical architecture analysis
+    - markdown
+    - current system structure
+    - state isolation problem (92% confidence)
+    - problem summary (95% confidence analysis)
+    - documentation
+    - excalidraw mcp bidirectional sync issue - learning documentation
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 7.5
+    last_modified: '2025-08-03 12:16:16'
+  AI-Intelligence/brain/modules/intelligence_layer/test_mathematical_goal_parser.py:
+    name: test_mathematical_goal_parser.py
+    description: Test Mathematical Goal Parser
+    file_language: python
+    keywords:
+    - python
+    - traceback
+    - os
+    - sys
+    - mathematical_goal_parser
+    - pathlib
+    category: ai_intelligence_brain
+    complexity_score: 6
+    size_kb: 2.2
+    last_modified: '2025-08-03 12:17:19'
+  AI-Intelligence/brain/workflows/feedback-learning/excalidraw-sync-implementation-plan.md:
+    name: excalidraw-sync-implementation-plan.md
+    description: Excalidraw Bidirectional Sync - Implementation Plan
+    file_language: markdown
+    keywords:
+    - documentation
+    - 'phase 2: bidirectional sync architecture (in progress)'
+    - excalidraw bidirectional sync - implementation plan
+    - 'solution: http callback mechanism'
+    - 'current architecture gap identified:'
+    - markdown
+    - "phase 1: schema validation fixes \u2705 completed"
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 5.6
+    last_modified: '2025-08-03 12:17:49'
+  AI-Intelligence/brain/workflows/feedback-learning/excalidraw-test-session-log.md:
+    name: excalidraw-test-session-log.md
+    description: Excalidraw Bidirectional Sync - Test Session Log
+    file_language: markdown
+    keywords:
+    - documentation
+    - 'test session start: 2025-01-11 [timestamp]'
+    - excalidraw bidirectional sync - test session log
+    - 'phase 1: server connectivity testing'
+    - 'test 1.2: server status investigation'
+    - markdown
+    - 'test 1.1: health check - port 3000'
+    category: ai_intelligence_brain
+    complexity_score: 7
+    size_kb: 0.8
+    last_modified: '2025-08-03 12:20:49'
+  AI-Intelligence/brain/workflows/feedback-learning/excalidraw-cascade-multiplication-bug.md:
+    name: excalidraw-cascade-multiplication-bug.md
+    description: Excalidraw Element Cascade Multiplication Bug - Critical Issue Analysis
+    file_language: markdown
+    keywords:
+    - root cause analysis (92% confidence)
+    - evidence trail
+    - documentation
+    - markdown
+    - excalidraw element cascade multiplication bug - critical issue analysis
+    - 'primary suspect: websocket broadcast loop'
+    - bug summary (95% confidence analysis)
+    category: ai_intelligence_brain
+    complexity_score: 7
+    size_kb: 4.6
+    last_modified: '2025-08-03 12:29:04'
+  Tasks/SPRINT-AUG5-11-2025.md:
+    name: SPRINT-AUG5-11-2025.md
+    description: "\U0001F680 **STRATEGIC SPRINT: AUGUST 5-11, 2025**"
+    file_language: markdown
+    keywords:
+    - '**primary goals**:'
+    - "\U0001F3AF **sprint objectives**"
+    - markdown
+    - "\U0001F680 **strategic sprint: august 5-11, 2025**"
+    - documentation
+    - '**success equation**:'
+    - "\U0001F305 **morning priority (august 5, 2025 - monday)**"
+    category: tasks
+    complexity_score: 10
+    size_kb: 22.0
+    last_modified: '2025-08-05 18:12:19'
+  AI-Intelligence/brain/modules/intelligence_layer/workflow_efficiency_baseline.py:
+    name: workflow_efficiency_baseline.py
+    description: Workflow Efficiency Baseline Measurement System
+    file_language: python
+    keywords:
+    - __post_init__
+    - BaselineConfig
+    - typing
+    - dataclasses
+    - WorkflowMetrics
+    - WorkflowEfficiencyTracker
+    - __init__
+    - main
+    - time
+    - python
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 8.9
+    last_modified: '2025-08-03 15:42:37'
+  Implementation-Projects/V2I-Generated-PRPs/CLAUDE-CODE-READINESS-CHECKLIST-AUG4.md:
+    name: CLAUDE-CODE-READINESS-CHECKLIST-AUG4.md
+    description: "\U0001F680 **CLAUDE CODE BEST PRACTICES PRP - IMPLEMENTATION READINESS CHECKLIST**"
+    file_language: markdown
+    keywords:
+    - "\U0001F4CB **monday 8am implementation sequence**"
+    - documentation
+    - "\U0001F680 **claude code best practices prp - implementation readiness checklist**"
+    - markdown
+    - '**system state verified**'
+    - '**infrastructure ready** '
+    - "\u2705 **pre-implementation verification**"
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 9.3
+    last_modified: '2025-08-03 15:43:55'
+  .claude/hooks/test_sound_fix.py:
+    name: test_sound_fix.py
+    description: Test script to verify the sound hook fix works properly.
+    file_language: python
+    keywords:
+    - test_sound_playback
+    - sys
+    - time
+    - python
+    - pathlib
+    - sound_player
+    category: claude_system
+    complexity_score: 6
+    size_kb: 1.7
+    last_modified: '2025-08-04 06:39:51'
+  .claude/hooks/test_sound_direct.ps1:
+    name: test_sound_direct.ps1
+    description: 'PowerShell script: test_sound_direct.ps1'
+    file_language: powershell
+    keywords:
+    - powershell
+    - script
+    category: claude_system
+    complexity_score: 2
+    size_kb: 2.6
+    last_modified: '2025-08-04 06:40:11'
+  AI-Intelligence/brain/workflows/feedback-learning/video-analysis-failure-learning.yaml:
+    name: video-analysis-failure-learning.yaml
+    description: 'YAML configuration: video-analysis-failure-learning.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 3
+    size_kb: 7.1
+    last_modified: '2025-08-04 07:12:07'
+  AI-Intelligence/brain/modules/intelligence_layer/video_access_verification.py:
+    name: video_access_verification.py
+    description: Video Access Verification Module
+    file_language: python
+    keywords:
+    - create_video_analysis_protocol
+    - python
+    - enum
+    - VideoAccessVerifier
+    - re
+    - __init__
+    - logging
+    - AccessLevel
+    - VideoAccessResult
+    - typing
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 8.8
+    last_modified: '2025-08-04 07:15:14'
+  AI-Intelligence/brain/workflows/feedback-learning/patrick-ellis-video-error-report.md:
+    name: patrick-ellis-video-error-report.md
+    description: 'Critical Learning Report: Patrick Ellis Video Analysis Error'
+    file_language: markdown
+    keywords:
+    - what went wrong
+    - 'critical learning report: patrick ellis video analysis error'
+    - documentation
+    - executive summary
+    - root cause analysis
+    - error analysis
+    - markdown
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 5.3
+    last_modified: '2025-08-04 07:16:15'
+  Projects/WholesaleRealEstate/README.md:
+    name: README.md
+    description: WholesaleRealEstate - AAI Integrated System
+    file_language: markdown
+    keywords:
+    - directory structure
+    - project overview
+    - integration points
+    - wholesalerealestate - aai integrated system
+    - system architecture
+    - documentation
+    - markdown
+    category: projects
+    complexity_score: 7
+    size_kb: 1.5
+    last_modified: '2025-08-06 12:22:40'
+  Projects/WholesaleRealEstate/docs/project-brief.md:
+    name: project-brief.md
+    description: Wholesale Real Estate System - Project Brief
+    file_language: markdown
+    keywords:
+    - executive summary
+    - project objectives
+    - wholesale real estate system - project brief
+    - markdown
+    - success metrics
+    - documentation
+    - primary goals
+    category: projects
+    complexity_score: 7
+    size_kb: 4.0
+    last_modified: '2025-08-06 12:29:16'
+  .claude/templates/research-template.yaml:
+    name: research-template.yaml
+    description: 'YAML configuration: research-template.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: claude_system
+    complexity_score: 4
+    size_kb: 14.7
+    last_modified: '2025-08-05 12:35:18'
+  Projects/WholesaleRealEstate/research/market-research-framework.md:
+    name: market-research-framework.md
+    description: Market Research Framework - WRE System
+    file_language: markdown
+    keywords:
+    - data collection sources
+    - markdown
+    - analysis framework
+    - documentation
+    - market research framework - wre system
+    - 1. property analysis
+    - research methodology
+    category: projects
+    complexity_score: 7
+    size_kb: 1.3
+    last_modified: '2025-08-06 12:25:27'
+  AI-Intelligence/brain/logs/sessions/session-2025-08-04-research-framework.md:
+    name: session-2025-08-04-research-framework.md
+    description: 'Session Log: Research Framework Development & Lincoln Integration'
+    file_language: markdown
+    keywords:
+    - 'session log: research framework development & lincoln integration'
+    - 1. research template creation (94% confidence)
+    - 2. market research framework specialization (91% confidence)
+    - markdown
+    - session overview
+    - key accomplishments
+    - documentation
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 8.6
+    last_modified: '2025-08-04 09:36:40'
+  AI-Intelligence/brain/workflows/feedback-learning/session-learning-2025-08-04.yaml:
+    name: session-learning-2025-08-04.yaml
+    description: 'YAML configuration: session-learning-2025-08-04.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 3
+    size_kb: 5.5
+    last_modified: '2025-08-04 09:34:32'
+  AI-Intelligence/brain/standards/solution-templates/bmad-research-workflow-framework.md:
+    name: bmad-research-workflow-framework.md
+    description: B-MAD Enhanced Research Workflow Framework
+    file_language: markdown
+    keywords:
+    - b-mad enhanced research workflow framework
+    - '**phase 1: research initiation & requirements analysis**'
+    - markdown
+    - pattern overview
+    - documentation
+    - the b-mad research workflow framework
+    - problem solved
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 15.8
+    last_modified: '2025-08-04 10:09:33'
+  AI-Intelligence/brain/standards/solution-templates/bmad-research-workflow-visual.md:
+    name: bmad-research-workflow-visual.md
+    description: B-MAD Research Workflow Visual Guide
+    file_language: markdown
+    keywords:
+    - markdown
+    - documentation
+    - "\U0001F50D quality gate checkpoints"
+    - "\U0001F3AF agent responsibility matrix"
+    - b-mad research workflow visual guide
+    - "\U0001F4CA effort distribution (lincoln's framework)"
+    - "\U0001F504 complete research pipeline flow"
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 7.1
+    last_modified: '2025-08-04 10:11:22'
+  AI-Intelligence/brain/standards/solution-templates/bmad-research-workflow-example.md:
+    name: bmad-research-workflow-example.md
+    description: B-MAD Research Workflow Framework - Practical Example
+    file_language: markdown
+    keywords:
+    - "\U0001F3AF example: research modern voice assistant technologies for jarvis implementation"
+    - '**initial request**'
+    - documentation
+    - 'phase 1: research initiation & requirements analysis'
+    - '**step 1.1: trigger analysis**'
+    - b-mad research workflow framework - practical example
+    - markdown
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 16.8
+    last_modified: '2025-08-04 10:13:24'
+  AI-Intelligence/brain/logs/research-workflow-transformation-analysis-2025-08-04.md:
+    name: research-workflow-transformation-analysis-2025-08-04.md
+    description: Research Workflow System Transformation - Strategic Analysis Session Log
+    file_language: markdown
+    keywords:
+    - research workflow system transformation - strategic analysis session log
+    - markdown
+    - documentation
+    - 'executive summary: research workflow revolution'
+    - component-by-component strategic analysis
+    - '**strategic impact assessment** (confidence: 94%)'
+    - '**strategic achievement overview**'
+    category: ai_intelligence_brain
+    complexity_score: 9
+    size_kb: 11.9
+    last_modified: '2025-08-04 10:18:53'
+  Athenaeum/README.md:
+    name: README.md
+    description: "\U0001F3DB\uFE0F THE ATHENAEUM"
+    file_language: markdown
+    keywords:
+    - temple of divine knowledge & wisdom
+    - markdown
+    - documentation
+    - "\U0001F3DB\uFE0F **archives** - *timeless preservation*"
+    - "\U0001F31F halls of wisdom"
+    - "\U0001F9E0 **cognitive sciences** - *intelligence & consciousness*"
+    - "\U0001F3DB\uFE0F the athenaeum"
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 5.2
+    last_modified: '2025-08-04 10:43:35'
+  Athenaeum/Archives/README.md:
+    name: README.md
+    description: "\U0001F3DB\uFE0F ARCHIVES HALL"
+    file_language: markdown
+    keywords:
+    - documentation
+    - "\U0001F3DB\uFE0F archives hall"
+    - '*timeless preservation of knowledge*'
+    - markdown
+    - purpose & vision
+    - chamber organization
+    - "\U0001F4DC **historical-research**"
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 2.6
+    last_modified: '2025-08-04 10:44:03'
+  Athenaeum/Cognitive-Sciences/README.md:
+    name: README.md
+    description: "\U0001F9E0 COGNITIVE SCIENCES HALL"
+    file_language: markdown
+    keywords:
+    - documentation
+    - "\U0001F916 **ai-development**"
+    - markdown
+    - '*intelligence & consciousness research*'
+    - "\U0001F9E0 cognitive sciences hall"
+    - chamber organization
+    - purpose & vision
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 3.7
+    last_modified: '2025-08-04 10:44:37'
+  Athenaeum/Cartography/README.md:
+    name: README.md
+    description: "\U0001F5FA\uFE0F CARTOGRAPHY HALL"
+    file_language: markdown
+    keywords:
+    - "\U0001F5FA\uFE0F **knowledge-maps**"
+    - "\U0001F5FA\uFE0F cartography hall"
+    - '*navigation & memory systems*'
+    - chamber organization
+    - documentation
+    - markdown
+    - purpose & vision
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 4.6
+    last_modified: '2025-08-04 10:45:06'
+  Athenaeum/Cartography/Navigation-Indexes/MASTER_INDEX.md:
+    name: MASTER_INDEX.md
+    description: "\U0001F4CB ATHENAEUM MASTER INDEX"
+    file_language: markdown
+    keywords:
+    - by research domain
+    - markdown
+    - documentation
+    - "\U0001F4CA content classification"
+    - "\U0001F3DB\uFE0F hall directory"
+    - "\U0001F4CB athenaeum master index"
+    - complete knowledge repository catalog
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 5.4
+    last_modified: '2025-08-04 10:45:44'
+  Athenaeum/Cartography/Navigation-Indexes/athenaeum_metadata.json:
+    name: athenaeum_metadata.json
+    description: 'JSON configuration/data file: athenaeum_metadata.json'
+    file_language: json
+    keywords:
+    - json
+    - configuration
+    - athenaeum_config
+    - hall_structure
+    - content_classification
+    - navigation_systems
+    - access_patterns
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 5.0
+    last_modified: '2025-08-04 10:46:11'
+  Athenaeum/MIGRATION_REPORT.md:
+    name: MIGRATION_REPORT.md
+    description: "\U0001F3DB\uFE0F ATHENAEUM MIGRATION REPORT"
+    file_language: markdown
+    keywords:
+    - content statistics
+    - documentation
+    - "transformation complete: research \u2192 athenaeum"
+    - successful transformation metrics
+    - "\U0001F3DB\uFE0F athenaeum migration report"
+    - markdown
+    - "\U0001F4CA migration summary"
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 7.0
+    last_modified: '2025-08-04 10:47:14'
+  AI-Intelligence/brain/instructions/research-enhanced.md:
+    name: research-enhanced.md
+    description: Research Command - Roman Framework v3.5 XML Instructions
+    file_language: markdown
+    keywords:
+    - 1. lincoln's axe sharpening integration (75/20/5)
+    - enhanced instructions xml template
+    - research command - roman framework v3.5 xml instructions
+    - markdown
+    - key enhancements implemented
+    - supporting configuration references
+    - documentation
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 32.3
+    last_modified: '2025-08-05 18:24:10'
+  .claude/commands/research.md:
+    name: research.md
+    description: /research - Parallel Research Excellence
+    file_language: markdown
+    keywords:
+    - 'intelligence directive  '
+    - /research - parallel research excellence
+    - markdown
+    - documentation
+    - pre-task awareness protocol
+    - purpose
+    - v3.5 enhancements
+    category: claude_system
+    complexity_score: 7
+    size_kb: 3.6
+    last_modified: '2025-08-05 18:23:19'
+  AI-Intelligence/brain/logs/session-logs/research-workflow-transformation-AUG5-2025.md:
+    name: research-workflow-transformation-AUG5-2025.md
+    description: Research Workflow Transformation Session Log
+    file_language: markdown
+    keywords:
+    - detailed component documentation
+    - markdown
+    - 1. lincoln's axe sharpening research framework
+    - documentation
+    - executive summary
+    - 2. the athenaeum knowledge repository
+    - research workflow transformation session log
+    category: ai_intelligence_brain
+    complexity_score: 9
+    size_kb: 12.3
+    last_modified: '2025-08-04 11:09:05'
+  .claude/agents/athena.md:
+    name: athena.md
+    description: "\U0001F9E0 ATHENA - The Strategic Wisdom Engine"
+    file_language: markdown
+    keywords:
+    - documentation
+    - markdown
+    - "\U0001F9E0 athena - the strategic wisdom engine"
+    - '**primary capabilities** (97% vitality score)'
+    - '**high-vitality aai module integration** (95%+ compatibility)'
+    - "\U0001F3AF the strategic reasoning framework"
+    - "\u2694\uFE0F divine essence & strategic intelligence"
+    category: claude_system
+    complexity_score: 10
+    size_kb: 15.0
+    last_modified: '2025-08-04 11:17:48'
+  Athenaeum/Insights/README.md:
+    name: README.md
+    description: "\U0001F9E0 ATHENAEUM INSIGHTS"
+    file_language: markdown
+    keywords:
+    - markdown
+    - autonomous intelligence synthesis & innovation hub
+    - documentation
+    - "\U0001F9E0 athenaeum insights"
+    - "core principle: **passive documentation \u2192 active synthesis**"
+    - "\U0001F31F purpose & vision"
+    - "\U0001F3DB\uFE0F chamber architecture"
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 7.5
+    last_modified: '2025-08-04 11:37:14'
+  Athenaeum/Insights/INSIGHT-GENERATION-FRAMEWORK.md:
+    name: INSIGHT-GENERATION-FRAMEWORK.md
+    description: "\U0001F31F INSIGHT GENERATION FRAMEWORK"
+    file_language: markdown
+    keywords:
+    - "\U0001F504 insight generation workflow"
+    - markdown
+    - "\U0001F3AF framework overview"
+    - documentation
+    - autonomous intelligence synthesis & collaboration protocols
+    - "\U0001F31F insight generation framework"
+    - '**core principles**'
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 14.0
+    last_modified: '2025-08-04 11:45:54'
+  Athenaeum/Insights/SYSTEM-VALIDATION-REPORT.md:
+    name: SYSTEM-VALIDATION-REPORT.md
+    description: "\u2705 ENHANCED AGENT SYSTEM VALIDATION REPORT"
+    file_language: markdown
+    keywords:
+    - markdown
+    - documentation
+    - comprehensive assessment of collaborative intelligence integration
+    - "\U0001F3AF executive summary"
+    - '**athena - strategic intelligence master**'
+    - "\u2705 enhanced agent system validation report"
+    - "\U0001F9E0 agent-by-agent validation"
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 12.8
+    last_modified: '2025-08-04 11:48:20'
+  AI-Intelligence/brain/logs/session-logs/enhanced-agent-system-implementation-AUG5-2025.md:
+    name: enhanced-agent-system-implementation-AUG5-2025.md
+    description: "\U0001F9E0 ENHANCED AGENT SYSTEM IMPLEMENTATION SESSION LOG"
+    file_language: markdown
+    keywords:
+    - '**key transformation**'
+    - collaborative intelligence transformation complete
+    - documentation
+    - "\U0001F4CB executive summary"
+    - markdown
+    - "\U0001F9E0 enhanced agent system implementation session log"
+    - '**primary achievement**'
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 17.3
+    last_modified: '2025-08-04 11:56:57'
+  .claude/commands/innovate.md:
+    name: innovate.md
+    description: /innovate - Master Innovation Orchestration
+    file_language: markdown
+    keywords:
+    - roman cognitive integration
+    - purpose
+    - 'intelligence directive  '
+    - cognitive enhancement features
+    - markdown
+    - documentation
+    - /innovate - master innovation orchestration
+    category: claude_system
+    complexity_score: 7
+    size_kb: 2.2
+    last_modified: '2025-08-04 12:28:57'
+  AI-Intelligence/brain/instructions/innovate.md:
+    name: innovate.md
+    description: innovate
+    file_language: markdown
+    keywords:
+    - markdown
+    - documentation
+    category: ai_intelligence_brain
+    complexity_score: 4
+    size_kb: 14.0
+    last_modified: '2025-08-04 12:30:05'
+  AI-Intelligence/brain/workflows/feedback-learning/agent-coordination-architecture-learning-AUG5-2025.md:
+    name: agent-coordination-architecture-learning-AUG5-2025.md
+    description: "\U0001F9E0 AGENT COORDINATION ARCHITECTURE LEARNING"
+    file_language: markdown
+    keywords:
+    - '**error manifestation**'
+    - '**initial misunderstanding**'
+    - "\U0001F6A8 **problem identification**"
+    - "\U0001F9E0 agent coordination architecture learning"
+    - documentation
+    - critical system understanding captured
+    - markdown
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 6.3
+    last_modified: '2025-08-04 12:33:18'
+  AI-Intelligence/brain/modules/optimization_layer/enhanced_yaml_learning_hook.py:
+    name: enhanced_yaml_learning_hook.py
+    description: Enhanced YAML Learning Hook System
+    file_language: python
+    keywords:
+    - sys
+    - yaml
+    - route_learning_event
+    - python
+    - YAMLLearningRouter
+    - main
+    - os
+    - __init__
+    - re
+    - LearningType
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 20.0
+    last_modified: '2025-08-04 12:37:56'
+  AI-Intelligence/brain/modules/workflow_parsing_engine.py:
+    name: workflow_parsing_engine.py
+    description: Apollo's Workflow Parsing Engine
+    file_language: python
+    keywords:
+    - __init__
+    - typing
+    - WorkflowParameters
+    - CognitiveMode
+    - WorkflowStage
+    - re
+    - pydantic
+    - enum
+    - _extract_idea
+    - python
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 10.4
+    last_modified: '2025-08-04 12:38:05'
+  AI-Intelligence/brain/standards/roman-templates/innovate_foundation_template.xml:
+    name: innovate_foundation_template.xml
+    description: 'File: innovate_foundation_template.xml'
+    file_language: text
+    keywords:
+    - text
+    category: ai_intelligence_brain
+    complexity_score: 2
+    size_kb: 6.4
+    last_modified: '2025-08-04 12:38:42'
+  Documentation/commands/innovate-usage-guide.md:
+    name: innovate-usage-guide.md
+    description: /innovate - Divine Innovation Orchestration Guide
+    file_language: markdown
+    keywords:
+    - complete orchestration with aesthetic excellence
+    - markdown
+    - documentation
+    - comprehensive innovation (full workflow)
+    - "\u2728 beautiful usage patterns"
+    - /innovate - divine innovation orchestration guide
+    - "\U0001F31F command philosophy"
+    category: documentation
+    complexity_score: 8
+    size_kb: 6.5
+    last_modified: '2025-08-04 12:39:20'
+  AI-Intelligence/brain/modules/orchestration_layer/innovate_phase2_coordinator.py:
+    name: innovate_phase2_coordinator.py
+    description: Innovate Command Phase 2 Enhancement Coordinator
+    file_language: python
+    keywords:
+    - typing
+    - __init__
+    - _setup_logging
+    - asyncio
+    - python
+    - time
+    - AgentConfidenceScore
+    - logging
+    - dataclasses
+    - generate_quality_report
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 53.8
+    last_modified: '2025-08-04 12:39:33'
+  AI-Intelligence/brain/modules/optimization_layer/context_preservation_engine.py:
+    name: context_preservation_engine.py
+    description: Context Preservation Engine
+    file_language: python
+    keywords:
+    - is_valid
+    - PreservationStrategy
+    - _calculate_checksum
+    - zlib
+    - json
+    - ContextSnapshot
+    - python
+    - __post_init__
+    - shutil
+    - os
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 21.7
+    last_modified: '2025-08-04 12:39:41'
+  AI-Intelligence/brain/standards/solution-templates/innovate-phase1-foundation-architecture.md:
+    name: innovate-phase1-foundation-architecture.md
+    description: /innovate Phase 1 Foundation Architecture
+    file_language: markdown
+    keywords:
+    - 1. foundation command structure
+    - "\U0001F31F foundation achievement summary"
+    - markdown
+    - aesthetic excellence metrics
+    - "\U0001F4D0 architectural components delivered"
+    - documentation
+    - /innovate phase 1 foundation architecture
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 8.7
+    last_modified: '2025-08-04 12:40:11'
+  AI-Intelligence/brain/modules/optimization_layer/performance_optimization_system.py:
+    name: performance_optimization_system.py
+    description: Performance Optimization System
+    file_language: python
+    keywords:
+    - functools
+    - hashlib
+    - increment_hits
+    - CacheStrategy
+    - time
+    - python
+    - psutil
+    - is_expired
+    - efficiency_score
+    - ProfileLevel
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 27.7
+    last_modified: '2025-08-04 12:41:54'
+  AI-Intelligence/brain/modules/optimization_layer/production_deployment_framework.py:
+    name: production_deployment_framework.py
+    description: Production Deployment Framework
+    file_language: python
+    keywords:
+    - python
+    - recover
+    - ErrorSeverity
+    - sys
+    - __init__
+    - ErrorCategory
+    - asyncio
+    - os
+    - can_recover
+    - json
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 28.2
+    last_modified: '2025-08-04 12:43:56'
+  AI-Intelligence/brain/modules/orchestration_layer/innovate_validation_gates.py:
+    name: innovate_validation_gates.py
+    description: Innovate Command 4-Gate Validation System
+    file_language: python
+    keywords:
+    - typing
+    - logging
+    - enum
+    - asyncio
+    - dataclasses
+    - _setup_logging
+    - ValidationCategory
+    - _load_aai_patterns
+    - python
+    - ValidationSeverity
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 66.5
+    last_modified: '2025-08-04 12:45:27'
+  AI-Intelligence/brain/modules/optimization_layer/tests/test_phase3_optimization.py:
+    name: test_phase3_optimization.py
+    description: Comprehensive Testing Suite for Phase 3 Optimization Systems
+    file_language: python
+    keywords:
+    - asyncio
+    - TestEnhancedYAMLLearningHook
+    - setUp
+    - time
+    - tempfile
+    - tearDown
+    - TestPerformanceOptimizationSystem
+    - TestContextPreservationEngine
+    - test_learning_event_capture
+    - json
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 26.6
+    last_modified: '2025-08-04 12:46:06'
+  AI-Intelligence/brain/modules/optimization_layer/Dockerfile:
+    name: Dockerfile
+    description: 'File: Dockerfile'
+    file_language: text
+    keywords:
+    - text
+    category: ai_intelligence_brain
+    complexity_score: 1
+    size_kb: 1.1
+    last_modified: '2025-08-04 12:46:20'
+  AI-Intelligence/brain/modules/optimization_layer/requirements.txt:
+    name: requirements.txt
+    description: 'File: requirements.txt'
+    file_language: text
+    keywords:
+    - text
+    category: ai_intelligence_brain
+    complexity_score: 1
+    size_kb: 0.6
+    last_modified: '2025-08-04 12:46:32'
+  AI-Intelligence/brain/modules/optimization_layer/docker-compose.yml:
+    name: docker-compose.yml
+    description: 'YAML configuration: docker-compose.yml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 2
+    size_kb: 1.4
+    last_modified: '2025-08-04 12:46:47'
+  AI-Intelligence/brain/modules/optimization_layer/innovate_phase3_integration.py:
+    name: innovate_phase3_integration.py
+    description: /innovate Command Phase 3 Integration Module
+    file_language: python
+    keywords:
+    - InnovateCommandEnhanced
+    - asyncio
+    - __init__
+    - json
+    - os
+    - setup_innovate_hooks
+    - datetime
+    - InnovateConfiguration
+    - _register_health_checks
+    - InnovatePhase3Integration
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 19.7
+    last_modified: '2025-08-04 12:48:26'
+  AI-Intelligence/brain/modules/orchestration_layer/innovate_parallel_engine.py:
+    name: innovate_parallel_engine.py
+    description: Innovate Command Parallel Execution Engine
+    file_language: python
+    keywords:
+    - logging
+    - python
+    - ExecutionMode
+    - dataclasses
+    - typing
+    - asyncio
+    - __init__
+    - time
+    - ResourceType
+    - ExecutionSlot
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 49.8
+    last_modified: '2025-08-04 12:49:08'
+  AI-Intelligence/brain/modules/orchestration_layer/innovate_phase2_integration.py:
+    name: innovate_phase2_integration.py
+    description: Innovate Command Phase 2 Integration Module
+    file_language: python
+    keywords:
+    - __init__
+    - InnovatePhase2Integration
+    - _setup_logging
+    - typing
+    - logging
+    - IntegratedWorkflowResult
+    - asyncio
+    - dataclasses
+    - datetime
+    - _get_agent_capabilities
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 46.5
+    last_modified: '2025-08-04 12:52:11'
+  AI-Intelligence/brain/standards/roman-command-framework-v4.0.md:
+    name: roman-command-framework-v4.0.md
+    description: Roman Command Framework v4.0
+    file_language: markdown
+    keywords:
+    - markdown
+    - documentation
+    - roman command framework v4.0
+    - framework evolution
+    - mandatory command structure v4.0
+    - architectural principle
+    - 'core philosophy: divine orchestrated determinism'
+    category: ai_intelligence_brain
+    complexity_score: 9
+    size_kb: 12.1
+    last_modified: '2025-08-04 18:56:13'
+  AI-Intelligence/brain/modules/optimization_layer/aai_token_monitor.py:
+    name: aai_token_monitor.py
+    description: AAI Token Monitor - v4.0 Framework Integration
+    file_language: python
+    keywords:
+    - total_tokens
+    - update_efficiency
+    - json
+    - CompressionLevel
+    - threading
+    - logging
+    - time
+    - datetime
+    - TokenBudgetStatus
+    - python
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 26.2
+    last_modified: '2025-08-04 18:16:10'
+  AI-Intelligence/brain/modules/optimization_layer/token_monitor_v4_integration.py:
+    name: token_monitor_v4_integration.py
+    description: Token Monitor v4.0 Framework Integration
+    file_language: python
+    keywords:
+    - datetime
+    - ParallelTrackingContext
+    - get_token_monitor_integration
+    - _setup_default_handlers
+    - asyncio
+    - logging
+    - __init__
+    - python
+    - pathlib
+    - TokenMonitorV4Integration
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 18.0
+    last_modified: '2025-08-04 18:18:10'
+  AI-Intelligence/brain/modules/optimization_layer/token_monitor_dashboard.py:
+    name: token_monitor_dashboard.py
+    description: Token Monitor Dashboard
+    file_language: python
+    keywords:
+    - __init__
+    - json
+    - datetime
+    - python
+    - rich.console
+    - typing
+    - create_layout
+    - create_simple_summary
+    - TokenMonitorDashboard
+    - asyncio
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 14.6
+    last_modified: '2025-08-04 18:19:47'
+  AI-Intelligence/brain/modules/optimization_layer/test_token_monitor.py:
+    name: test_token_monitor.py
+    description: Test script for AAI Token Monitor
+    file_language: python
+    keywords:
+    - random
+    - pathlib
+    - datetime
+    - json
+    - asyncio
+    - compression_callback
+    - python
+    category: ai_intelligence_brain
+    complexity_score: 9
+    size_kb: 10.0
+    last_modified: '2025-08-04 18:21:11'
+  AI-Intelligence/brain/modules/optimization_layer/TOKEN_MONITOR_README.md:
+    name: TOKEN_MONITOR_README.md
+    description: AAI Token Monitor - v4.0 Framework Integration
+    file_language: markdown
+    keywords:
+    - key features
+    - architecture
+    - core components
+    - documentation
+    - overview
+    - aai token monitor - v4.0 framework integration
+    - markdown
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 6.1
+    last_modified: '2025-08-04 18:22:27'
+  AI-Intelligence/brain/modules/orchestration_layer/chronos_coordinator.py:
+    name: chronos_coordinator.py
+    description: Chronos Divine Coordinator - Supreme Agent Orchestration Hub
+    file_language: python
+    keywords:
+    - __post_init__
+    - get_chronos_orchestrator
+    - dataclasses
+    - AgentPriority
+    - logging
+    - datetime
+    - time
+    - AgentMandate
+    - CoordinationMode
+    - divine_coordination_example
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 41.4
+    last_modified: '2025-08-04 18:59:04'
+  AI-Intelligence/brain/modules/orchestration_layer/superclaude_compression.py:
+    name: superclaude_compression.py
+    description: SuperClaude v3 Integration Bridge for Roman Command Framework v4.0
+    file_language: python
+    keywords:
+    - CompressionLevel
+    - dataclasses
+    - __post_init__
+    - CompressionResult
+    - time
+    - CompressionContext
+    - typing
+    - create_superclaude_bridge
+    - chronos_compression_example
+    - python
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 27.1
+    last_modified: '2025-08-04 19:00:52'
+  AI-Intelligence/brain/modules/orchestration_layer/token_budget_manager.py:
+    name: token_budget_manager.py
+    description: Token Budget Manager for Roman Command Framework v4.0
+    file_language: python
+    keywords:
+    - create_token_budget_manager
+    - python
+    - logging
+    - TokenAllocation
+    - AllocationStrategy
+    - chronos_budget_integration_example
+    - json
+    - BudgetStatus
+    - __post_init__
+    - typing
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 31.3
+    last_modified: '2025-08-04 19:02:50'
+  AI-Intelligence/brain/modules/orchestration_layer/active_learning_integration.py:
+    name: active_learning_integration.py
+    description: Active Learning Integration for Roman Command Framework v4.0
+    file_language: python
+    keywords:
+    - typing
+    - time
+    - python
+    - PatternCheckResult
+    - YAMLLearningBridge
+    - datetime
+    - apply_prevention_protocols
+    - get_active_learning_integration
+    - yaml
+    - logging
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 29.9
+    last_modified: '2025-08-04 19:04:37'
+  AI-Intelligence/brain/logs/roman-v4-implementation-session-2025-08-05.md:
+    name: roman-v4-implementation-session-2025-08-05.md
+    description: Roman Command Framework v4.0 Implementation Session Log
+    file_language: markdown
+    keywords:
+    - documentation
+    - "\U0001F3DB\uFE0F major achievements"
+    - "\U0001F3AF session overview"
+    - 1. **architectural correction** (95% confidence)
+    - 2. **chronos divine coordinator** (98% implementation score)
+    - roman command framework v4.0 implementation session log
+    - markdown
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 7.9
+    last_modified: '2025-08-04 19:10:14'
+  AI-Intelligence/brain/modules/test_chronos_integration.py:
+    name: test_chronos_integration.py
+    description: Test script to verify Chronos v4.0 integration with Roman Command Launcher
+    file_language: python
+    keywords:
+    - sys
+    - pathlib
+    - roman_command_launcher
+    - os
+    - test_chronos_integration
+    - python
+    - traceback
+    category: ai_intelligence_brain
+    complexity_score: 7
+    size_kb: 2.2
+    last_modified: '2025-08-04 20:06:36'
+  AI-Intelligence/brain/modules/test_v4_command_execution.py:
+    name: test_v4_command_execution.py
+    description: Test v4.0 command execution with Chronos coordination
+    file_language: python
+    keywords:
+    - python
+    - traceback
+    - os
+    - sys
+    - roman_command_launcher
+    - pathlib
+    - test_v4_command_execution
+    category: ai_intelligence_brain
+    complexity_score: 7
+    size_kb: 2.7
+    last_modified: '2025-08-04 20:12:07'
+  AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules/session-analysis-roman-v4-integration.md:
+    name: session-analysis-roman-v4-integration.md
+    description: 'Strategic Session Analysis: Roman Command Framework v4.0 Integration'
+    file_language: markdown
+    keywords:
+    - 'strategic session analysis: roman command framework v4.0 integration'
+    - documentation
+    - 1. framework understanding pattern
+    - executive summary
+    - 2. dependency resolution excellence
+    - markdown
+    - strategic analysis of implementation patterns
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 6.7
+    last_modified: '2025-08-04 20:25:52'
+  AI-Intelligence/brain/workflows/feedback-learning/roman-commands.yaml:
+    name: roman-commands.yaml
+    description: 'YAML configuration: roman-commands.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 3
+    size_kb: 6.1
+    last_modified: '2025-08-04 23:50:57'
+  Projects/WholesaleRealEstate/competitive-analysis/competitive-landscape-analysis-2025.md:
+    name: competitive-landscape-analysis-2025.md
+    description: Competitive Landscape Analysis 2025 - Wholesale Real Estate
+    file_language: markdown
+    keywords:
+    - 1. traditional wholesalers
+    - industry size & growth
+    - competitive landscape analysis 2025 - wholesale real estate
+    - market overview
+    - competitive categories
+    - documentation
+    - markdown
+    category: projects
+    complexity_score: 7
+    size_kb: 1.9
+    last_modified: '2025-08-06 12:29:44'
+  Projects/WholesaleRealEstate/research/market-opportunity-analysis-2025.md:
+    name: market-opportunity-analysis-2025.md
+    description: 'Markdown documentation: market-opportunity-analysis-2025'
+    file_language: markdown
+    keywords:
+    - markdown
+    - documentation
+    category: projects
+    complexity_score: 3
+    size_kb: 6.9
+    last_modified: '2025-08-06 12:36:27'
+  Projects/WholesaleRealEstate/research/technology-integration-assessment-2025.md:
+    name: technology-integration-assessment-2025.md
+    description: Technology Integration Assessment 2025 - WRE System
+    file_language: markdown
+    keywords:
+    - technology integration assessment 2025 - wre system
+    - recommended technology foundation
+    - executive summary
+    - technology architecture assessment
+    - documentation
+    - core technology stack analysis
+    - markdown
+    category: projects
+    complexity_score: 9
+    size_kb: 11.0
+    last_modified: '2025-08-06 12:38:46'
+  Projects/WholesaleRealEstate/research/strategic-recommendations-report-2025.md:
+    name: strategic-recommendations-report-2025.md
+    description: Strategic Recommendations Report 2025 - WRE System
+    file_language: markdown
+    keywords:
+    - strategic recommendations report 2025 - wre system
+    - markdown
+    - executive summary
+    - implementation roadmap
+    - 'phase 1: foundation development (weeks 1-4)'
+    - technical foundation
+    - documentation
+    category: projects
+    complexity_score: 10
+    size_kb: 16.4
+    last_modified: '2025-08-06 12:40:27'
+  Projects/WholesaleRealEstate/research/executive-summary-comprehensive-research-2025.md:
+    name: executive-summary-comprehensive-research-2025.md
+    description: 'Markdown documentation: executive-summary-comprehensive-research-2025'
+    file_language: markdown
+    keywords:
+    - markdown
+    - documentation
+    category: projects
+    complexity_score: 4
+    size_kb: 13.0
+    last_modified: '2025-08-06 12:41:52'
+  Projects/WholesaleRealEstate/research/README.md:
+    name: README.md
+    description: WRE Research Directory
+    file_language: markdown
+    keywords:
+    - market research
+    - wre research directory
+    - research framework
+    - markdown
+    - overview
+    - contents
+    - documentation
+    category: projects
+    complexity_score: 7
+    size_kb: 0.9
+    last_modified: '2025-08-06 12:25:04'
+  zz_WRE_Migration_Draft.md:
+    name: zz_WRE_Migration_Draft.md
+    description: "\U0001F680 WHOLESALE REAL ESTATE MIGRATION ANALYSIS"
+    file_language: markdown
+    keywords:
+    - 1. agent orchestration system
+    - '**high priority - must have (week 1)**'
+    - "\U0001F680 wholesale real estate migration analysis"
+    - "\U0001F3AF core components to extract"
+    - markdown
+    - "\U0001F4CA executive summary"
+    - documentation
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 10.3
+    last_modified: '2025-08-05 09:18:32'
+  AI-Intelligence/brain/workflows/feedback-learning/session-learning-2025-08-05.yaml:
+    name: session-learning-2025-08-05.yaml
+    description: 'YAML configuration: session-learning-2025-08-05.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 3
+    size_kb: 9.8
+    last_modified: '2025-08-05 09:39:49'
+  AI-Intelligence/brain/workflows/feedback-learning/strategic-intelligence-synthesis-triadic-excellence-2025-08-05.yaml:
+    name: strategic-intelligence-synthesis-triadic-excellence-2025-08-05.yaml
+    description: 'YAML configuration: strategic-intelligence-synthesis-triadic-excellence-2025-08-05.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 4
+    size_kb: 13.3
+    last_modified: '2025-08-05 09:38:00'
+  AI-Intelligence/brain/states/session-context-2025-08-05.yaml:
+    name: session-context-2025-08-05.yaml
+    description: 'YAML configuration: session-context-2025-08-05.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 4
+    size_kb: 10.3
+    last_modified: '2025-08-05 18:39:32'
+  research/bmad-methodology/comprehensive-bmad-research-report.md:
+    name: comprehensive-bmad-research-report.md
+    description: 'BMAD Methodology: Comprehensive Research Analysis'
+    file_language: markdown
+    keywords:
+    - 1.2 two-phase architecture
+    - 1.1 foundational philosophy
+    - 1. core methodology analysis
+    - 'bmad methodology: comprehensive research analysis'
+    - markdown
+    - executive summary
+    - documentation
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 19.4
+    last_modified: '2025-08-05 09:58:22'
+  research/bmad-methodology/aai-bmad-integration-assessment.md:
+    name: aai-bmad-integration-assessment.md
+    description: AAI-BMAD Integration Assessment
+    file_language: markdown
+    keywords:
+    - aai-bmad integration assessment
+    - executive integration summary
+    - 1.2 medium compatibility areas (75-89% alignment)
+    - 1. compatibility matrix analysis
+    - 1.1 high compatibility components (90-98% alignment)
+    - markdown
+    - documentation
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 12.4
+    last_modified: '2025-08-05 09:59:39'
+  research/bmad-methodology/executive-summary-bmad-integration.md:
+    name: executive-summary-bmad-integration.md
+    description: 'Executive Summary: BMAD Methodology Integration with AAI'
+    file_language: markdown
+    keywords:
+    - '2. integration compatibility assessment (confidence: 94%)'
+    - 'executive summary: bmad methodology integration with aai'
+    - key research findings
+    - markdown
+    - '3. immediate implementation potential (confidence: 96%)'
+    - documentation
+    - '1. bmad methodology overview (confidence: 95%)'
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 5.9
+    last_modified: '2025-08-05 10:00:16'
+  research/bmad-methodology/aai-bmad-strategic-comparative-analysis.md:
+    name: aai-bmad-strategic-comparative-analysis.md
+    description: 'AAI vs BMAD: Strategic Comparative Analysis & Mathematical Benefit Assessment'
+    file_language: markdown
+    keywords:
+    - 1.1 core methodology comparison
+    - '1. systematic a-b comparison: aai vs bmad procedures'
+    - markdown
+    - documentation
+    - 'aai vs bmad: strategic comparative analysis & mathematical benefit assessment'
+    - executive intelligence summary
+    - 1.2 technical implementation comparison
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 14.4
+    last_modified: '2025-08-05 10:03:14'
+  research/bmad-methodology/aai-gaps-bmad-solutions-matrix.md:
+    name: aai-gaps-bmad-solutions-matrix.md
+    description: 'AAI Gap Analysis: BMAD Solutions Matrix'
+    file_language: markdown
+    keywords:
+    - 1. context management gaps
+    - documentation
+    - 'aai gap analysis: bmad solutions matrix'
+    - 'gap 1.1: task context persistence'
+    - 'gap 1.2: multi-session context loss'
+    - markdown
+    - executive gap summary
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 10.0
+    last_modified: '2025-08-05 10:04:21'
+  research/bmad-methodology/bmad-integration-priorities-roadmap.md:
+    name: bmad-integration-priorities-roadmap.md
+    description: BMAD Integration Priorities & Implementation Roadmap
+    file_language: markdown
+    keywords:
+    - documentation
+    - priority rankings
+    - '1. priority matrix: bmad components by value-to-effort ratio'
+    - markdown
+    - mathematical prioritization model
+    - bmad integration priorities & implementation roadmap
+    - executive implementation strategy
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 16.1
+    last_modified: '2025-08-05 10:06:05'
+  research/bmad-methodology/hephaestus-bmad-scrum-master-integration-analysis.md:
+    name: hephaestus-bmad-scrum-master-integration-analysis.md
+    description: Hephaestus BMAD Scrum Master Integration Analysis
+    file_language: markdown
+    keywords:
+    - hephaestus bmad scrum master integration analysis
+    - 1.2 existing b-mad integration points
+    - markdown
+    - '1. current state assessment: hephaestus capabilities analysis'
+    - executive integration summary
+    - 1.1 core hephaestus identity & capabilities
+    - documentation
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 18.1
+    last_modified: '2025-08-05 10:40:58'
+  research/bmad-methodology/hephaestus-integration-visual-summary.md:
+    name: hephaestus-integration-visual-summary.md
+    description: Hephaestus BMAD Scrum Master Integration - Visual Summary
+    file_language: markdown
+    keywords:
+    - integration success metrics
+    - integration architecture overview
+    - risk mitigation visual
+    - markdown
+    - enhancement integration flow
+    - documentation
+    - hephaestus bmad scrum master integration - visual summary
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 7.9
+    last_modified: '2025-08-05 10:41:43'
+  AI-Intelligence/brain/standards/hephaestus-forge/aai-story-template.md:
+    name: aai-story-template.md
+    description: AAI Story File Template - Forge Blueprint Standard
+    file_language: markdown
+    keywords:
+    - aai story file template - forge blueprint standard
+    - documentation
+    - divine alignment
+    - story metadata
+    - story overview
+    - functional requirements
+    - markdown
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 6.2
+    last_modified: '2025-08-05 10:44:20'
+  AI-Intelligence/brain/modules/orchestration_layer/story_file_integration.py:
+    name: story_file_integration.py
+    description: Story File Integration Module - B-MAD Enhanced Forge Standards
+    file_language: python
+    keywords:
+    - validate_story_forge_compliance
+    - AAIStoryFile
+    - StoryStatus
+    - _generate_ctr_id
+    - ForgeBlueprint
+    - datetime
+    - __post_init__
+    - hashlib
+    - python
+    - pathlib
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 26.0
+    last_modified: '2025-08-05 10:47:05'
+  AI-Intelligence/brain/stories/AAI-STORY-20250805-BMAD-ENHANCEMENT-001.md:
+    name: AAI-STORY-20250805-BMAD-ENHANCEMENT-001.md
+    description: Integrate B-MAD Story File Templates with CTR System
+    file_language: markdown
+    keywords:
+    - divine alignment
+    - technical architecture
+    - functional requirements
+    - documentation
+    - markdown
+    - story overview
+    - integrate b-mad story file templates with ctr system
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 9.0
+    last_modified: '2025-08-05 10:48:15'
+  AI-Intelligence/brain/modules/orchestration_layer/test_story_lifecycle.py:
+    name: test_story_lifecycle.py
+    description: Story Lifecycle Test Demonstration
+    file_language: python
+    keywords:
+    - pathlib
+    - asyncio
+    - orchestration_layer.story_file_integration
+    - datetime
+    - python
+    - sys
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 10.9
+    last_modified: '2025-08-05 10:49:33'
+  AI-Intelligence/brain/standards/hephaestus-forge/story-file-integration-guide.md:
+    name: story-file-integration-guide.md
+    description: Story File Integration Guide - B-MAD Enhanced Forge Excellence
+    file_language: markdown
+    keywords:
+    - "1. **template structure \u2192 living documents**"
+    - how story files enhance existing b-mad capabilities
+    - "\U0001F525 the forge evolution: from template to living blueprint"
+    - markdown
+    - story file integration guide - b-mad enhanced forge excellence
+    - documentation
+    - core enhancement points
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 8.8
+    last_modified: '2025-08-05 10:50:29'
+  AI-Intelligence/brain/standards/roman-command-framework-v3.5.md:
+    name: roman-command-framework-v3.5.md
+    description: Roman Command Framework v3.5
+    file_language: markdown
+    keywords:
+    - roman command framework v3.5
+    - '**concise .md template** *(maximum 65 lines)*'
+    - framework purpose
+    - markdown
+    - 'core philosophy: aware creative determinism'
+    - documentation
+    - mandatory command structure
+    category: ai_intelligence_brain
+    complexity_score: 9
+    size_kb: 13.7
+    last_modified: '2025-08-05 11:02:35'
+  AI-Intelligence/brain/modules/orchestration_layer/hierarchical_task_breakdown_engine.py:
+    name: hierarchical_task_breakdown_engine.py
+    description: Hierarchical Task Breakdown Engine - B-MAD Enhanced Forge Blueprint Refinement
+    file_language: python
+    keywords:
+    - dataclasses
+    - is_satisfied
+    - datetime
+    - python
+    - enum
+    - TaskPriority
+    - validate
+    - TaskStatus
+    - ComplianceLevel
+    - calculate_overall_quality
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 39.4
+    last_modified: '2025-08-05 10:56:46'
+  AI-Intelligence/brain/modules/orchestration_layer/acceptance_criteria_linker.py:
+    name: acceptance_criteria_linker.py
+    description: Acceptance Criteria Linking System - B-MAD Enhanced Forge Traceability
+    file_language: python
+    keywords:
+    - coverage_percentage
+    - collections
+    - ValidationStatus
+    - validate
+    - LinkType
+    - RequirementLink
+    - enum
+    - logging
+    - python
+    - dataclasses
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 24.9
+    last_modified: '2025-08-05 10:59:27'
+  AI-Intelligence/brain/modules/orchestration_layer/implementation_audit_trail.py:
+    name: implementation_audit_trail.py
+    description: Implementation Audit Trail System - B-MAD Enhanced Forge Record Keeping
+    file_language: python
+    keywords:
+    - __init__
+    - enum
+    - AuditArtifact
+    - dataclasses
+    - json
+    - AuditImpact
+    - to_dict
+    - AuditEventType
+    - datetime
+    - to_markdown
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 27.6
+    last_modified: '2025-08-05 11:02:36'
+  .claude/commands/test.md:
+    name: test.md
+    description: /test - Parallel Testing Engine v3.5
+    file_language: markdown
+    keywords:
+    - markdown
+    - documentation
+    - purpose
+    - intelligence directive
+    - smart awareness protocol
+    - /test - parallel testing engine v3.5
+    - v3.5 enhancements
+    category: claude_system
+    complexity_score: 7
+    size_kb: 2.3
+    last_modified: '2025-08-05 11:04:25'
+  AI-Intelligence/brain/instructions/test.md:
+    name: test.md
+    description: Testing Instructions v3.5
+    file_language: markdown
+    keywords:
+    - testing instructions v3.5
+    - documentation
+    - markdown
+    category: ai_intelligence_brain
+    complexity_score: 5
+    size_kb: 13.9
+    last_modified: '2025-08-05 11:05:57'
+  AI-Intelligence/brain/modules/orchestration_layer/bmad_task_breakdown_integration.py:
+    name: bmad_task_breakdown_integration.py
+    description: B-MAD Task Breakdown Integration - Forge Excellence Amplification
+    file_language: python
+    keywords:
+    - ForgeIntegrationMetrics
+    - json
+    - datetime
+    - QualityGate
+    - demonstrate_enhanced_capabilities
+    - dataclasses
+    - evaluate
+    - python
+    - pathlib
+    - logging
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 36.7
+    last_modified: '2025-08-05 11:06:15'
+  AI-Intelligence/brain/modules/orchestration_layer/test_bmad_task_enhancement.py:
+    name: test_bmad_task_enhancement.py
+    description: Test B-MAD Task Breakdown Enhancement - Forge Excellence Verification
+    file_language: python
+    keywords:
+    - demonstrate_task_breakdown
+    - datetime
+    - create_real_world_story
+    - json
+    - test_specific_features
+    - python
+    - bmad_task_breakdown_integration
+    - pathlib
+    - sys
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 21.8
+    last_modified: '2025-08-05 11:07:59'
+  AI-Intelligence/brain/modules/orchestration_layer/demo_bmad_enhancement.py:
+    name: demo_bmad_enhancement.py
+    description: Simplified B-MAD Task Breakdown Enhancement Demonstration
+    file_language: python
+    keywords:
+    - demonstrate_hierarchical_breakdown
+    - print_task_tree
+    - hierarchical_task_breakdown_engine
+    - python
+    - sys
+    - pathlib
+    category: ai_intelligence_brain
+    complexity_score: 7
+    size_kb: 7.6
+    last_modified: '2025-08-05 11:12:40'
+  AI-Intelligence/brain/modules/orchestration_layer/test_bmad_orchestration.py:
+    name: test_bmad_orchestration.py
+    description: Comprehensive Test Suite for BMAD Orchestration Layer
+    file_language: python
+    keywords:
+    - test_story_file_integration
+    - yaml
+    - datetime
+    - python
+    - TestResult
+    - traceback
+    - sys
+    - test_module_import
+    - json
+    - test_hierarchical_task_breakdown
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 25.8
+    last_modified: '2025-08-05 11:24:31'
+  AI-Intelligence/brain/modules/orchestration_layer/ctr_todoist_sync.py:
+    name: ctr_todoist_sync.py
+    description: Mock CTR Todoist Sync Module for Testing
+    file_language: python
+    keywords:
+    - __init__
+    - python
+    - typing
+    - CTRTodoistSync
+    - dataclasses
+    - SyncTask
+    - datetime
+    - __post_init__
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 1.1
+    last_modified: '2025-08-05 11:26:55'
+  AI-Intelligence/brain/modules/orchestration_layer/BMAD_TEST_REPORT.md:
+    name: BMAD_TEST_REPORT.md
+    description: BMAD Orchestration Layer Test Report
+    file_language: markdown
+    keywords:
+    - documentation
+    - markdown
+    - bmad orchestration layer test report
+    - "\U0001F4CA module test results"
+    - 1. story_file_integration.py (33% success)
+    - "\U0001F525 executive summary"
+    - "2. hierarchical_task_breakdown_engine.py (100% success) \U0001F3C6"
+    category: ai_intelligence_brain
+    complexity_score: 7
+    size_kb: 4.7
+    last_modified: '2025-08-05 11:27:45'
+  AI-Intelligence/brain/modules/orchestration_layer/demo_bmad_usage.py:
+    name: demo_bmad_usage.py
+    description: BMAD Orchestration Layer Usage Demonstration
+    file_language: python
+    keywords:
+    - python
+    - sys
+    - demonstrate_individual_modules
+    - datetime
+    - hierarchical_task_breakdown_engine
+    - bmad_task_breakdown_integration
+    - pathlib
+    - demonstrate_bmad_workflow
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 11.8
+    last_modified: '2025-08-05 11:29:11'
+  AI-Intelligence/brain/modules/orchestration_layer/BMAD_TESTING_SUMMARY.md:
+    name: BMAD_TESTING_SUMMARY.md
+    description: BMAD Orchestration Layer Testing Summary
+    file_language: markdown
+    keywords:
+    - bmad orchestration layer testing summary
+    - documentation
+    - "\U0001F525 executive summary"
+    - 1. **story_file_integration.py** - core story management
+    - "\u2705 modules tested"
+    - markdown
+    - "2. **hierarchical_task_breakdown_engine.py** - task decomposition \U0001F3C6"
+    category: ai_intelligence_brain
+    complexity_score: 7
+    size_kb: 4.7
+    last_modified: '2025-08-05 11:31:04'
+  AI-Intelligence/brain/modules/orchestration_layer/chronos_task_interceptor.py:
+    name: chronos_task_interceptor.py
+    description: Chronos Task Interceptor - Auto-Detection & Coordination System
+    file_language: python
+    keywords:
+    - logging
+    - TaskInterception
+    - update_task_completion
+    - python
+    - MockIntervention
+    - ChronosTaskInterceptor
+    - threading
+    - intercept_task_call
+    - time
+    - apply_output_compression
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 12.2
+    last_modified: '2025-08-05 11:48:56'
+  AI-Intelligence/brain/modules/orchestration_layer/CHRONOS_ACTIVATION_SOLUTION.md:
+    name: CHRONOS_ACTIVATION_SOLUTION.md
+    description: "\U0001F3AF CHRONOS COORDINATION ACTIVATION SOLUTION"
+    file_language: markdown
+    keywords:
+    - markdown
+    - "\U0001F3AF chronos coordination activation solution"
+    - critical code issue
+    - in roman_command_launcher.py line 169-172
+    - root cause analysis
+    - the disconnect
+    - documentation
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 6.6
+    last_modified: '2025-08-05 11:44:37'
+  AI-Intelligence/brain/modules/orchestration_layer/chronos_active_intervention.py:
+    name: chronos_active_intervention.py
+    description: Chronos Active Token Management & Agent Intervention System
+    file_language: python
+    keywords:
+    - InterventionLevel
+    - ChronosActiveIntervention
+    - threading
+    - time
+    - register_agent_for_monitoring
+    - start_chronos_monitoring
+    - python
+    - update_agent_token_usage
+    - AgentTokenUsage
+    - logging
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 14.4
+    last_modified: '2025-08-05 11:48:02'
+  AI-Intelligence/brain/states/session-context-2025-08-05-chronos-intervention.yaml:
+    name: session-context-2025-08-05-chronos-intervention.yaml
+    description: 'YAML configuration: session-context-2025-08-05-chronos-intervention.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 3
+    size_kb: 7.8
+    last_modified: '2025-08-05 11:50:26'
+  .claude/agents/artemis.md:
+    name: artemis.md
+    description: "\U0001F3F9 ARTEMIS - The Divine Research Hunter"
+    file_language: markdown
+    keywords:
+    - "\U0001F3F9 artemis - the divine research hunter"
+    - markdown
+    - "\U0001F319 divine essence & research excellence"
+    - '**lincoln''s axe sharpening integration** (95% framework alignment)'
+    - '**primary research capabilities** (98% vitality score)'
+    - "\U0001F3AF the research excellence framework"
+    - documentation
+    category: claude_system
+    complexity_score: 10
+    size_kb: 17.8
+    last_modified: '2025-08-05 12:35:51'
+  CLAUDE.md:
+    name: CLAUDE.md
+    description: AAI - UNIFIED INTELLIGENCE FRAMEWORK
+    file_language: markdown
+    keywords:
+    - research engine philosophy
+    - research workflow protocol
+    - documentation
+    - tool efficiency mandates
+    - 1. project awareness & research excellence
+    - markdown
+    - aai - unified intelligence framework
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 21.6
+    last_modified: '2025-08-05 12:36:08'
+  Projects/WholesaleRealEstate/n8n-workflows/1-lead-intake-analysis.json:
+    name: 1-lead-intake-analysis.json
+    description: 'JSON configuration/data file: 1-lead-intake-analysis.json'
+    file_language: json
+    keywords:
+    - json
+    - configuration
+    - name
+    - nodes
+    - connections
+    - settings
+    - staticdata
+    category: projects
+    complexity_score: 8
+    size_kb: 7.5
+    last_modified: '2025-08-06 16:07:45'
+  Projects/WholesaleRealEstate/n8n-workflows/2-seller-followup-sequence.json:
+    name: 2-seller-followup-sequence.json
+    description: 'JSON file: 2-seller-followup-sequence.json'
+    file_language: json
+    keywords:
+    - json
+    category: projects
+    complexity_score: 2
+    size_kb: 8.3
+    last_modified: '2025-08-06 16:08:16'
+  Projects/WholesaleRealEstate/n8n-workflows/3-buyer-alert-marketing.json:
+    name: 3-buyer-alert-marketing.json
+    description: 'JSON file: 3-buyer-alert-marketing.json'
+    file_language: json
+    keywords:
+    - json
+    category: projects
+    complexity_score: 3
+    size_kb: 11.1
+    last_modified: '2025-08-06 16:09:20'
+  Projects/WholesaleRealEstate/n8n-workflows/README.md:
+    name: README.md
+    description: N8N Workflows - WRE System
+    file_language: markdown
+    keywords:
+    - 1. lead intake & analysis (`1-lead-intake-analysis.json`)
+    - 2. seller follow-up sequence (`2-seller-followup-sequence.json`)
+    - n8n workflows - wre system
+    - markdown
+    - workflow overview
+    - core workflows
+    - documentation
+    category: projects
+    complexity_score: 7
+    size_kb: 1.6
+    last_modified: '2025-08-06 12:26:23'
+  research/n8n-workflow-analysis.md:
+    name: n8n-workflow-analysis.md
+    description: n8n Workflow JSON Structure Analysis
+    file_language: markdown
+    keywords:
+    - required fields for post /workflows
+    - n8n workflow json structure analysis
+    - markdown
+    - working pattern from existing workflow
+    - node structure
+    - connection structure
+    - documentation
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 1.7
+    last_modified: '2025-08-05 17:42:18'
+  Projects/WholesaleRealEstate/n8n-workflows/ADVANCED-WORKFLOW-IMPLEMENTATION-GUIDE.md:
+    name: ADVANCED-WORKFLOW-IMPLEMENTATION-GUIDE.md
+    description: Advanced N8N Workflow Implementation Guide
+    file_language: markdown
+    keywords:
+    - advanced n8n workflow implementation guide
+    - 2. error recovery patterns
+    - markdown
+    - 1. multi-stage pipeline architecture
+    - documentation
+    - 3. performance optimization
+    - advanced patterns
+    category: projects
+    complexity_score: 7
+    size_kb: 3.2
+    last_modified: '2025-08-06 12:26:54'
+  AI-Intelligence/brain/states/session-context-2025-08-05-ai-workflow-transformation.yaml:
+    name: session-context-2025-08-05-ai-workflow-transformation.yaml
+    description: 'YAML configuration: session-context-2025-08-05-ai-workflow-transformation.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 3
+    size_kb: 5.3
+    last_modified: '2025-08-05 18:07:31'
+  AI-Intelligence/brain/standards/solution-templates/advanced-n8n-workflow-automation-standard.md:
+    name: advanced-n8n-workflow-automation-standard.md
+    description: Advanced n8n Workflow Automation Standard
+    file_language: markdown
+    keywords:
+    - core transformation philosophy
+    - advanced n8n workflow automation standard
+    - markdown
+    - 1. pattern analysis methodology
+    - "\U0001F31F framework overview"
+    - documentation
+    - 1.1 source pattern identification framework
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 26.9
+    last_modified: '2025-08-05 18:11:17'
+  Implementation-Projects/Jarvis-Interface/README.md:
+    name: README.md
+    description: Jarvis-Style HUD Interface - Comprehensive Research Report
+    file_language: markdown
+    keywords:
+    - research methodology & validation
+    - jarvis-style hud interface - comprehensive research report
+    - documentation
+    - markdown
+    - applied frameworks
+    - executive summary
+    - directory structure
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 21.3
+    last_modified: '2025-08-05 18:29:11'
+  Implementation-Projects/Jarvis-Interface/research/core-technologies/react-three-fiber-analysis.md:
+    name: react-three-fiber-analysis.md
+    description: React Three Fiber - Core Technology Analysis
+    file_language: markdown
+    keywords:
+    - documentation
+    - 2. complete three.js compatibility
+    - executive summary
+    - 1. zero performance overhead (validated)
+    - react three fiber - core technology analysis
+    - markdown
+    - core advantages for jarvis hud implementation
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 9.1
+    last_modified: '2025-08-05 18:31:01'
+  Implementation-Projects/Jarvis-Interface/research/visual-design/jarvis-interface-analysis.md:
+    name: jarvis-interface-analysis.md
+    description: Tony Stark/Jarvis Interface Design Analysis
+    file_language: markdown
+    keywords:
+    - executive summary
+    - 1. creative vision from perception team
+    - documentation
+    - 2. head-up display (hud) design strategy
+    - official design philosophy (marvel studios insight)
+    - tony stark/jarvis interface design analysis
+    - markdown
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 17.1
+    last_modified: '2025-08-05 18:32:33'
+  Implementation-Projects/Jarvis-Interface/technical-specs/recommended-architecture.md:
+    name: recommended-architecture.md
+    description: Recommended Architecture - Jarvis HUD Interface
+    file_language: markdown
+    keywords:
+    - executive summary
+    - recommended architecture - jarvis hud interface
+    - markdown
+    - core technology stack
+    - 1. foundation technologies (95% confidence)
+    - documentation
+    - 2. architecture rationale
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 24.7
+    last_modified: '2025-08-05 18:34:25'
+  Implementation-Projects/Jarvis-Interface/examples/basic-components/jarvis-hud-demo.tsx:
+    name: jarvis-hud-demo.tsx
+    description: 'TypeScript file: jarvis-hud-demo.tsx'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 5
+    size_kb: 20.4
+    last_modified: '2025-08-05 18:35:48'
+  Implementation-Projects/Jarvis-Interface/resources/libraries/recommended-packages.md:
+    name: recommended-packages.md
+    description: Recommended Libraries & Packages
+    file_language: markdown
+    keywords:
+    - documentation
+    - 1. 3d graphics & webgl (essential)
+    - markdown
+    - core dependencies
+    - recommended libraries & packages
+    - 3. state management (recommended)
+    - 2. ui framework & styling (essential)
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 10.0
+    last_modified: '2025-08-05 18:36:48'
+  Implementation-Projects/Jarvis-Interface/logs/research-completion-log.md:
+    name: research-completion-log.md
+    description: Jarvis HUD Interface Research - Completion Log
+    file_language: markdown
+    keywords:
+    - "\U0001F3AF key research findings"
+    - research scope analysis
+    - jarvis hud interface research - completion log
+    - documentation
+    - deliverables validation
+    - markdown
+    - "\U0001F4CA research metrics & completion summary"
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 8.1
+    last_modified: '2025-08-05 18:40:29'
+  .claude/commands/implement.md:
+    name: implement.md
+    description: /implement - Parallel-Aware Feature Implementation
+    file_language: markdown
+    keywords:
+    - 'intelligence directive  '
+    - purpose
+    - v3.5 enhancements
+    - documentation
+    - markdown
+    - pre-task awareness protocol
+    - /implement - parallel-aware feature implementation
+    category: claude_system
+    complexity_score: 7
+    size_kb: 2.4
+    last_modified: '2025-08-05 18:40:45'
+  Implementation-Projects/Jarvis-Interface/implementation-readiness-assessment.md:
+    name: implementation-readiness-assessment.md
+    description: Jarvis HUD Interface - Implementation Readiness Assessment
+    file_language: markdown
+    keywords:
+    - 2. performance specifications (93% ready)
+    - jarvis hud interface - implementation readiness assessment
+    - "\U0001F3AF executive assessment summary"
+    - documentation
+    - 1. technical foundation (95% ready)
+    - "\u2705 readiness criteria evaluation"
+    - markdown
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 9.0
+    last_modified: '2025-08-05 18:41:34'
+  AI-Intelligence/brain/instructions/implement.md:
+    name: implement.md
+    description: Implementation Instructions
+    file_language: markdown
+    keywords:
+    - documentation
+    - markdown
+    - implementation instructions
+    category: ai_intelligence_brain
+    complexity_score: 9
+    size_kb: 31.4
+    last_modified: '2025-08-05 18:42:39'
+  AI-Intelligence/brain/standards/solution-templates/jarvis-interface-research-methodology.md:
+    name: jarvis-interface-research-methodology.md
+    description: Jarvis Interface Research Methodology - Solution Template
+    file_language: markdown
+    keywords:
+    - "\U0001F3AF template overview"
+    - jarvis interface research methodology - solution template
+    - documentation
+    - 'phase 2: design pattern research (week 1-2)'
+    - "\U0001F4CA research framework structure"
+    - markdown
+    - 'phase 1: foundation analysis (week 1)'
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 9.3
+    last_modified: '2025-08-05 18:42:58'
+  Implementation-Projects/Jarvis-Interface/project-transition-handoff.md:
+    name: project-transition-handoff.md
+    description: Jarvis HUD Interface - Project Transition Handoff
+    file_language: markdown
+    keywords:
+    - markdown
+    - documentation
+    - "\U0001F4E6 handoff package contents"
+    - jarvis hud interface - project transition handoff
+    - key achievements
+    - current state
+    - "\U0001F3AF project status summary"
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 9.7
+    last_modified: '2025-08-05 18:44:10'
+  .claude/commands/log.md:
+    name: log.md
+    description: /log - Parallel-Aware Context Management
+    file_language: markdown
+    keywords:
+    - documentation
+    - /log - parallel-aware context management
+    - 'intelligence directive  '
+    - markdown
+    - pre-task awareness protocol
+    - purpose
+    - v3.5 enhancements
+    category: claude_system
+    complexity_score: 7
+    size_kb: 2.4
+    last_modified: '2025-08-05 18:45:58'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/config/theme.config.ts:
+    name: theme.config.ts
+    description: 'TypeScript file: theme.config.ts'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 2
+    size_kb: 6.6
+    last_modified: '2025-08-05 18:50:23'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/core/performance/PerformanceMonitor.ts:
+    name: PerformanceMonitor.ts
+    description: 'TypeScript file: PerformanceMonitor.ts'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 3
+    size_kb: 10.6
+    last_modified: '2025-08-05 19:17:19'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/components/HUD/HUDContainer.tsx:
+    name: HUDContainer.tsx
+    description: 'TypeScript file: HUDContainer.tsx'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 2
+    size_kb: 8.4
+    last_modified: '2025-08-05 23:41:46'
+  AI-Intelligence/brain/instructions/analyze.md:
+    name: analyze.md
+    description: Analysis Instructions
+    file_language: markdown
+    keywords:
+    - markdown
+    - analysis instructions
+    - documentation
+    category: ai_intelligence_brain
+    complexity_score: 9
+    size_kb: 33.5
+    last_modified: '2025-08-05 18:53:16'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/components/HUD/HUDOverlay.tsx:
+    name: HUDOverlay.tsx
+    description: 'TypeScript file: HUDOverlay.tsx'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 3
+    size_kb: 10.5
+    last_modified: '2025-08-05 18:53:29'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/components/effects/ParticleField.tsx:
+    name: ParticleField.tsx
+    description: 'TypeScript file: ParticleField.tsx'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 1
+    size_kb: 3.2
+    last_modified: '2025-08-05 18:53:58'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/components/effects/GridFloor.tsx:
+    name: GridFloor.tsx
+    description: 'TypeScript file: GridFloor.tsx'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 1
+    size_kb: 1.1
+    last_modified: '2025-08-05 18:54:15'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/components/ui/LoadingScreen.tsx:
+    name: LoadingScreen.tsx
+    description: 'TypeScript file: LoadingScreen.tsx'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 2
+    size_kb: 6.2
+    last_modified: '2025-08-05 18:54:59'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/components/panels/StatusPanel.tsx:
+    name: StatusPanel.tsx
+    description: 'TypeScript file: StatusPanel.tsx'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 1
+    size_kb: 2.7
+    last_modified: '2025-08-05 18:55:26'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/components/panels/MetricsPanel.tsx:
+    name: MetricsPanel.tsx
+    description: 'TypeScript file: MetricsPanel.tsx'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 1
+    size_kb: 3.6
+    last_modified: '2025-08-05 18:55:59'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/components/panels/CommandPanel.tsx:
+    name: CommandPanel.tsx
+    description: 'TypeScript file: CommandPanel.tsx'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 1
+    size_kb: 2.9
+    last_modified: '2025-08-05 18:56:25'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/components/panels/NotificationPanel.tsx:
+    name: NotificationPanel.tsx
+    description: 'TypeScript file: NotificationPanel.tsx'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 1
+    size_kb: 3.7
+    last_modified: '2025-08-05 18:56:56'
+  .claude/commands/generate-prp.md:
+    name: generate-prp.md
+    description: /generate-prp - Parallel-Aware PRP Generation
+    file_language: markdown
+    keywords:
+    - pre-task awareness protocol
+    - /generate-prp - parallel-aware prp generation
+    - markdown
+    - 'intelligence directive  '
+    - purpose
+    - documentation
+    - v3.5 enhancements
+    category: claude_system
+    complexity_score: 7
+    size_kb: 2.4
+    last_modified: '2025-08-05 18:57:25'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/App.css:
+    name: App.css
+    description: 'File: App.css'
+    file_language: text
+    keywords:
+    - text
+    category: miscellaneous
+    complexity_score: 1
+    size_kb: 0.6
+    last_modified: '2025-08-05 18:57:47'
+  AI-Intelligence/brain/instructions/generate-prp.md:
+    name: generate-prp.md
+    description: Enhanced v3.5 PRP Generation Instructions
+    file_language: markdown
+    keywords:
+    - documentation
+    - markdown
+    - enhanced v3.5 prp generation instructions
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 67.1
+    last_modified: '2025-08-05 18:58:37'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/IMPLEMENTATION_GUIDE.md:
+    name: IMPLEMENTATION_GUIDE.md
+    description: Jarvis HUD Interface - Implementation Guide
+    file_language: markdown
+    keywords:
+    - development server
+    - "\U0001F680 quick start"
+    - jarvis hud interface - implementation guide
+    - markdown
+    - installation
+    - documentation
+    - application runs on http://localhost:5173
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 9.1
+    last_modified: '2025-08-05 18:59:43'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/App.tsx:
+    name: App.tsx
+    description: 'TypeScript file: App.tsx'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 1
+    size_kb: 0.5
+    last_modified: '2025-08-05 19:19:03'
+  Implementation-Projects/Jarvis-Interface/session-documentation/2025-08-06-jarvis-hud-implementation-success.md:
+    name: 2025-08-06-jarvis-hud-implementation-success.md
+    description: "\U0001F3AF JARVIS HUD INTERFACE IMPLEMENTATION SESSION"
+    file_language: markdown
+    keywords:
+    - critical success factors
+    - documentation
+    - markdown
+    - achievement metrics
+    - "\U0001F3AF jarvis hud interface implementation session"
+    - "complete journey: research \u2192 implementation \u2192 troubleshooting \u2192 success"
+    - "\U0001F4CA executive summary"
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 13.5
+    last_modified: '2025-08-05 19:26:03'
+  AI-Intelligence/brain/standards/solution-templates/jarvis-hud-troubleshooting-guide.md:
+    name: jarvis-hud-troubleshooting-guide.md
+    description: "\U0001F527 JARVIS HUD TROUBLESHOOTING GUIDE"
+    file_language: markdown
+    keywords:
+    - markdown
+    - "\U0001F3AF template overview"
+    - 'issue 1: black screen despite successful compilation'
+    - "\U0001F527 jarvis hud troubleshooting guide"
+    - "\U0001F6A8 critical issues & solutions"
+    - documentation
+    - from black screen to functional interface - solution template
+    category: ai_intelligence_brain
+    complexity_score: 9
+    size_kb: 11.2
+    last_modified: '2025-08-05 19:27:22'
+  Athenaeum/Insights/jarvis-hud-implementation-insights.md:
+    name: jarvis-hud-implementation-insights.md
+    description: "\U0001F9E0 JARVIS HUD IMPLEMENTATION - STRATEGIC INSIGHTS"
+    file_language: markdown
+    keywords:
+    - "\U0001F3AF executive insight summary"
+    - "\U0001F9E0 jarvis hud implementation - strategic insights"
+    - 1. research-first architecture pays dividends
+    - "\U0001F4A1 breakthrough insights"
+    - documentation
+    - knowledge synthesis from complete implementation journey
+    - markdown
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 7.4
+    last_modified: '2025-08-05 19:28:55'
+  AI-Intelligence/brain/workflows/feedback-learning/react-three-fiber-troubleshooting-patterns-2025-08-06.yaml:
+    name: react-three-fiber-troubleshooting-patterns-2025-08-06.yaml
+    description: 'YAML configuration: react-three-fiber-troubleshooting-patterns-2025-08-06.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 5
+    size_kb: 18.5
+    last_modified: '2025-08-05 22:22:34'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/core/voice/VoiceCommandSystem.ts:
+    name: VoiceCommandSystem.ts
+    description: 'TypeScript file: VoiceCommandSystem.ts'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 3
+    size_kb: 11.5
+    last_modified: '2025-08-05 22:28:59'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/core/gesture/GestureControlSystem.ts:
+    name: GestureControlSystem.ts
+    description: 'TypeScript file: GestureControlSystem.ts'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 4
+    size_kb: 16.3
+    last_modified: '2025-08-05 22:30:46'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/core/context/ContextAwareUISystem.ts:
+    name: ContextAwareUISystem.ts
+    description: 'TypeScript file: ContextAwareUISystem.ts'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 3
+    size_kb: 14.6
+    last_modified: '2025-08-05 22:32:25'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/integrations/aai/AAICommandCenter.ts:
+    name: AAICommandCenter.ts
+    description: 'TypeScript file: AAICommandCenter.ts'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 3
+    size_kb: 14.2
+    last_modified: '2025-08-05 22:34:01'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/integrations/olympus/OlympusAgentMonitor.ts:
+    name: OlympusAgentMonitor.ts
+    description: 'TypeScript file: OlympusAgentMonitor.ts'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 4
+    size_kb: 18.8
+    last_modified: '2025-08-05 22:36:06'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/components/panels/VoiceInteractionPanel.tsx:
+    name: VoiceInteractionPanel.tsx
+    description: 'TypeScript file: VoiceInteractionPanel.tsx'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 2
+    size_kb: 9.4
+    last_modified: '2025-08-05 22:37:13'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/src/components/panels/AAICommandExecutionPanel.tsx:
+    name: AAICommandExecutionPanel.tsx
+    description: 'TypeScript file: AAICommandExecutionPanel.tsx'
+    file_language: typescript
+    keywords:
+    - typescript
+    category: miscellaneous
+    complexity_score: 3
+    size_kb: 14.5
+    last_modified: '2025-08-05 22:38:45'
+  Implementation-Projects/Jarvis-Interface/PHASE3-4-IMPLEMENTATION-REPORT.md:
+    name: PHASE3-4-IMPLEMENTATION-REPORT.md
+    description: JARVIS INTERFACE PHASE 3-4 IMPLEMENTATION REPORT
+    file_language: markdown
+    keywords:
+    - "1. voice interaction system \u2705"
+    - implementation date
+    - 'phase 3: interactive features implementation'
+    - markdown
+    - executive summary
+    - jarvis interface phase 3-4 implementation report
+    - documentation
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 12.2
+    last_modified: '2025-08-05 22:42:30'
+  Athenaeum/Active-Investigations/apollo-dionysus-gap-finder/research-initialization.md:
+    name: research-initialization.md
+    description: Apollo-Dionysus Gap Finder Research Initiative
+    file_language: markdown
+    keywords:
+    - documentation
+    - apollo-dionysus gap finder research initiative
+    - research scope definition
+    - 'preparation gates assessment (target: 85%+ confidence)'
+    - primary research domains
+    - markdown
+    - lincoln's axe sharpening application
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 4.9
+    last_modified: '2025-08-05 22:46:59'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/README.md:
+    name: README.md
+    description: "\U0001F3AF JARVIS HUD INTERFACE - AAI Command Center"
+    file_language: markdown
+    keywords:
+    - documentation
+    - "\U0001F31F project vision"
+    - "\U0001F3AF jarvis hud interface - aai command center"
+    - tony stark-style ai command interface for the armstrong artificial intelligence system
+    - markdown
+    - the dream
+    - the reality
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 14.4
+    last_modified: '2025-08-05 22:52:12'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/docs/ARCHITECTURE.md:
+    name: ARCHITECTURE.md
+    description: "\U0001F3D7\uFE0F JARVIS HUD INTERFACE - TECHNICAL ARCHITECTURE"
+    file_language: markdown
+    keywords:
+    - documentation
+    - "\U0001F3AF system layers"
+    - "\U0001F3D7\uFE0F jarvis hud interface - technical architecture"
+    - core design principles
+    - complete system architecture & implementation patterns
+    - markdown
+    - "\U0001F4CA architectural overview"
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 22.1
+    last_modified: '2025-08-05 22:54:26'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/docs/TROUBLESHOOTING.md:
+    name: TROUBLESHOOTING.md
+    description: "\U0001F527 JARVIS HUD INTERFACE - TROUBLESHOOTING GUIDE"
+    file_language: markdown
+    keywords:
+    - the most common issue
+    - "\U0001F6A8 critical learning: black screen pattern"
+    - "\U0001F527 jarvis hud interface - troubleshooting guide"
+    - documentation
+    - "\U0001F41B common issues & solutions"
+    - comprehensive solutions for common issues & advanced debugging
+    - markdown
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 12.7
+    last_modified: '2025-08-05 22:55:54'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/docs/INNOVATION_ROADMAP.md:
+    name: INNOVATION_ROADMAP.md
+    description: "\U0001F680 JARVIS HUD INTERFACE - INNOVATION ROADMAP"
+    file_language: markdown
+    keywords:
+    - "\U0001F680 jarvis hud interface - innovation roadmap"
+    - core innovation pillars
+    - "\U0001F3AF phase 1: enhanced reality (q1 2025)"
+    - documentation
+    - markdown
+    - cutting-edge features & future vision for the ultimate ai command center
+    - "\U0001F31F executive vision"
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 13.6
+    last_modified: '2025-08-05 22:57:29'
+  Implementation-Projects/Jarvis-Interface/jarvis-hud/docs/PROJECT_HISTORY.md:
+    name: PROJECT_HISTORY.md
+    description: "\U0001F4DC JARVIS HUD INTERFACE - COMPLETE PROJECT HISTORY"
+    file_language: markdown
+    keywords:
+    - documentation
+    - 'the journey from vision to reality: a comprehensive chronicle'
+    - the deep dive
+    - "\U0001F3AC prologue: the vision"
+    - markdown
+    - "\U0001F4DA chapter 1: research phase"
+    - "\U0001F4DC jarvis hud interface - complete project history"
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 13.1
+    last_modified: '2025-08-05 22:59:08'
+  .claude/commands/v2i.md:
+    name: v2i.md
+    description: /v2i - Video to Implementation Excellence
+    file_language: markdown
+    keywords:
+    - purpose
+    - v3.5 enhancements
+    - markdown
+    - /v2i - video to implementation excellence
+    - 'intelligence directive  '
+    - pre-task awareness protocol
+    - documentation
+    category: claude_system
+    complexity_score: 7
+    size_kb: 4.4
+    last_modified: '2025-08-05 23:38:32'
+  AI-Intelligence/brain/instructions/v2i.md:
+    name: v2i.md
+    description: V2I Protocol - Roman Command System XML Instructions
+    file_language: markdown
+    keywords:
+    - 'phase 1: video collection & validation'
+    - v2i protocol - roman command system xml instructions
+    - 'phase 2: content extraction & processing'
+    - 'phase 0: prerequisites & mcp server verification'
+    - documentation
+    - roman instruction architecture
+    - markdown
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 28.7
+    last_modified: '2025-08-05 23:39:17'
+  Research/property-analysis-tools/strategic-framework-analysis.md:
+    name: strategic-framework-analysis.md
+    description: 'AI-Powered Property Analysis Tools: Strategic Intelligence Framework'
+    file_language: markdown
+    keywords:
+    - residential property analysis tool
+    - 'ai-powered property analysis tools: strategic intelligence framework'
+    - executive strategic assessment
+    - 'competitive landscape assessment (confidence: 85%)'
+    - 'market opportunity analysis (confidence: 88%)'
+    - documentation
+    - markdown
+    category: research
+    complexity_score: 10
+    size_kb: 22.0
+    last_modified: '2025-08-05 23:57:01'
+  Research/property-analysis-tools/implementation-architecture.md:
+    name: implementation-architecture.md
+    description: 'Property Analysis Tools: Technical Implementation Architecture'
+    file_language: markdown
+    keywords:
+    - 'microservices architecture design (confidence: 91%)'
+    - detailed implementation modules
+    - system architecture overview
+    - '1. property service core (confidence: 90%)'
+    - documentation
+    - 'property analysis tools: technical implementation architecture'
+    - markdown
+    category: research
+    complexity_score: 10
+    size_kb: 50.8
+    last_modified: '2025-08-06 00:01:18'
+  Implementation-Projects/V2I-Generated-PRPs/Google-Earth-Engine-AI-Property-Analysis-PRP.md:
+    name: Google-Earth-Engine-AI-Property-Analysis-PRP.md
+    description: Google Earth Engine AI Property Analysis System - V2I Generated PRP
+    file_language: markdown
+    keywords:
+    - executive summary
+    - documentation
+    - primary features
+    - google earth engine ai property analysis system - v2i generated prp
+    - technical architecture
+    - markdown
+    - core capabilities
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 10.1
+    last_modified: '2025-08-06 00:04:19'
+  Implementation-Projects/V2I-Generated-PRPs/Multi-Source-Property-Intelligence-Dashboard-PRP.md:
+    name: Multi-Source-Property-Intelligence-Dashboard-PRP.md
+    description: Multi-Source Property Intelligence Dashboard - V2I Generated PRP
+    file_language: markdown
+    keywords:
+    - dashboard architecture
+    - executive summary
+    - data integration matrix
+    - multi-source property intelligence dashboard - v2i generated prp
+    - markdown
+    - documentation
+    - core capabilities
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 12.3
+    last_modified: '2025-08-06 00:05:40'
+  Implementation-Projects/V2I-Generated-PRPs/Mobile-AR-Property-Assessment-Interface-PRP.md:
+    name: Mobile-AR-Property-Assessment-Interface-PRP.md
+    description: Mobile AR Property Assessment Interface - V2I Generated PRP
+    file_language: markdown
+    keywords:
+    - technical architecture
+    - core capabilities
+    - mobile ar property assessment interface - v2i generated prp
+    - executive summary
+    - ar visualization features
+    - documentation
+    - markdown
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 13.9
+    last_modified: '2025-08-06 00:07:11'
+  Implementation-Projects/V2I-Generated-PRPs/Automated-Property-Condition-Scoring-Engine-PRP.md:
+    name: Automated-Property-Condition-Scoring-Engine-PRP.md
+    description: Automated Property Condition Scoring Engine - V2I Generated PRP
+    file_language: markdown
+    keywords:
+    - scoring engine architecture
+    - markdown
+    - documentation
+    - core capabilities
+    - automated property condition scoring engine - v2i generated prp
+    - executive summary
+    - comprehensive scoring matrix
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 15.0
+    last_modified: '2025-08-06 00:08:46'
+  Implementation-Projects/V2I-Generated-PRPs/Environmental-Risk-Climate-Resilience-Tool-PRP.md:
+    name: Environmental-Risk-Climate-Resilience-Tool-PRP.md
+    description: Environmental Risk + Climate Resilience Tool - V2I Generated PRP
+    file_language: markdown
+    keywords:
+    - core capabilities
+    - markdown
+    - executive summary
+    - environmental risk + climate resilience tool - v2i generated prp
+    - documentation
+    - risk assessment matrix
+    - technical architecture
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 17.7
+    last_modified: '2025-08-06 00:10:34'
+  Implementation-Projects/V2I-Generated-PRPs/Commercial-Property-Viability-Assessment-Platform-PRP.md:
+    name: Commercial-Property-Viability-Assessment-Platform-PRP.md
+    description: Commercial Property Viability Assessment Platform - V2I Generated PRP
+    file_language: markdown
+    keywords:
+    - documentation
+    - core capabilities
+    - platform architecture
+    - commercial property viability assessment platform - v2i generated prp
+    - viability assessment framework
+    - executive summary
+    - markdown
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 18.5
+    last_modified: '2025-08-06 00:12:19'
+  Implementation-Projects/V2I-Generated-PRPs/residential-ai-property-analysis-platform.md:
+    name: residential-ai-property-analysis-platform.md
+    description: Residential AI Property Analysis Platform
+    file_language: markdown
+    keywords:
+    - technical architecture
+    - markdown
+    - data sources integration
+    - documentation
+    - executive summary
+    - core value proposition
+    - residential ai property analysis platform
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 5.9
+    last_modified: '2025-08-06 06:36:10'
+  Implementation-Projects/V2I-Generated-PRPs/commercial-property-viability-assessment.md:
+    name: commercial-property-viability-assessment.md
+    description: Commercial Property Viability Assessment Platform
+    file_language: markdown
+    keywords:
+    - documentation
+    - executive summary
+    - core value proposition
+    - business intelligence framework
+    - commercial data sources
+    - commercial property viability assessment platform
+    - markdown
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 8.6
+    last_modified: '2025-08-06 06:36:17'
+  Implementation-Projects/V2I-Generated-PRPs/*synthesis-narrative-property-intelligence.md:
+    name: '*synthesis-narrative-property-intelligence.md'
+    description: "*\uFE0F\u20E3 Narrative Property Intelligence Synthesis Platform"
+    file_language: markdown
+    keywords:
+    - "*\uFE0F\u20E3 narrative property intelligence synthesis platform"
+    - documentation
+    - breakthrough innovation summary
+    - core innovation concept
+    - narrative intelligence engine
+    - markdown
+    - synthesis architecture
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 10.8
+    last_modified: '2025-08-06 06:37:17'
+  Implementation-Projects/V2I-Generated-PRPs/V2I-COMPREHENSIVE-IMPLEMENTATION-REPORT.md:
+    name: V2I-COMPREHENSIVE-IMPLEMENTATION-REPORT.md
+    description: V2I Protocol Comprehensive Implementation Report
+    file_language: markdown
+    keywords:
+    - v2i protocol comprehensive implementation report
+    - source intelligence
+    - markdown
+    - documentation
+    - executive summary
+    - key technological discoveries
+    - video analysis results
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 9.5
+    last_modified: '2025-08-06 06:38:26'
+  Implementation-Projects/V2I-Generated-PRPs/Satellite Property Analysis/README.md:
+    name: README.md
+    description: "\U0001F6F0\uFE0F Satellite Property Analysis - V2I Generated PRPs"
+    file_language: markdown
+    keywords:
+    - "\U0001F4CB **prp portfolio contents**"
+    - "\U0001F3AF **project overview**"
+    - documentation
+    - revolutionary ai-powered property intelligence platform
+    - "\U0001F6F0\uFE0F satellite property analysis - v2i generated prps"
+    - markdown
+    - '**core platform development**'
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 5.7
+    last_modified: '2025-08-06 16:06:22'
+  AI-Intelligence/brain/states/session-context-2025-08-06-v2i-protocol-completion.yaml:
+    name: session-context-2025-08-06-v2i-protocol-completion.yaml
+    description: 'YAML configuration: session-context-2025-08-06-v2i-protocol-completion.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 3
+    size_kb: 7.5
+    last_modified: '2025-08-06 07:01:12'
+  AI-Intelligence/brain/workflows/feedback-learning/v2i-protocol-execution-patterns.yaml:
+    name: v2i-protocol-execution-patterns.yaml
+    description: 'YAML configuration: v2i-protocol-execution-patterns.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 2
+    size_kb: 4.9
+    last_modified: '2025-08-06 07:02:20'
+  AI-Intelligence/brain/standards/solution-templates/v2i-protocol-satellite-property-success-template.md:
+    name: v2i-protocol-satellite-property-success-template.md
+    description: 'V2I Protocol Success Template: Satellite Property Analysis Achievement'
+    file_language: markdown
+    keywords:
+    - 'v2i protocol success template: satellite property analysis achievement'
+    - template overview
+    - documentation
+    - markdown
+    - success pattern achieved
+    - reusable framework
+    - executive summary
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 6.7
+    last_modified: '2025-08-06 07:03:04'
+  /mnt/c/Users/Brandon/WholesaleRealEstate/README.md:
+    name: README.md
+    description: "\U0001F3E0 Wholesale Real Estate Automation Platform"
+    file_language: markdown
+    keywords:
+    - documentation
+    - "\U0001F3D7\uFE0F architecture"
+    - core intelligence (copied from aai)
+    - "\U0001F3AF project overview"
+    - markdown
+    - domain-specific components
+    - "\U0001F3E0 wholesale real estate automation platform"
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 3.2
+    last_modified: '2025-08-06 07:23:24'
+  Tasks/WHOLESALE-REAL-ESTATE-MIGRATION-COMPLETE.md:
+    name: WHOLESALE-REAL-ESTATE-MIGRATION-COMPLETE.md
+    description: "\u2705 WHOLESALE REAL ESTATE PROJECT MIGRATION - COMPLETE"
+    file_language: markdown
+    keywords:
+    - "\U0001F4CA migration summary"
+    - "**aai components copied** \u2705"
+    - "**files migrated (moved from aai)** \u2705"
+    - markdown
+    - '**migrated components**'
+    - documentation
+    - "\u2705 wholesale real estate project migration - complete"
+    category: tasks
+    complexity_score: 8
+    size_kb: 5.9
+    last_modified: '2025-08-06 07:26:02'
+  /mnt/c/Users/Brandon/WholesaleRealEstate/Documentation/core-guides/WRE-SYSTEM-ALMANAC.yaml:
+    name: WRE-SYSTEM-ALMANAC.yaml
+    description: 'YAML configuration: WRE-SYSTEM-ALMANAC.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: documentation
+    complexity_score: 3
+    size_kb: 6.3
+    last_modified: '2025-08-06 08:12:56'
+  /mnt/c/Users/Brandon/WholesaleRealEstate/Tasks/Task_Repository.md:
+    name: Task_Repository.md
+    description: "\U0001F3E0 WRE TASK REPOSITORY - Wholesale Real Estate Development"
+    file_language: markdown
+    keywords:
+    - "**high priority - phase 1 (2 weeks) - \u26A1 accelerated timeline**"
+    - markdown
+    - '**development environment setup**'
+    - "\U0001F3E0 wre task repository - wholesale real estate development"
+    - documentation
+    - "\U0001F3AF current sprint: foundation & infrastructure \u2B50 **major milestone achieved**"
+    - '**infrastructure completion**'
+    category: tasks
+    complexity_score: 8
+    size_kb: 9.8
+    last_modified: '2025-08-06 08:13:22'
+  /mnt/c/Users/Brandon/WholesaleRealEstate/WRE-SETUP-INSTRUCTIONS.md:
+    name: WRE-SETUP-INSTRUCTIONS.md
+    description: "\U0001F3E0 WRE SETUP INSTRUCTIONS FOR NEW CLAUDE INSTANCE"
+    file_language: markdown
+    keywords:
+    - "\U0001F3AF immediate setup actions"
+    - documentation
+    - '**2. task management initialization**'
+    - '**1. system awareness protocol**'
+    - markdown
+    - first commands to run for system awareness
+    - "\U0001F3E0 wre setup instructions for new claude instance"
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 7.5
+    last_modified: '2025-08-06 07:43:34'
+  /mnt/c/Users/Brandon/WholesaleRealEstate/CLAUDE-WRE.md:
+    name: CLAUDE-WRE.md
+    description: WRE - WHOLESALE REAL ESTATE AUTOMATION PLATFORM
+    file_language: markdown
+    keywords:
+    - markdown
+    - development workflow protocol
+    - documentation
+    - wre - wholesale real estate automation platform
+    - tool efficiency mandates (inherited from aai)
+    - business intelligence standards
+    - 1. wholesale real estate domain awareness
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 22.7
+    last_modified: '2025-08-06 07:53:47'
+  AI-Intelligence/brain/logs/wre-migration-analysis-aug6-2025.md:
+    name: wre-migration-analysis-aug6-2025.md
+    description: WRE Migration Analysis Report - August 6, 2025
+    file_language: markdown
+    keywords:
+    - comprehensive logging analysis for wholesale real estate platform extraction
+    - '**file transfer analysis**'
+    - wre migration analysis report - august 6, 2025
+    - documentation
+    - markdown
+    - 1. migration file documentation
+    - executive summary
+    category: ai_intelligence_brain
+    complexity_score: 9
+    size_kb: 14.8
+    last_modified: '2025-08-06 08:03:29'
+  /mnt/c/Users/Brandon/WholesaleRealEstate/command instructions/README.md:
+    name: README.md
+    description: "\U0001F3DB\uFE0F ROMAN FRAMEWORK v3.5 COMMAND INSTRUCTIONS"
+    file_language: markdown
+    keywords:
+    - documentation
+    - markdown
+    - '**analysis & research commands**'
+    - "\U0001F3DB\uFE0F roman framework v3.5 command instructions"
+    - "\U0001F4CB **command instruction inventory**"
+    - '**innovation & strategy commands**'
+    - '**development & implementation commands**  '
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 4.6
+    last_modified: '2025-08-06 08:12:27'
+  AI-Intelligence/brain/standards/solution-templates/aai-domain-migration-standard.md:
+    name: aai-domain-migration-standard.md
+    description: AAI Domain Migration Standard v1.0
+    file_language: markdown
+    keywords:
+    - "\U0001F3AF purpose & scope"
+    - documentation
+    - "\U0001F4CB universal migration protocol"
+    - markdown
+    - aai domain migration standard v1.0
+    - '**phase 1: planning & analysis (30 minutes)**'
+    - '**1.1 domain definition & validation**'
+    category: ai_intelligence_brain
+    complexity_score: 9
+    size_kb: 13.2
+    last_modified: '2025-08-06 09:51:44'
+  AI-Intelligence/brain/workflows/feedback-learning/wre-migration-learning-capture.yaml:
+    name: wre-migration-learning-capture.yaml
+    description: 'YAML configuration: wre-migration-learning-capture.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 4
+    size_kb: 10.5
+    last_modified: '2025-08-06 08:28:10'
+  AI-Intelligence/brain/standards/solution-templates/domain-migration-checklist.md:
+    name: domain-migration-checklist.md
+    description: "\U0001F680 AAI Domain Migration Quick Reference Checklist"
+    file_language: markdown
+    keywords:
+    - "\u26A1 pre-migration preparation (5 minutes)"
+    - "\U0001F680 aai domain migration quick reference checklist"
+    - '**domain validation**'
+    - documentation
+    - "\U0001F4C1 phase 1: planning & structure (15 minutes)"
+    - markdown
+    - '**workflow definition**'
+    category: ai_intelligence_brain
+    complexity_score: 8
+    size_kb: 9.7
+    last_modified: '2025-08-06 09:52:43'
+  AI-Intelligence/brain/modules/orchestration_layer/domain_migration_automator.py:
+    name: domain_migration_automator.py
+    description: Domain Migration Automator
+    file_language: python
+    keywords:
+    - DomainMigrationAutomator
+    - example_usage
+    - DomainConfig
+    - execute_migration
+    - shutil
+    - python
+    - pathlib
+    - os
+    - __init__
+    - json
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 24.4
+    last_modified: '2025-08-06 09:53:26'
+  AI-Intelligence/brain/workflows/feedback-learning/aai-domain-migration-learning.yaml:
+    name: aai-domain-migration-learning.yaml
+    description: 'YAML configuration: aai-domain-migration-learning.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 4
+    size_kb: 10.0
+    last_modified: '2025-08-06 08:36:44'
+  /mnt/c/Users/Brandon/WholesaleRealEstate/.claude/settings.local.json:
+    name: settings.local.json
+    description: 'JSON configuration/data file: settings.local.json'
+    file_language: json
+    keywords:
+    - json
+    - configuration
+    - $schema
+    - env
+    - permissions
+    - hooks
+    category: claude_system
+    complexity_score: 6
+    size_kb: 2.4
+    last_modified: '2025-08-06 09:50:01'
+  /mnt/c/Users/Brandon/WholesaleRealEstate/LAUNCH-FROM-WSL.md:
+    name: LAUNCH-FROM-WSL.md
+    description: "\U0001F680 WRE WSL Launch Instructions"
+    file_language: markdown
+    keywords:
+    - markdown
+    - '**2. open wsl terminal**'
+    - documentation
+    - "\u2705 correct launch method"
+    - "\u274C current issue"
+    - '**1. close current wre instance**'
+    - "\U0001F680 wre wsl launch instructions"
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 1.8
+    last_modified: '2025-08-06 09:58:04'
+  /mnt/c/Users/Brandon/WholesaleRealEstate/.vscode/settings.json:
+    name: settings.json
+    description: 'JSON configuration/data file: settings.json'
+    file_language: json
+    keywords:
+    - json
+    - configuration
+    - terminal.integrated.cwd
+    - terminal.integrated.defaultprofile.linux
+    - terminal.integrated.profiles.linux
+    - terminal.integrated.shell.linux
+    - files.defaultlanguage
+    category: miscellaneous
+    complexity_score: 7
+    size_kb: 0.5
+    last_modified: '2025-08-06 10:35:14'
+  /mnt/c/Users/Brandon/WholesaleRealEstate/WholesaleRealEstate.code-workspace:
+    name: WholesaleRealEstate.code-workspace
+    description: 'File: WholesaleRealEstate.code-workspace'
+    file_language: text
+    keywords:
+    - text
+    category: miscellaneous
+    complexity_score: 1
+    size_kb: 0.6
+    last_modified: '2025-08-06 10:35:30'
+  /mnt/c/Users/Brandon/WholesaleRealEstate/.claude/wre-terminal.sh:
+    name: wre-terminal.sh
+    description: 'Shell script: wre-terminal.sh'
+    file_language: shell
+    keywords:
+    - shell
+    - script
+    category: claude_system
+    complexity_score: 2
+    size_kb: 0.5
+    last_modified: '2025-08-06 10:39:02'
+  /mnt/c/Users/Brandon/WholesaleRealEstate/.claude/wre-alias.sh:
+    name: wre-alias.sh
+    description: 'Shell script: wre-alias.sh'
+    file_language: shell
+    keywords:
+    - shell
+    - script
+    category: claude_system
+    complexity_score: 2
+    size_kb: 0.7
+    last_modified: '2025-08-06 10:40:06'
+  AI-Intelligence/brain/standards/solution-templates/claude-code-working-directory-architecture-analysis.md:
+    name: claude-code-working-directory-architecture-analysis.md
+    description: Claude Code Working Directory Architecture Analysis
+    file_language: markdown
+    keywords:
+    - '1. **architectural misunderstanding** (confidence: 95%)'
+    - "\U0001F50D root cause analysis"
+    - claude code working directory architecture analysis
+    - strategic intelligence report on failed wre migration & architectural insights
+    - documentation
+    - markdown
+    - "\U0001F3AF executive summary"
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 15.3
+    last_modified: '2025-08-06 11:00:35'
+  AI-Intelligence/brain/workflows/feedback-learning/architectural-constraints-prevention.yaml:
+    name: architectural-constraints-prevention.yaml
+    description: 'YAML configuration: architectural-constraints-prevention.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 3
+    size_kb: 9.0
+    last_modified: '2025-08-06 11:01:59'
+  AI-Intelligence/brain/workflows/feedback-learning/claude-code-migration-failure-learning.yaml:
+    name: claude-code-migration-failure-learning.yaml
+    description: 'YAML configuration: claude-code-migration-failure-learning.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: ai_intelligence_brain
+    complexity_score: 3
+    size_kb: 8.5
+    last_modified: '2025-08-06 11:03:35'
+  AI-Intelligence/brain/standards/solution-templates/domain-context-system-architecture.md:
+    name: domain-context-system-architecture.md
+    description: Domain Context System Architecture v1.0
+    file_language: markdown
+    keywords:
+    - markdown
+    - "\U0001F4CB architectural foundation"
+    - documentation
+    - '**solution**: domain context system architecture'
+    - domain context system architecture v1.0
+    - "\U0001F3AF purpose & discovery"
+    - '**core constraint**: claude code working directory immutability'
+    category: ai_intelligence_brain
+    complexity_score: 9
+    size_kb: 10.7
+    last_modified: '2025-08-06 11:04:50'
+  Projects/WholesaleRealEstate/WRE-INDEPENDENT-PROJECT-STRATEGY.md:
+    name: WRE-INDEPENDENT-PROJECT-STRATEGY.md
+    description: "\U0001F3E0 **WRE Independent Project Strategy**"
+    file_language: markdown
+    keywords:
+    - markdown
+    - documentation
+    - '**wre platform mission**'
+    - '**success definition**'
+    - "\U0001F3E0 **wre independent project strategy**"
+    - "\U0001F4CB **executive summary**"
+    - "\U0001F3AF **project vision**"
+    category: projects
+    complexity_score: 9
+    size_kb: 10.0
+    last_modified: '2025-08-06 11:26:36'
+  Projects/WholesaleRealEstate/WRE-ACTION-PLAN-NEXT-STEPS.md:
+    name: WRE-ACTION-PLAN-NEXT-STEPS.md
+    description: WRE Independent Project - Immediate Action Plan
+    file_language: markdown
+    keywords:
+    - documentation
+    - create standalone wre project
+    - 2. initial project structure
+    - markdown
+    - 1. create new repository
+    - immediate actions (today - aug 6, 2025)
+    - wre independent project - immediate action plan
+    category: projects
+    complexity_score: 8
+    size_kb: 7.2
+    last_modified: '2025-08-06 11:17:02'
+  AI-Intelligence/brain/modules/orchestration_layer/chronos_capability_test.py:
+    name: chronos_capability_test.py
+    description: Chronos Temporal Orchestration Capability Test Suite
+    file_language: python
+    keywords:
+    - dataclasses
+    - datetime
+    - python
+    - json
+    - OrchestrationReport
+    - test_temporal_sequencing
+    - ChronosCapabilityTest
+    - typing
+    - time
+    - test_multi_agent_coordination
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 17.0
+    last_modified: '2025-08-06 11:55:09'
+  AI-Intelligence/brain/modules/orchestration_layer/chronos_live_demonstration.py:
+    name: chronos_live_demonstration.py
+    description: Chronos Live Multi-Agent Workflow Demonstration
+    file_language: python
+    keywords:
+    - compression_ratio
+    - AgentType
+    - python
+    - typing
+    - AgentTask
+    - execution_time
+    - ChronosLiveOrchestration
+    - json
+    - __init__
+    - datetime
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 14.2
+    last_modified: '2025-08-06 11:57:13'
+  Implementation-Projects/Notion-Integration/DIVINE-ORCHESTRATION-PLAN.md:
+    name: DIVINE-ORCHESTRATION-PLAN.md
+    description: Divine Notion Integration Orchestration Plan
+    file_language: markdown
+    keywords:
+    - markdown
+    - documentation
+    - lincoln's axe sharpening checklist
+    - divine notion integration orchestration plan
+    - executive summary
+    - research objectives
+    - 'phase 1: b-mad research activation (75% preparation)'
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 14.2
+    last_modified: '2025-08-06 12:11:48'
+  Implementation-Projects/Notion-Integration/api_client.py:
+    name: api_client.py
+    description: Notion API Client with Divine Intelligence Integration
+    file_language: python
+    keywords:
+    - NotionAPIError
+    - python
+    - typing
+    - get_stats
+    - asyncio
+    - pydantic
+    - NotionConfig
+    - NotionAPIClient
+    - __init__
+    - dataclasses
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 18.1
+    last_modified: '2025-08-06 12:13:49'
+  Implementation-Projects/Notion-Integration/models.py:
+    name: models.py
+    description: Pydantic models for Notion objects following AAI divine standards.
+    file_language: python
+    keywords:
+    - typing
+    - uuid
+    - validate_properties
+    - BlockType
+    - pydantic
+    - python
+    - NotionObjectType
+    - enum
+    - PropertyType
+    - datetime
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 16.8
+    last_modified: '2025-08-06 12:15:49'
+  Implementation-Projects/Notion-Integration/test_api_client.py:
+    name: test_api_client.py
+    description: Unit tests for Notion API client following AAI testing standards.
+    file_language: python
+    keywords:
+    - TestNotionConfig
+    - datetime
+    - TestRateLimiting
+    - python
+    - TestNotionAPIClientInit
+    - mock_response
+    - pytest
+    - mock_config
+    - unittest.mock
+    - httpx
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 28.3
+    last_modified: '2025-08-06 12:26:43'
+  Implementation-Projects/Notion-Integration/README.md:
+    name: README.md
+    description: Notion Integration - Divine Bi-Directional Sync
+    file_language: markdown
+    keywords:
+    - architecture
+    - notion integration - divine bi-directional sync
+    - overview
+    - markdown
+    - documentation
+    - project status
+    - system components
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 7.5
+    last_modified: '2025-08-06 12:19:07'
+  Projects/WholesaleRealEstate/CLAUDE-WRE.md:
+    name: CLAUDE-WRE.md
+    description: WRE - WHOLESALE REAL ESTATE AUTOMATION PLATFORM
+    file_language: markdown
+    keywords:
+    - 1. real estate market awareness & research excellence
+    - documentation
+    - wre - wholesale real estate automation platform
+    - real estate intelligence philosophy
+    - markdown
+    - deal analysis workflow protocol
+    - property intelligence standards
+    category: projects
+    complexity_score: 9
+    size_kb: 10.1
+    last_modified: '2025-08-06 16:05:37'
+  Projects/WholesaleRealEstate/WRE-SETUP-INSTRUCTIONS.md:
+    name: WRE-SETUP-INSTRUCTIONS.md
+    description: WRE System Setup Instructions
+    file_language: markdown
+    keywords:
+    - 1. environment setup
+    - markdown
+    - documentation
+    - navigate to project directory
+    - wre system setup instructions
+    - prerequisites
+    - installation steps
+    category: projects
+    complexity_score: 7
+    size_kb: 1.8
+    last_modified: '2025-08-06 12:24:11'
+  Projects/WholesaleRealEstate/Tasks/Task_Repository.md:
+    name: Task_Repository.md
+    description: WRE Task Repository
+    file_language: markdown
+    keywords:
+    - low priority
+    - documentation
+    - medium priority
+    - wre task repository
+    - markdown
+    - active tasks
+    - high priority
+    category: projects
+    complexity_score: 7
+    size_kb: 1.7
+    last_modified: '2025-08-06 12:24:42'
+  Research/notion-integration/01-notion-api-comprehensive-research.md:
+    name: 01-notion-api-comprehensive-research.md
+    description: Notion API Comprehensive Research Report
+    file_language: markdown
+    keywords:
+    - 1. authentication & authorization
+    - markdown
+    - notion api comprehensive research report
+    - executive summary
+    - oauth 2.0 implementation
+    - documentation
+    - security considerations
+    category: research
+    complexity_score: 8
+    size_kb: 9.5
+    last_modified: '2025-08-06 12:26:18'
+  Implementation-Projects/Notion-Integration/sync_engine.py:
+    name: sync_engine.py
+    description: Notion Sync Engine - Wave 2 Implementation
+    file_language: python
+    keywords:
+    - SyncStatus
+    - SyncDirection
+    - python
+    - ConflictResolution
+    - asyncio
+    - json
+    - logging
+    - calculate_hash
+    - hashlib
+    - has_changed
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 38.7
+    last_modified: '2025-08-06 12:26:20'
+  Research/notion-integration/02-conflict-resolution-strategies.md:
+    name: 02-conflict-resolution-strategies.md
+    description: Bi-Directional Sync Conflict Resolution Strategies
+    file_language: markdown
+    keywords:
+    - 1. conflict types & classification
+    - data-level conflicts
+    - documentation
+    - research overview
+    - markdown
+    - bi-directional sync conflict resolution strategies
+    - system-level conflicts
+    category: research
+    complexity_score: 9
+    size_kb: 11.9
+    last_modified: '2025-08-06 12:27:57'
+  Projects/WholesaleRealEstate/system-config/WRE-SYSTEM-ALMANAC.yaml:
+    name: WRE-SYSTEM-ALMANAC.yaml
+    description: 'YAML configuration: WRE-SYSTEM-ALMANAC.yaml'
+    file_language: yaml
+    keywords:
+    - yaml
+    - configuration
+    category: projects
+    complexity_score: 2
+    size_kb: 3.4
+    last_modified: '2025-08-06 12:28:06'
+  Implementation-Projects/Notion-Integration/test_sync_engine.py:
+    name: test_sync_engine.py
+    description: Comprehensive Unit Tests for Notion Sync Engine
+    file_language: python
+    keywords:
+    - TestStateManager
+    - TestSyncEntity
+    - TestSyncMetrics
+    - test_has_changed
+    - tempfile
+    - test_calculate_hash
+    - datetime
+    - pytest
+    - asyncio
+    - json
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 25.8
+    last_modified: '2025-08-06 12:28:17'
+  Projects/WholesaleRealEstate/system-config/settings.local.json:
+    name: settings.local.json
+    description: 'JSON configuration/data file: settings.local.json'
+    file_language: json
+    keywords:
+    - json
+    - configuration
+    - system
+    - database
+    - n8n
+    - integrations
+    - features
+    category: projects
+    complexity_score: 7
+    size_kb: 1.8
+    last_modified: '2025-08-06 12:28:39'
+  Research/notion-integration/03-database-schema-mapping.md:
+    name: 03-database-schema-mapping.md
+    description: AAI-Notion Database Schema Mapping Design
+    file_language: markdown
+    keywords:
+    - aai metadata patterns
+    - current aai file organization
+    - aai-notion database schema mapping design
+    - markdown
+    - research overview
+    - 1. aai documentation structure analysis
+    - documentation
+    category: research
+    complexity_score: 10
+    size_kb: 16.1
+    last_modified: '2025-08-06 12:29:30'
+  AI-Intelligence/brain/modules/orchestration_layer/notion_state_manager.py:
+    name: notion_state_manager.py
+    description: Notion State Management System for Bi-directional Sync
+    file_language: python
+    keywords:
+    - json
+    - SyncDirection
+    - SyncStatus
+    - asyncio
+    - ConflictResolution
+    - typing
+    - datetime
+    - _cache_get
+    - python
+    - _calculate_checksum
+    category: ai_intelligence_brain
+    complexity_score: 10
+    size_kb: 28.7
+    last_modified: '2025-08-06 12:29:40'
+  Implementation-Projects/Notion-Integration/retry_mechanism.py:
+    name: retry_mechanism.py
+    description: Advanced Retry Mechanism with Exponential Backoff
+    file_language: python
+    keywords:
+    - RetryConfig
+    - asyncio
+    - typing
+    - should_retry_status_code
+    - logging
+    - python
+    - dataclasses
+    - RetryStrategy
+    - random
+    - ErrorCategory
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 18.8
+    last_modified: '2025-08-06 12:29:43'
+  Projects/WholesaleRealEstate/implementation/core/__init__.py:
+    name: __init__.py
+    description: WRE Core Implementation Module
+    file_language: python
+    keywords:
+    - python
+    - typing
+    - _load_configuration
+    - logging
+    - __init__
+    - get_setting
+    - WREConfig
+    category: projects
+    complexity_score: 7
+    size_kb: 1.5
+    last_modified: '2025-08-06 12:30:15'
+  Projects/WholesaleRealEstate/implementation/agents/__init__.py:
+    name: __init__.py
+    description: WRE Agent Implementation Module
+    file_language: python
+    keywords:
+    - make_decision
+    - BaseWREAgent
+    - logging
+    - __init__
+    - typing
+    - python
+    category: projects
+    complexity_score: 6
+    size_kb: 1.6
+    last_modified: '2025-08-06 12:30:44'
+  Implementation-Projects/Notion-Integration/WAVE2_IMPLEMENTATION.md:
+    name: WAVE2_IMPLEMENTATION.md
+    description: Wave 2 Sync Engine Implementation - Notion Integration
+    file_language: markdown
+    keywords:
+    - "\U0001F3D7\uFE0F architecture"
+    - "\U0001F4CB implementation summary"
+    - documentation
+    - core components delivered
+    - wave 2 sync engine implementation - notion integration
+    - markdown
+    - "\U0001F680 overview"
+    category: miscellaneous
+    complexity_score: 8
+    size_kb: 8.8
+    last_modified: '2025-08-06 12:30:47'
+  Projects/WholesaleRealEstate/implementation/workflows/__init__.py:
+    name: __init__.py
+    description: WRE Workflow Implementation Module
+    file_language: python
+    keywords:
+    - typing
+    - python
+    - BaseWorkflow
+    - __init__
+    - _define_stages
+    - logging
+    category: projects
+    complexity_score: 6
+    size_kb: 2.1
+    last_modified: '2025-08-06 12:31:13'
+  Research/notion-integration/04-implementation-architecture.md:
+    name: 04-implementation-architecture.md
+    description: Notion Integration Implementation Architecture
+    file_language: markdown
+    keywords:
+    - notion integration implementation architecture
+    - high-level architecture pattern
+    - core components architecture
+    - markdown
+    - 1. system architecture overview
+    - documentation
+    - research overview
+    category: research
+    complexity_score: 10
+    size_kb: 27.3
+    last_modified: '2025-08-06 12:31:17'
+  Projects/WholesaleRealEstate/tests/__init__.py:
+    name: __init__.py
+    description: WRE Testing Framework
+    file_language: python
+    keywords:
+    - python
+    category: projects
+    complexity_score: 1
+    size_kb: 0.2
+    last_modified: '2025-08-06 12:31:32'
+  Projects/WholesaleRealEstate/tests/unit/__init__.py:
+    name: __init__.py
+    description: Unit tests for WRE system components.
+    file_language: python
+    keywords:
+    - python
+    category: projects
+    complexity_score: 1
+    size_kb: 0.0
+    last_modified: '2025-08-06 12:31:48'
+  Projects/WholesaleRealEstate/tests/integration/__init__.py:
+    name: __init__.py
+    description: Integration tests for WRE system workflows and external integrations.
+    file_language: python
+    keywords:
+    - python
+    category: projects
+    complexity_score: 1
+    size_kb: 0.1
+    last_modified: '2025-08-06 12:32:09'
+  Research/notion-integration/05-implementation-readiness-assessment.md:
+    name: 05-implementation-readiness-assessment.md
+    description: Notion Integration Implementation Readiness Assessment
+    file_language: markdown
+    keywords:
+    - executive summary
+    - technical readiness (95% confidence)
+    - architectural readiness (94% confidence)
+    - notion integration implementation readiness assessment
+    - 1. readiness scoring matrix
+    - markdown
+    - documentation
+    category: research
+    complexity_score: 9
+    size_kb: 11.8
+    last_modified: '2025-08-06 12:32:46'
+  Research/notion-integration/README.md:
+    name: README.md
+    description: AAI-Notion Integration Research Repository
+    file_language: markdown
+    keywords:
+    - research documents
+    - '[01-notion-api-comprehensive-research.md](01-notion-api-comprehensive-research.md)'
+    - documentation
+    - aai-notion integration research repository
+    - '[02-conflict-resolution-strategies.md](02-conflict-resolution-strategies.md)'
+    - research overview
+    - markdown
+    category: research
+    complexity_score: 8
+    size_kb: 5.1
+    last_modified: '2025-08-06 12:33:35'
+  Projects/WholesaleRealEstate/research/competitive-landscape-analysis-2025.md:
+    name: competitive-landscape-analysis-2025.md
+    description: Competitive Landscape Analysis 2025 - WRE System
+    file_language: markdown
+    keywords:
+    - 'tier 1: established platforms'
+    - market leaders analysis
+    - competitive landscape analysis 2025 - wre system
+    - executive summary
+    - documentation
+    - markdown
+    - biggerpockets
+    category: projects
+    complexity_score: 9
+    size_kb: 10.2
+    last_modified: '2025-08-06 12:37:36'
+  ? Implementation-Projects/V2I-Generated-PRPs/Satellite Property Analysis/Core-Implementation-PRPs/01-Satellite-Property-Analysis-Core-Platform-PRP.md
+  : name: 01-Satellite-Property-Analysis-Core-Platform-PRP.md
+    description: "\U0001F6F0\uFE0F Satellite Property Analysis Core Platform PRP"
+    file_language: markdown
+    keywords:
+    - "\U0001F6F0\uFE0F satellite property analysis core platform prp"
+    - executive summary
+    - revenue streams
+    - market opportunity
+    - markdown
+    - documentation
+    - primary market
+    category: miscellaneous
+    complexity_score: 10
+    size_kb: 16.5
+    last_modified: '2025-08-06 12:46:51'
+  README.md:
+    name: README.md
+    description: "AAI - Armstrong Artificial Intelligence System \U0001F3AF"
+    file_language: markdown
+    keywords:
+    - "aai - armstrong artificial intelligence system \U0001F3AF"
+    - '**command system enhancements v3.5**'
+    - documentation
+    - '**hearth & home website project - 98% excellence**'
+    - "**\U0001F3C6 major feature achievements**"
+    - "\U0001F680 **early august 2025 version highlights**"
+    - markdown
+    category: miscellaneous
+    complexity_score: 9
+    size_kb: 11.5
+    last_modified: '2025-08-07 11:42:16'
 categories:
   ai_intelligence_core:
     description: Core AI intelligence components providing foundational processing capabilities

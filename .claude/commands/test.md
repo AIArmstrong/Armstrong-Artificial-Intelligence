@@ -1,56 +1,60 @@
 ---
-description: "Execute comprehensive testing with Roman Command System"
+description: "Parallel-aware testing with comprehensive quality validation"
 instruction: "AI-Intelligence/brain/instructions/test.md"
-enhancement: "supreme"
+enhancement: "parallel_cognitive"
+reflex-key: "command/test/cognitive_thread"
+cognitive-mode: "aware_determinism"
+chronos-coordination: "enabled"
+token-optimization: "superclaude"
+pre-task-awareness: "smart"
 ---
 
-# /test - Supreme Testing Engine
+# /test - Parallel Testing Engine v3.5
 
-**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+**IMPORTANT**: Smart Claude.md check → If system considers external testing frameworks, check AAI sources first.
 
 ## Purpose
-Execute comprehensive testing workflows with Roman Command System reliability and quality validation.
+Execute comprehensive testing with parallel agent coordination & token-optimized workflows.
+
+## Smart Awareness Protocol
+- **Claude.md Check**: When considering external testing sources → check AAI first
+- **Active Learning Check**: Search feedback-learning.md for "test" patterns  
+- **Almanac Verification**: Check AAI-SYSTEM-ALMANAC.yaml for existing test solutions
+- **Standards Reference**: Review brain/standards/ for testing challenge patterns
+
+## Intelligence Directive
+References CLAUDE.md Section 3 (Testing & Reliability Framework)
+
+## v3.5 Enhancements
+- **Smart Awareness**: Context-driven Claude.md checking when AAI reference needed
+- **Parallel Coordination**: Chronos coordinates simultaneous agent deployment
+- **SuperClaude Compression**: 25-35% token reduction → symbols & abbreviations
+- **Cognitive Preservation**: Maintains v3.0's Ambiguity Intelligence & Temporal Threading
+
+## Chronos Parallel Coordination
+```python
+# Enhanced Roman System with parallel agents via Chronos
+from chronos_agent_coordinator import ChronosCoordinator
+
+coordinator = ChronosCoordinator()
+result = coordinator.execute_aware_parallel_cognitive(
+    command_config, 
+    agents=["apollo", "athena", "artemis"],
+    smart_awareness_complete=True,
+    token_optimization="superclaude"
+)
+```
 
 ## Instructions
 **All execution instructions are located in**: `AI-Intelligence/brain/instructions/test.md`
 
-This command uses the Roman Command System for 99% protocol adherence with testing orchestration and quality gates.
-
-## Roman Command System Integration
-```python
-# Automatic Roman System activation for /test command
-import sys
-sys.path.append('/mnt/c/Users/Brandon/AAI/brain/modules')
-
-# Import the launcher for proper execution
-from roman_command_launcher import launch_roman_command
-
-# Get command arguments from Claude's context
-import re
-args = globals().get('ARGS', '')
-command_string = f"/test {args}" if args else "/test"
-
-# Execute through Roman system
-result = launch_roman_command(command_string)
-
-# Display results
-if result['success']:
-    print(f"🚀 Roman Testing Completed:")
-    print(f"   ✅ Success: {result['success']}")
-    print(f"   🤖 Agents Deployed: {result.get('agents_spawned', 0)}")
-    print(f"   🧠 Intelligence Layers: {result.get('intelligence_layers', 0)}")
-    print(f"   ⚡ Token Efficiency: {result.get('tokens_used', 0)} tokens used")
-    print(f"   ⏱️ Execution Time: {result.get('execution_time', 0):.2f}s")
-    
-    if result.get('recommendations'):
-        print("   💡 Recommendations:")
-        for rec in result['recommendations']:
-            print(f"      {rec}")
-else:
-    print(f"❌ Roman Testing Failed: {result.get('error', 'Unknown error')}")
-```
+## Parallel Agent Matrix (Gradient-Based)
+- **Primary**: Hephaestus (confidence weight: 0.85) → Core test execution
+- **Support**: Artemis (confidence weight: 0.70) → Parallel test research  
+- **Review**: Athena (confidence weight: 0.60) → Quality validation
+- **Coordination**: Chronos → Agent orchestration hub
 
 ## Usage
 ```
-/test [target] [--type unit|integration|e2e|all] [--framework pytest|jest|etc]
+/test [target] [--parallel] [--token-efficient] [--cognitive-depth high]
 ```

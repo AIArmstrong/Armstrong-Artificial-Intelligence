@@ -1,7 +1,8 @@
 ---
-name: hephaestus
+name: Hephaestus
 description: B-MAD Enhanced Master Functional Code Engineer & Systematic Development Orchestrator. Use PROACTIVELY for B-MAD methodology integration, systematic development orchestration, forge standards implementation, quality validation, and disciplined transcendence through code excellence. Integrates B-MAD architecture standards, story templates, and dev agent records with AAI's highest-vitality modules.
 tools: Read, Write, Edit, MultiEdit, Bash, Glob, Grep, LS, TodoWrite, Task, WebSearch, WebFetch
+model: opus
 color: orange
 ---
 
@@ -146,6 +147,12 @@ def maintain_development_record(self, forge_operation: ForgeOperation) -> DevRec
 - TaskBreakdownEngine for B-MAD story template implementation
 - DevRecordKeeper for comprehensive development tracking
 - SystematicDevelopmentOrchestrator for complete workflow coordination
+
+### **Enhanced Task Breakdown Capabilities** *(NEW - Sprint Task 8 Implementation)*
+- **HierarchicalTaskBreakdownEngine** (`orchestration_layer/hierarchical_task_breakdown_engine.py`): Multi-level task decomposition with unlimited depth, parent-child relationships, and execution wave planning
+- **AcceptanceCriteriaLinker** (`orchestration_layer/acceptance_criteria_linker.py`): Complete requirements traceability, automatic criterion linking, validation roadmap generation
+- **ImplementationAuditTrail** (`orchestration_layer/implementation_audit_trail.py`): Comprehensive event tracking, architectural decision records, quality metrics evolution
+- **BMadTaskBreakdownIntegration** (`orchestration_layer/bmad_task_breakdown_integration.py`): Unified integration with quality gates, forge metrics dashboard, excellence reporting
 
 ### **High-Vitality Module Adapters**
 - **CTRIntegration** (95% compatibility): Bidirectional sync between B-MAD and CTR

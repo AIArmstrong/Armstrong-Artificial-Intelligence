@@ -1,24 +1,63 @@
 {
-  "permissions": {
-    "allow": [
-      "Bash(for project in \"AI-Voice-Assistant-Integration\" \"Multi-Modal-RAG-System\" \"Prompt-Caching-Strategy\")",
-      "Bash(do)",
-      "Bash(done)"
-    ],
-    "deny": []
-  },
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "env": {
     "REF_API_KEY": "ref-cf5e4f388d481fe913a6",
     "EXA_API_KEY": "c7069ce1-99c6-4daa-9cd4-24c137c6ffe1"
   },
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "mcp__exa__crawling_exa",
+      "mcp__exa__web_search_exa",
+      "mcp__sequential-thinking__sequentialthinking",
+      "mcp__ref__ref_search_documentation",
+      "mcp__ref__ref_read_url",
+      "WebFetch(domain:github.com)",
+      "mcp__exa__github_search_exa",
+      "Bash(curl:*)",
+      "Bash(find:*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "Bash(ls:*)",
+      "WebFetch(domain:youtu.be)",
+      "mcp__context7__get-library-docs",
+      "mcp__Ref__ref_search_documentation",
+      "Bash(chmod:*)",
+      "Bash(ss:*)",
+      "Bash(npm create:*)",
+      "Bash(npm install)",
+      "Bash(npm run build:*)",
+      "Bash(mv:*)",
+      "WebFetch(domain:stonepropertybuyers.com)",
+      "Bash(docker:*)",
+      "Bash(./start-website.bat)",
+      "Bash(python:*)",
+      "Bash(powershell:*)",
+      "Bash(start-website.bat)",
+      "WebFetch(domain:docs.anthropic.com)",
+      "WebFetch(domain:www.anthropic.com)",
+      "Bash(git checkout:*)"
+    ],
+    "deny": []
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "semgrep",
+    "playwright",
+    "ref",
+    "context7",
+    "notion",
+    "todoist",
+    "excalidraw"
+  ],
   "hooks": {
-    "AssistantMessage": [
+    "Notification": [
       {
         "matcher": "",
         "hooks": [
           {
             "type": "command",
-            "command": "powershell.exe -ExecutionPolicy Bypass -Command \"Add-Type -AssemblyName presentationCore; \\$MediaPlayer = New-Object System.Windows.Media.MediaPlayer; \\$MediaPlayer.Open([uri]'C:\\\\Users\\\\Brandon\\\\AAI\\\\Voicy_At Your Service Sir.mp3'); \\$MediaPlayer.Play(); Start-Sleep -Seconds 3\""
+            "command": "powershell.exe -ExecutionPolicy Bypass -File \"C:\\Users\\Brandon\\AAI\\.claude\\hooks\\bulletproof_sound.ps1\" -SoundFile \"C:\\Users\\Brandon\\AAI\\Voicy_At_Your_Service_Sir.mp3\""
           }
         ]
       }
@@ -40,9 +79,25 @@
           {
             "type": "command",
             "command": "cd \"$CLAUDE_PROJECT_DIR\" && python3 \".claude/hooks/almanac_auto_updater.py\" 2>/dev/null || echo 'Almanac hook completed'"
+          },
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && python3 \".claude/hooks/enhanced_yaml_learning_hook.py\" 2>/dev/null || echo 'Enhanced YAML learning hook completed'"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && python3 -c \"import sys; sys.path.append('.claude/hooks'); from enhanced_yaml_learning_hook import check_learned_patterns; print('✓ Enhanced YAML learning check active')\" 2>/dev/null || echo 'Enhanced learning check ready'"
           }
         ]
       }
     ]
-  }
+  },
+  "workingDirectory": "/mnt/c/Users/Brandon/WholesaleRealEstate"
 }

@@ -1,0 +1,320 @@
+# AAI Unified Research Framework Template v1.0
+# Synthesizing Roman Command Framework + B-MAD + SuperClaude + Solution Templates
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+template:
+  id: aai-research-template-v1
+  name: AAI Unified Research Framework
+  cognitive_mode: creative_determinism
+  enhancement: supreme
+  version: 1.0
+  created: 2025-08-04
+  
+# Creative Determinism Flow Integration (Roman Command Framework)
+workflow:
+  mode: interactive
+  cognitive_flow: [validate, recall, intuit, execute, reflect]
+  reflex_key: research_excellence
+  
+# Intelligence Integration (SuperClaude Framework)
+intelligence_integration:
+  mcp_servers: [artemis, exa, ref, context7, sequential]
+  auto_activation: research_keywords
+  personas: [artemis, athena] # Research and analysis specialists
+  token_efficiency: --uc_when_context_75_percent
+  
+# Lincoln's Axe Sharpening Framework Integration
+lincoln_philosophy:
+  core_principle: "Thorough preparation enables precise execution"
+  preparation_focus: "Invest deeply in understanding before acting - like sharpening an axe before cutting"
+  execution_excellence: "Well-prepared actions succeed on first attempt"
+  refinement_wisdom: "Polish to perfection requires minimal effort after proper preparation"
+  
+  # Philosophy without rigid percentages
+  guiding_wisdom: "Give me six hours to chop down a tree and I will spend the first four sharpening the axe"
+  success_through_preparation: "The depth of preparation determines the quality of execution"
+
+# Mandatory Axe Sharpening Checklist
+axe_sharpening_checklist:
+  validation_framework:
+    confidence_threshold: 85
+    preparation_completeness_score: 90
+    failure_prevention_integration: true
+    
+  preparation_gates:
+    gate_1_context_clarity:
+      questions:
+        - "Do we understand the true nature of this challenge?"
+        - "Have we identified all critical dependencies?"
+        - "Are our success criteria crystal clear?"
+      minimum_score: 85
+      
+    gate_2_resource_readiness:
+      questions:
+        - "Do we have all necessary tools and systems available?"
+        - "Are our knowledge sources validated and accessible?"
+        - "Have we learned from similar past challenges?"
+      minimum_score: 85
+      
+    gate_3_methodology_precision:
+      questions:
+        - "Is our approach methodologically sound?"
+        - "Have we considered alternative strategies?"
+        - "Are our quality standards clearly defined?"
+      minimum_score: 85
+      
+    gate_4_risk_mitigation:
+      questions:
+        - "What could go wrong and how do we prevent it?"
+        - "Do we have contingency plans for each risk?"
+        - "Are our failure detection mechanisms active?"
+      minimum_score: 85
+
+# Research Phases (Roman + B-MAD + Solution Templates + Lincoln Enhancement)
+phases:
+  1_research_initialization:
+    purpose: "Define scope, validate approach, establish success metrics"
+    validation_gates: [topic_clarity, scope_definition, success_metrics]
+    elicitation_mode: interactive
+    confidence_scoring: true
+    breakthrough_protocols: capability_discovery_pattern
+    lincoln_enhancement: axe_sharpening_checklist_mandatory
+    focus: "Thorough initialization as foundation for success"
+    
+  2_methodology_design:
+    purpose: "Design systematic research approach with tool coordination"
+    systematic_approach: true
+    evidence_requirements: [primary_sources, official_docs, cross_validation]
+    tool_coordination: parallel_when_possible
+    epistemological_validation: true
+    lincoln_enhancement: methodology_precision_gate_required
+    focus: "Deep methodological preparation for first-attempt success"
+    failure_prevention_integration:
+      pre_action_pattern_check:
+        - problem-echoes.yaml
+        - global-insights.yaml
+        - research-command-lessons.yaml
+      protocols:
+        - check_learned_patterns()
+        - validate_against_past_failures()
+        - apply_breakthrough_insights()
+    
+  3_preparation_validation:
+    purpose: "Final axe sharpening validation before execution"
+    lincoln_enhancement: comprehensive_readiness_assessment
+    focus: "Final validation ensuring complete preparation before execution"
+    readiness_criteria:
+      - axe_sharpening_completeness: 95%
+      - preparation_confidence_score: 85%
+      - resource_availability: 100%
+      - risk_mitigation_status: active
+    validation_gates:
+      - all_preparation_gates_passed: true
+      - methodology_validated: true
+      - failure_prevention_active: true
+      
+  4_execution_framework:
+    purpose: "Execute comprehensive research with evidence collection"
+    research_depth: 30-100_pages_standard
+    multi_tool_coordination: true
+    official_documentation_priority: true
+    structured_storage: "/research/[TOPIC]/"
+    lincoln_enhancement: precision_execution_only_after_preparation
+    focus: "Execute with confidence from thorough preparation"
+    execution_readiness_validation:
+      - preparation_phase_completion: mandatory
+      - confidence_threshold_met: 85%
+      - axe_sharpness_verified: true
+    
+  5_quality_validation:
+    purpose: "Validate findings against evidence standards"
+    evidence_requirements: mandatory
+    source_attribution: required
+    confidence_calibration: 70-95_percent
+    cross_reference_validation: true
+    lincoln_enhancement: continuous_quality_monitoring
+    focus: "Validate quality through systematic monitoring"
+    
+  6_synthesis_reporting:
+    purpose: "Generate actionable insights and capture learnings"
+    actionable_insights: required
+    knowledge_capture: solution_templates
+    pattern_documentation: "/AI-Intelligence/brain/standards/"
+    continuous_refinement: true
+    lincoln_enhancement: divine_perfection_finishing
+    focus: "Polish to perfection with minimal effort needed"
+    success_metrics_capture:
+      - first_implementation_success_rate: target_95_percent
+      - preparation_effectiveness_score: measured
+      - lincoln_alignment_percentage: calculated
+
+# Template Variables (B-MAD Integration)
+variables:
+  research_topic: "[TOPIC]"
+  research_scope: "[file|module|project|system]"
+  target_audience: "[technical|business|mixed]"
+  success_criteria: "[specific_outcomes]"
+  evidence_standards: "[high|medium|standard]"
+  confidence_target: "[70-95_percent]"
+  
+# XML Functional Implementation (Roman Framework Style)
+functional_implementation: |
+  <research_protocol>
+    <phase name="validate">
+      <check_existing_solutions>AAI-SYSTEM-ALMANAC.yaml</check_existing_solutions>
+      <verify_topic_scope>[TOPIC] in [SCOPE]</verify_topic_scope>
+      <define_success_metrics>[SUCCESS_CRITERIA]</define_success_metrics>
+      <epistemological_check>how_do_we_know_what_we_know</epistemological_check>
+    </phase>
+    
+    <phase name="recall">
+      <check_learned_patterns>problem-echoes.yaml, global-insights.yaml</check_learned_patterns>
+      <reference_standards>/AI-Intelligence/brain/standards/solution-templates/</reference_standards>
+      <apply_breakthrough_protocols>capability_discovery_pattern</apply_breakthrough_protocols>
+      <validate_assumptions>test_before_assume_limitations</validate_assumptions>
+    </phase>
+    
+    <phase name="intuit">
+      <coordinate_tools_parallel>artemis, exa, ref, context7, sequential</coordinate_tools_parallel>
+      <execute_deep_research>30-100_pages_standard</execute_deep_research>
+      <cross_validate_sources>official_docs_priority</cross_validate_sources>
+      <strategic_search_queries>video_id_plus_descriptors</strategic_search_queries>
+    </phase>
+    
+    <phase name="execute">
+      <implement_systematic_analysis>evidence_based_approach</implement_systematic_analysis>
+      <generate_structured_insights>actionable_recommendations</generate_structured_insights>
+      <document_patterns>/research/[TOPIC]/insights.md</document_patterns>
+      <capture_breakthrough_patterns>solution-templates/</capture_breakthrough_patterns>
+    </phase>
+    
+    <phase name="reflect">
+      <validate_against_success_criteria>[SUCCESS_CRITERIA]</validate_against_success_criteria>
+      <score_confidence>70-95_percent_range</score_confidence>
+      <update_learned_patterns>yaml_learning_system</update_learned_patterns>
+      <refine_methodology>continuous_improvement</refine_methodology>
+    </phase>
+  </research_protocol>
+
+# Research Execution Sections (B-MAD + Solution Template Integration)
+sections:
+  research_initialization:
+    purpose: "Define scope, validate approach, establish success metrics"
+    tools: [Read, Grep, context7]
+    validation_gates:
+      - topic_clarity: "Research topic clearly defined and scoped"
+      - existing_solutions: "AAI-SYSTEM-ALMANAC.yaml checked for existing solutions"
+      - success_metrics: "Measurable outcomes defined"
+    outputs: ["research_brief.md", "success_metrics.yaml"]
+    quality_standards: ["epistemological_validation", "assumption_testing"]
+    
+  methodology_design:
+    purpose: "Design systematic research approach with tool coordination"
+    tools: [sequential, artemis]
+    coordination_strategy:
+      - parallel_operations: "Execute independent research streams simultaneously"
+      - tool_orchestration: "Coordinate MCP servers for maximum efficiency"
+      - breakthrough_protocols: "Apply capability discovery patterns"
+    outputs: ["methodology.md", "tool_coordination_plan.yaml"]
+    quality_standards: ["systematic_approach", "evidence_requirements"]
+    
+  execution_framework:
+    purpose: "Execute comprehensive research with evidence collection"
+    tools: [exa, ref, context7, artemis]
+    research_standards:
+      - depth: "Comprehensive understanding of all relevant aspects"
+      - official_priority: "Stick to official documentation pages only"
+      - cross_validation: "Validate findings against multiple sources"
+      - strategic_queries: "Use video ID + content descriptors for access limitations"
+    outputs: ["research_data/", "evidence_matrix.yaml", "source_attribution.md"]
+    quality_standards: ["official_documentation_priority", "multi_source_validation"]
+    
+  quality_validation:
+    purpose: "Validate findings against evidence standards"
+    tools: [sequential, athena]
+    validation_criteria:
+      - evidence_based: "All conclusions supported by verifiable data"
+      - confidence_calibration: "70-95% range with justification"
+      - source_reliability: "Primary and official sources prioritized"
+      - limitation_acknowledgment: "Clear documentation of research boundaries"
+    outputs: ["validation_report.md", "confidence_scores.yaml", "limitations.md"]
+    quality_standards: ["evidence_based_conclusions", "transparent_limitations"]
+    
+  synthesis_reporting:
+    purpose: "Generate actionable insights and capture learnings"
+    tools: [Write, sequential]
+    synthesis_requirements:
+      - actionable_insights: "Specific recommendations with implementation guidance"
+      - pattern_capture: "Document successful approaches for future reuse"
+      - knowledge_preservation: "Update AAI standards and solution templates"
+      - continuous_learning: "Feed insights back into learning systems"
+    outputs: ["final_report.md", "actionable_insights.md", "solution_templates/"]
+    quality_standards: ["actionable_recommendations", "knowledge_capture"]
+
+# Auto-Activation Triggers (SuperClaude Integration)
+auto_activation:
+  keywords: [research, analyze, investigate, study, examine, explore]
+  complexity_threshold: 0.7
+  multi_tool_coordination: true
+  persona_activation:
+    - artemis: "Web research and information synthesis"
+    - athena: "Mathematical reasoning and strategic analysis"
+    - sequential: "Complex multi-step analysis"
+  
+# Lincoln-Enhanced Quality Metrics (Evidence-Based Framework)
+quality_metrics:
+  research_depth: "Comprehensive coverage ensuring complete understanding"
+  confidence_scoring: "70-95% range with epistemological validation"
+  source_attribution: "100% attribution to official/primary sources"
+  breakthrough_application: "Capability discovery protocols applied when limitations encountered"
+  knowledge_capture: "Solution templates created for reusable patterns"
+  lincoln_alignment_metrics:
+    preparation_quality_score:
+      calculation: "Average of all four gate scores"
+      target: 87%
+    execution_efficiency_ratio:
+      calculation: "Actual execution time / Planned execution time"
+      target: 1.0
+    first_attempt_success_rate:
+      calculation: "Successful implementations / Total attempts"
+      target: 95%
+    lincoln_time_adherence:
+      preparation_emphasis: "Deep and thorough groundwork"
+      execution_precision: "Confident action from solid preparation"
+      refinement_elegance: "Minimal polish for maximum impact"
+      target_alignment: 95%
+  
+# Success Validation
+success_criteria:
+  comprehensive_coverage: "All aspects of research topic thoroughly explored"
+  actionable_insights: "Specific recommendations that can be immediately implemented"
+  evidence_based: "All conclusions supported by verifiable research data"
+  reusable_patterns: "Successful approaches documented for future application"
+  continuous_improvement: "Learnings fed back into AAI intelligence systems"
+
+# Integration Points
+integration:
+  almanac_reference: "Check AAI-SYSTEM-ALMANAC.yaml before starting"
+  learning_system: "Update YAML learning files with breakthrough patterns"
+  standards_documentation: "Capture successful patterns in solution templates"
+  epistemological_framework: "Apply continuous knowledge validation throughout"
+  
+# Usage Instructions
+usage:
+  activation: "Use this template for any comprehensive research task requiring systematic analysis"
+  customization: "Replace [TOPIC], [SCOPE], [SUCCESS_CRITERIA] with specific values"
+  tool_coordination: "Leverage MCP servers (artemis, exa, ref, context7, sequential) for maximum research depth"
+  quality_assurance: "Follow all validation gates and quality standards for reliable results"
+  
+# Template Status
+status:
+  validated: true
+  ready_for_use: true
+  integration_complete: true
+  version: "1.0 - Initial Release"
+  last_updated: "2025-08-04"
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# AAI Unified Research Framework - Transform any research challenge into systematic insight
+# Through epistemological validation, breakthrough protocols, and intelligence coordination
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

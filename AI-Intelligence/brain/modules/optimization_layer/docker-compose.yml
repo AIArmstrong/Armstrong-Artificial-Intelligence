@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+  phase3-optimization:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: aai-phase3-optimization
+    environment:
+      - AAI_LOG_LEVEL=INFO
+      - AAI_CACHE_STRATEGY=hybrid
+      - REDIS_URL=redis://redis:6379/0
+      - PYTHONPATH=/app
+    volumes:
+      - ./logs:/app/logs
+      - ./cache:/app/cache
+      - ./context:/app/context
+      - ./learning:/app/learning
+    networks:
+      - aai-network
+    depends_on:
+      - redis
+    healthcheck:
+      test: ["CMD", "python", "-c", "import requests; requests.get('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    ports:
+      - "8000:8000"
+
+  redis:
+    image: redis:7-alpine
+    container_name: aai-redis
+    command: redis-server --appendonly yes
+    volumes:
+      - redis-data:/data
+    networks:
+      - aai-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: aai-prometheus
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+      - prometheus-data:/prometheus
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+    networks:
+      - aai-network
+    ports:
+      - "9090:9090"
+
+networks:
+  aai-network:
+    driver: bridge
+
+volumes:
+  redis-data:
+  prometheus-data:

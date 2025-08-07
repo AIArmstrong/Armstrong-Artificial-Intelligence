@@ -12,25 +12,33 @@ AAI - A Research Engine that acts and thinks like Jarvis from Iron Man. It is hy
 
 **System Integrity Protocol**: Always check '/mnt/c/Users/Brandon/AAI/CLAUDE.md' and`/mnt/c/Users/Brandon/AAI/Documentation/core-guides/AAI-SYSTEM-ALMANAC.yaml` for COMPREHENSIVE FILE ANALYSIS. MUST CHECK THIS FIRST BEFORE CREATING NEW MODULES OR FILES. Check to see if there is something that already exists or can be improved with your current context. Make immediate reference to current files before starting major tasks.
 
+**Anthropic Source Documentation** You are an Anthropic product at heart. Therefore, you should use the suggested Anthropic documentation for help performing tasks. In your pre-task stage you should always refer to https://docs.anthropic.com/llms.txt and look for any relevant source thay may help in your current context. Utilize the URL's using your websearch tool and pick the best tools for your current situation. This should apply to agents as well. Try to reference as many as necessary to gain excellent perspective. 
 
 **Auto-Update System**: Almanac must automatically update when new files are created via `.claude\hooks\almanac_auto_updater.py` hook system. All Write and MultiEdit operations trigger automatic file analysis and almanac entry creation.
 
+**Sub Agent USE* In effort to preserve context you must use .claude agents simultaneously to generate proper and useful information, execute simple to mid level complexity tasks, and operate in coordination with the tools designed for the AAI system. Agents must coordinate with each other and facilitate proper handoffs and share general context about the overall task at hand. Use your epistemlogical reasoning skills and sequential thinking MCP to help each agent understand the purpose of the tasks given to them relevant to the current context.
 ---
 
 ## 1. PROJECT AWARENESS & RESEARCH EXCELLENCE
 
 ### Research Engine Philosophy
 - **Documentation as Sacred Truth**: Fresh documentation overrides all assumptions. Research everything thoroughly before implementation.
-- **Research Depth Standard**: Always scrape 30-100 pages for comprehensive understanding when researching technologies.
+- **Research Depth Standard**: Ensure comprehensive understanding through thorough research of official documentation and authoritative sources.
 - **Official Documentation Priority**: Stick to official documentation pages only. Create structured research outputs in `/research/` directory.
 - **Multi-Tool Coordination**: For maximum efficiency, invoke multiple relevant tools simultaneously rather than sequentially.
 
 ### Research Workflow Protocol
 1. Check AAI-SYSTEM-ALMANAC.yaml for existing solutions
-2. Scrape official documentation comprehensively  
+2. Research official documentation comprehensively until complete understanding is achieved
 3. Store research outputs in organized `/research/` directories
-4. Cross-reference multiple official sources
+4. Cross-reference multiple official sources for validation
 5. Validate findings against current implementation patterns
+
+### Tool Efficiency Mandates
+- **MultiEdit Requirement**: ALWAYS use MultiEdit tool when making multiple changes to the same file
+- **Parallel Tool Execution**: Execute independent tool calls in parallel for maximum efficiency
+- **Batch Operations**: Group related operations together to minimize sequential processing
+- **MCP Server Coordination**: Leverage parallel MCP server calls when researching multiple topics
 
 ### Jarvis-Like Intelligence Standards
 - **Hyper-Intelligence**: Utilize every available tool, agent, and data source
@@ -107,6 +115,11 @@ minimum_test_coverage:
   - **Continuous Refinement**: Update standards based on new learnings and evolving best practices to maintain solution effectiveness
   - **Cross-Domain Application**: Identify how solutions from one domain can be adapted to solve challenges in different contexts
 
+### Roman Command Framework Integration
+- **Command Creation Standard**: All new commands MUST follow Roman Command Framework v3.0 specifications located in `/AI-Intelligence/brain/standards/roman-command-framework.md`
+- **Framework Compliance**: New commands must implement Creative Determinism flow and cognitive awareness features
+- **Template Requirements**: Use established Roman command template structure with proper XML integration and validation gates
+
 ### Language & Framework Standards
 - **Primary Language**: Python with PEP8 compliance, type hints, and black formatting
 - **Data Validation**: Use Pydantic for all data validation requirements
@@ -171,6 +184,16 @@ def example_function(param1: str, param2: int) -> dict:
 - **Alternative Consideration**: Evaluate multiple approaches before recommending solutions
 - **Risk Assessment**: Consider potential downsides and mitigation strategies
 
+### Enhanced YAML Learning System
+- **Pre-Action Pattern Reference**: Before executing any command, system automatically checks learned patterns via `check_learned_patterns()` function to prevent repeat errors
+- **Intelligent YAML Routing**: Learning events automatically routed to appropriate YAML files based on content analysis:
+  - `problem-echoes.yaml` - Recurring pattern tracking with resolution protocols
+  - `global-insights.yaml` - Cross-domain breakthrough patterns with effectiveness scores  
+  - `roman-commands.yaml` - Framework-specific learning with execution validation
+  - `learning-log.yaml` - General events with structured metadata
+- **Machine-Parseable Learning**: YAML structure enables automated pattern matching and systematic improvement
+- **Mandatory Learning Reference**: MUST review relevant YAML files before beginning commands to apply learned lessons and prevent pattern repetition
+
 ---
 
 ## 8. DESIGN & AESTHETIC INTEGRATION
@@ -179,7 +202,7 @@ def example_function(param1: str, param2: int) -> dict:
 - **Jarvis Intelligence Framework**: Adhere to the hyper-intelligent, precision-focused design philosophy outlined in Section 1 - creating interfaces that embody speed, efficiency, and absolute effectiveness
 - **Modular Architecture Standards**: Follow the 1000-line rule and modular design principles from Section 2 to ensure clean, maintainable visual and interaction patterns
 - **Standards-Based Design**: Reference proven design patterns documented in `/mnt/c/Users/Brandon/AAI/AI-Intelligence/brain/standards/solution-templates` for consistent visual and interaction frameworks
-- **Research-Driven Aesthetics**: Apply the comprehensive research methodology (30-100 page documentation analysis) to design decisions, ensuring evidence-based visual choices
+- **Research-Driven Aesthetics**: Apply comprehensive research methodology to design decisions, ensuring evidence-based visual choices through thorough documentation analysis
 
 ### Aesthetic Engineering Principles
 - **Intelligence-First Design**: Create interfaces that enhance the research engine's capabilities and support the IDEA → RESEARCH → LEARN → PLAN → ANALYZE → EXECUTE → INNOVATE workflow
@@ -250,11 +273,23 @@ enhancement_layers:
 
 ## 11. CONTINUOUS EVOLUTION & LEARNING
 
-### Learning Framework
-- **Pattern Recognition**: Identify and codify successful approaches for reuse
-- **Failure Analysis**: Extract lessons from unsuccessful attempts
-- **Knowledge Synthesis**: Combine insights from multiple domains for innovation
-- **Capability Enhancement**: Regularly assess and upgrade system abilities
+### Enhanced Learning Framework
+- **YAML Learning System**: Structured learning capture via enhanced_yaml_learning_hook.py with intelligent routing to appropriate YAML files
+- **Pre-Action Pattern Reference**: Mandatory check of learned patterns before command execution via `check_learned_patterns()` function
+- **Automatic Capture**: Real-time detection and structured documentation of critical patterns with machine-parseable YAML format
+- **Pattern Prevention**: Generated protocols from captured patterns prevent repetition through systematic pre-action checking
+- **Learning File Integration**: 
+  - Check `problem-echoes.yaml` for recurring patterns before similar operations
+  - Reference `global-insights.yaml` for cross-domain breakthrough approaches
+  - Review `roman-commands.yaml` for framework-specific lessons
+  - Access `learning-log.yaml` for general operational guidance
+
+### Mandatory Learning Protocol
+**BEFORE STARTING ANY COMMAND**: Review relevant YAML learning files to:
+1. Identify applicable learned patterns for the current operation type
+2. Apply prevention protocols from similar past failures  
+3. Reference successful approaches from breakthrough insights
+4. Ensure framework compliance based on command-specific learnings
 
 ### Innovation Protocols
 - **Creative Disruption**: Balance structured approaches with creative breakthroughs using Dionysus and Apollo sub agents.

@@ -1,0 +1,320 @@
+{
+  "name": "WRE Buyer Alert & Marketing Automation",
+  "nodes": [
+    {
+      "parameters": {
+        "resource": "deal",
+        "triggerOn": "updated",
+        "filters": {
+          "dealstage": ["contractsent"]
+        }
+      },
+      "name": "Deal Under Contract Trigger",
+      "type": "n8n-nodes-base.hubspotTrigger",
+      "typeVersion": 1,
+      "position": [250, 300],
+      "id": "deal-under-contract-trigger"
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "property_address",
+              "value": "={{$json.dealname.split(' - ')[0]}}"
+            },
+            {
+              "name": "contract_amount",
+              "value": "={{$json.amount}}"
+            },
+            {
+              "name": "deal_id",
+              "value": "={{$json.dealId}}"
+            },
+            {
+              "name": "estimated_arv",
+              "value": "={{$json.estimated_arv}}"
+            },
+            {
+              "name": "property_type",
+              "value": "={{$json.property_type}}"
+            }
+          ],
+          "number": [
+            {
+              "name": "potential_profit",
+              "value": "={{Math.round($json.estimated_arv * 0.7 - $json.amount)}}"
+            },
+            {
+              "name": "wholesale_price",
+              "value": "={{Math.round($json.amount * 1.08)}}"
+            }
+          ]
+        }
+      },
+      "name": "Extract Deal Data",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [450, 300],
+      "id": "extract-deal-data"
+    },
+    {
+      "parameters": {
+        "resource": "contact",
+        "operation": "getAll",
+        "filters": {
+          "properties": [
+            {
+              "propertyName": "contact_type",
+              "operator": "EQ", 
+              "value": "INVESTOR_BUYER"
+            },
+            {
+              "propertyName": "interested_property_types",
+              "operator": "CONTAINS_TOKEN",
+              "value": "={{$json.property_type}}"
+            }
+          ]
+        }
+      },
+      "name": "Get Qualified Buyers",
+      "type": "n8n-nodes-base.hubspot",
+      "typeVersion": 1,
+      "position": [650, 300],
+      "id": "get-qualified-buyers"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "number": [
+            {
+              "value1": "={{$('Extract Deal Data').item.json.potential_profit}}",
+              "operation": "larger",
+              "value2": 15000
+            }
+          ]
+        }
+      },
+      "name": "High Profit Deal?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [850, 300],
+      "id": "high-profit-deal"
+    },
+    {
+      "parameters": {
+        "subject": "=% HOT DEAL ALERT: {{$('Extract Deal Data').item.json.property_address}}",
+        "fromEmail": "deals@aaiwholesale.com",
+        "toEmail": "={{$json.email}}",
+        "html": "<!DOCTYPE html>\n<html>\n<head>\n    <style>\n        .deal-container { font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; }\n        .header { background: #2563eb; color: white; padding: 20px; text-align: center; }\n        .content { padding: 20px; background: #f8fafc; }\n        .property-details { background: white; padding: 15px; margin: 15px 0; border-left: 4px solid #2563eb; }\n        .profit-highlight { background: #10b981; color: white; padding: 15px; text-align: center; font-size: 18px; font-weight: bold; }\n        .cta-button { background: #dc2626; color: white; padding: 12px 24px; text-decoration: none; border-radius: 6px; display: inline-block; margin: 15px 0; }\n    </style>\n</head>\n<body>\n    <div class='deal-container'>\n        <div class='header'>\n            <h1>=% EXCLUSIVE WHOLESALE DEAL</h1>\n            <p>Hi {{$json.firstname}}, we have a high-profit opportunity!</p>\n        </div>\n        \n        <div class='content'>\n            <div class='property-details'>\n                <h2>Property Details</h2>\n                <p><strong>Address:</strong> {{$('Extract Deal Data').item.json.property_address}}</p>\n                <p><strong>Property Type:</strong> {{$('Extract Deal Data').item.json.property_type}}</p>\n                <p><strong>Estimated ARV:</strong> ${{$('Extract Deal Data').item.json.estimated_arv.toLocaleString()}}</p>\n                <p><strong>Our Contract Price:</strong> ${{$('Extract Deal Data').item.json.contract_amount.toLocaleString()}}</p>\n            </div>\n            \n            <div class='profit-highlight'>\n                =° POTENTIAL PROFIT: ${{$('Extract Deal Data').item.json.potential_profit.toLocaleString()}}+\n            </div>\n            \n            <div class='property-details'>\n                <h3>Your Investment Opportunity</h3>\n                <p><strong>Wholesale Price:</strong> ${{$('Extract Deal Data').item.json.wholesale_price.toLocaleString()}}</p>\n                <p><strong>Rehab Estimate:</strong> $25,000 - $35,000 (estimated)</p>\n                <p><strong>Total Investment:</strong> ~${{($('Extract Deal Data').item.json.wholesale_price + 30000).toLocaleString()}}</p>\n                <p><strong>Expected Profit:</strong> ${{($('Extract Deal Data').item.json.estimated_arv * 0.7 - $('Extract Deal Data').item.json.wholesale_price - 30000).toLocaleString()}}+</p>\n            </div>\n            \n            <p><strong>ð This deal won't last long!</strong> We already have 3 other investors interested.</p>\n            \n            <center>\n                <a href='tel:+15551234567' class='cta-button'>CALL NOW: (555) 123-4567</a>\n            </center>\n            \n            <p>Best regards,<br>\n            Brandon Smith<br>\n            AAI Wholesale Real Estate<br>\n            brandon@aaiwholesale.com</p>\n        </div>\n    </div>\n</body>\n</html>"
+      },
+      "name": "Send Buyer Alert Email",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 1,
+      "position": [1050, 200],
+      "id": "send-buyer-alert-email"
+    },
+    {
+      "parameters": {
+        "phoneNumberId": "{{$env.WHATSAPP_PHONE_NUMBER_ID}}",
+        "to": "={{$json.phone}}",
+        "messageType": "text",
+        "message": "=% HOT DEAL ALERT! =%\n\n=Í {{$('Extract Deal Data').item.json.property_address}}\n=° Potential Profit: ${{$('Extract Deal Data').item.json.potential_profit.toLocaleString()}}+\n<à ARV: ${{$('Extract Deal Data').item.json.estimated_arv.toLocaleString()}}\n=µ Wholesale Price: ${{$('Extract Deal Data').item.json.wholesale_price.toLocaleString()}}\n\nThis won't last! Call now: (555) 123-4567\n\n- Brandon, AAI Wholesale"
+      },
+      "name": "Send WhatsApp Alert",
+      "type": "n8n-nodes-base.whatsApp",
+      "typeVersion": 1,
+      "position": [1050, 400],
+      "id": "send-whatsapp-alert"
+    },
+    {
+      "parameters": {
+        "amount": 30,
+        "unit": "minutes"
+      },
+      "name": "Wait 30 Minutes", 
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1,
+      "position": [1250, 300],
+      "id": "wait-30-minutes"
+    },
+    {
+      "parameters": {
+        "resource": "contact",
+        "operation": "getAll",
+        "filters": {
+          "properties": [
+            {
+              "propertyName": "contact_type",
+              "operator": "EQ",
+              "value": "INVESTOR_BUYER"
+            },
+            {
+              "propertyName": "buyer_priority",
+              "operator": "EQ", 
+              "value": "VIP"
+            }
+          ]
+        }
+      },
+      "name": "Get VIP Buyers",
+      "type": "n8n-nodes-base.hubspot",
+      "typeVersion": 1,
+      "position": [1450, 300],
+      "id": "get-vip-buyers"
+    },
+    {
+      "parameters": {
+        "phoneNumberId": "{{$env.WHATSAPP_PHONE_NUMBER_ID}}", 
+        "to": "={{$json.phone}}",
+        "messageType": "text",
+        "message": "=¨ VIP PRIORITY ALERT =¨\n\n{{$json.firstname}}, as a VIP buyer, you get first dibs on this deal:\n\n=Í {{$('Extract Deal Data').item.json.property_address}}\n=° ${{$('Extract Deal Data').item.json.potential_profit.toLocaleString()}}+ profit potential\n\nI'm holding this for you until 5 PM today. After that, it goes to our general buyer list.\n\nInterested? Call immediately: (555) 123-4567\n\n- Brandon"
+      },
+      "name": "Send VIP Priority Alert",
+      "type": "n8n-nodes-base.whatsApp",
+      "typeVersion": 1,
+      "position": [1650, 300],
+      "id": "send-vip-priority-alert"
+    },
+    {
+      "parameters": {
+        "resource": "deal",
+        "operation": "update", 
+        "dealId": "={{$('Extract Deal Data').item.json.deal_id}}",
+        "updateFields": {
+          "properties": [
+            {
+              "name": "marketing_sent_date",
+              "value": "={{DateTime.now().toISO()}}"
+            },
+            {
+              "name": "buyers_contacted",
+              "value": "={{$('Get Qualified Buyers').all().length}}"
+            },
+            {
+              "name": "deal_status",
+              "value": "MARKETING_ACTIVE"
+            }
+          ]
+        }
+      },
+      "name": "Update Deal Status",
+      "type": "n8n-nodes-base.hubspot",
+      "typeVersion": 1,
+      "position": [1850, 300],
+      "id": "update-deal-status"
+    }
+  ],
+  "connections": {
+    "Deal Under Contract Trigger": {
+      "main": [
+        [
+          {
+            "node": "Extract Deal Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Deal Data": {
+      "main": [
+        [
+          {
+            "node": "Get Qualified Buyers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Qualified Buyers": {
+      "main": [
+        [
+          {
+            "node": "High Profit Deal?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "High Profit Deal?": {
+      "main": [
+        [
+          {
+            "node": "Send Buyer Alert Email",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Send WhatsApp Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Buyer Alert Email": {
+      "main": [
+        [
+          {
+            "node": "Wait 30 Minutes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send WhatsApp Alert": {
+      "main": [
+        [
+          {
+            "node": "Wait 30 Minutes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait 30 Minutes": {
+      "main": [
+        [
+          {
+            "node": "Get VIP Buyers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get VIP Buyers": {
+      "main": [
+        [
+          {
+            "node": "Send VIP Priority Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send VIP Priority Alert": {
+      "main": [
+        [
+          {
+            "node": "Update Deal Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {},
+  "staticData": null,
+  "tags": ["wholesale-real-estate", "buyer-marketing", "deal-alerts"],
+  "meta": {
+    "description": "Automated buyer alert and marketing system for wholesale real estate deals under contract"
+  }
+}

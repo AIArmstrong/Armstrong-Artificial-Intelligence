@@ -1,0 +1,82 @@
+{
+  "system": {
+    "name": "WholesaleRealEstate",
+    "version": "1.0.0",
+    "environment": "development",
+    "debug": true
+  },
+  "database": {
+    "primary": {
+      "type": "postgresql",
+      "host": "localhost",
+      "port": 5432,
+      "database": "wre_development",
+      "pool_size": 20
+    },
+    "cache": {
+      "type": "redis",
+      "host": "localhost",
+      "port": 6379,
+      "db": 0
+    }
+  },
+  "n8n": {
+    "url": "http://localhost:5678",
+    "webhook_base": "http://localhost:5678/webhook",
+    "api_key": "${N8N_API_KEY}"
+  },
+  "integrations": {
+    "mls": {
+      "enabled": true,
+      "api_endpoint": "${MLS_API_ENDPOINT}",
+      "api_key": "${MLS_API_KEY}"
+    },
+    "twilio": {
+      "enabled": true,
+      "account_sid": "${TWILIO_ACCOUNT_SID}",
+      "auth_token": "${TWILIO_AUTH_TOKEN}",
+      "from_number": "${TWILIO_FROM_NUMBER}"
+    },
+    "sendgrid": {
+      "enabled": true,
+      "api_key": "${SENDGRID_API_KEY}",
+      "from_email": "${SENDGRID_FROM_EMAIL}"
+    }
+  },
+  "features": {
+    "lead_scoring": {
+      "enabled": true,
+      "model": "ml_models/lead_scorer_v1.pkl",
+      "threshold": 0.7
+    },
+    "auto_followup": {
+      "enabled": true,
+      "max_attempts": 7,
+      "interval_days": [0, 1, 3, 7, 14, 30, 60]
+    },
+    "market_analysis": {
+      "enabled": true,
+      "update_frequency": "daily",
+      "data_retention_days": 90
+    }
+  },
+  "performance": {
+    "max_workers": 10,
+    "request_timeout": 30,
+    "cache_ttl": 3600,
+    "batch_size": 100
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "json",
+    "output": "logs/wre.log",
+    "rotation": "daily",
+    "retention_days": 30
+  },
+  "security": {
+    "api_rate_limit": 100,
+    "jwt_expiry": 3600,
+    "allowed_origins": ["http://localhost:3000"],
+    "webhook_secret": "${WEBHOOK_SECRET}"
+  }
+}

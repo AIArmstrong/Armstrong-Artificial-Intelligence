@@ -12,8 +12,96 @@ The V2I Protocol follows AAI's proven Roman Command System pattern with 99% reli
 
 ## Phase 0: Prerequisites & MCP Server Verification
 
-<roman_instruction xmlns:v2i="http://aai.v2i/protocol">
-  <mcp_server_verification>
+<?xml version="1.0" encoding="UTF-8"?>
+<roman_instruction xmlns:aai="http://aai.system/commands"
+                  xmlns:cognitive="http://aai.system/cognitive"
+                  xmlns:chronos="http://aai.system/chronos"
+                  xmlns:reflex="http://aai.system/reflex"
+                  xmlns:v2i="http://aai.v2i/protocol">
+  
+  <ai_meta>
+    <parsing_rules>
+      Process XML blocks first for structured data
+      Execute instructions in sequential order
+      Smart Claude.md checking: Only when system may need AAI source reference
+      Use blocking validations for critical checkpoints
+      Claude spawns agents, Chronos coordinates them
+      Apply SuperClaude compression throughout
+    </parsing_rules>
+    <command>/v2i</command>
+    <command_id>roman.v2i.v3.5</command_id>
+    <cognitive_mode>aware_determinism</cognitive_mode>
+    <reflex_key>command/v2i/cognitive_thread</reflex_key>
+    <chronos_coordination>enabled</chronos_coordination>
+    <token_optimization>superclaude</token_optimization>
+    <pre_task_awareness>smart</pre_task_awareness>
+  </ai_meta>
+  
+  <aware_determinism_flow>
+    <phase name="prepare" cognitive_gate="pre_task_awareness">
+      <claude_md_check required="true" />
+      <active_learning_check location="/AI-Intelligence/brain/workflows/feedback-learning.md" 
+                           search_pattern="v2i|command/v2i" />
+      <almanac_verification location="/mnt/c/Users/Brandon/AAI/Documentation/core-guides/AAI-SYSTEM-ALMANAC.yaml" />
+      <standards_reference location="/AI-Intelligence/brain/standards/" />
+    </phase>
+    <phase name="validate" cognitive_gate="truth_assessment" />
+    <phase name="recall" cognitive_gate="pattern_recognition" />
+    <phase name="coordinate" cognitive_gate="parallel_orchestration" chronos="true" />
+    <phase name="execute" cognitive_gate="parallel_execution" />
+    <phase name="reflect" cognitive_gate="wisdom_integration" />
+  </aware_determinism_flow>
+  
+  <chronos_coordination>
+    <coordination_model>
+      <spawning>claude_only</spawning>
+      <management>chronos_coordinates</management>
+      <communication>direct_handoff</communication>
+    </coordination_model>
+    <agent_deployment mode="parallel">
+      <primary_agent role="video_analysis" confidence_weight="0.85" agent="artemis" />
+      <support_agent role="research_validation" confidence_weight="0.70" agent="athena" />
+      <review_agent role="quality_synthesis" confidence_weight="0.60" agent="apollo" />
+    </agent_deployment>
+    <superclaude_compression>
+      <symbols>→ ⇒ ✅ ❌ ⚡ ‖ &amp;</symbols>
+      <abbreviations>cfg→configuration, impl→implementation, exec→execution</abbreviations>
+      <elimination>articles, verbose_status, redundant_context</elimination>
+      <target_reduction>25-35%</target_reduction>
+    </superclaude_compression>
+  </chronos_coordination>
+  
+  <cognitive_preservation>
+    <ambiguity_intelligence enabled="true" />
+    <temporal_threading enabled="true" />
+    <reflex_preparation enabled="true" />
+  </cognitive_preservation>
+
+  <reflex_learning_integration>
+    <smart_awareness_protocol>
+      <claude_md_check>
+        <trigger>when_system_thinks_aai_reference_needed</trigger>
+        <condition>if_considering_external_source → check_aai_first</condition>
+        <location>/mnt/c/Users/Brandon/AAI/CLAUDE.md</location>
+      </claude_md_check>
+      <active_learning_check>
+        <location>/AI-Intelligence/brain/workflows/feedback-learning.md</location>
+        <search_pattern>v2i|command/v2i</search_pattern>
+        <apply>historical_insights, innovations, tension_point_awareness, blindspot_prevention</apply>
+      </active_learning_check>
+    </smart_awareness_protocol>
+    <post_execution_capture>
+      <timing>immediately_after_execution</timing>
+      <location>/AI-Intelligence/brain/workflows/feedback-learning.md</location>
+      <template>
+        <insight>What surprised you or clarified the problem structure?</insight>
+        <innovation>What unconventional angle improved your output?</innovation>
+        <tension_point>What felt ambiguous, risky, or unclear but might hold value?</tension_point>
+        <blindspot_alert>What did you dismiss that might be worth re-checking?</blindspot_alert>
+      </template>
+    </post_execution_capture>
+  </reflex_learning_integration>
+  <mcp_server_verification chronos_coordination="parallel">
     <QUALIFIER_GATE name="MCP_AVAILABILITY_CHECK">
       <ACTION>Execute: mcp__context7__resolve-library-id with libraryName="youtube analysis verification"</ACTION>
       <ACTION>Execute: mcp__semgrep__security_check with simple test Python code file</ACTION>
@@ -26,7 +114,7 @@ The V2I Protocol follows AAI's proven Roman Command System pattern with 99% reli
   </mcp_server_verification>
 
   <process_flow schema_version="2.1">
-    <phase name="V0_REQUIREMENTS" blocking_validation="true">
+    <phase name="V0_REQUIREMENTS" blocking_validation="true" chronos_aware="true">
       <step_metadata>
         <validation>blocking</validation>
         <timeout>120_seconds</timeout>
@@ -48,7 +136,7 @@ The V2I Protocol follows AAI's proven Roman Command System pattern with 99% reli
 
 ## Phase 1: Video Collection & Validation
 
-    <phase name="V1_COLLECTION" depends_on="V0_REQUIREMENTS" blocking_validation="true">
+    <phase name="V1_COLLECTION" depends_on="V0_REQUIREMENTS" blocking_validation="true" parallel_agent="artemis">
       <step_metadata>
         <quality_gate threshold="6.0" type="video_quality"/>
         <timeout>180_seconds</timeout>
@@ -69,7 +157,7 @@ The V2I Protocol follows AAI's proven Roman Command System pattern with 99% reli
 
 ## Phase 2: Content Extraction & Processing
 
-    <phase name="V2_EXTRACTION" depends_on="V1_COLLECTION" blocking_validation="true">
+    <phase name="V2_EXTRACTION" depends_on="V1_COLLECTION" blocking_validation="true" parallel_agent="artemis">
       <step_metadata>
         <timeout>300_seconds</timeout>
         <quality_gate>content_completeness</quality_gate>
@@ -89,7 +177,7 @@ The V2I Protocol follows AAI's proven Roman Command System pattern with 99% reli
 
 ## Phase 3: Intelligence Analysis & Validation
 
-    <phase name="V3_INTELLIGENCE" depends_on="V2_EXTRACTION" blocking_validation="true">
+    <phase name="V3_INTELLIGENCE" depends_on="V2_EXTRACTION" blocking_validation="true" parallel_agent="athena">
       <step_metadata>
         <confidence_threshold>7.0</confidence_threshold>
         <timeout>600_seconds</timeout>
@@ -111,7 +199,7 @@ The V2I Protocol follows AAI's proven Roman Command System pattern with 99% reli
 
 ## Phase 4: Cross-Video Synthesis & Pattern Recognition
 
-    <phase name="V4_SYNTHESIS" depends_on="V3_INTELLIGENCE" blocking_validation="true">
+    <phase name="V4_SYNTHESIS" depends_on="V3_INTELLIGENCE" blocking_validation="true" parallel_agent="apollo">
       <step_metadata>
         <synthesis_threshold>8.0</synthesis_threshold>
         <timeout>400_seconds</timeout>
@@ -132,7 +220,7 @@ The V2I Protocol follows AAI's proven Roman Command System pattern with 99% reli
 
 ## Phase 5: Individual PRP Planning & Generation
 
-    <phase name="V5_PLANNING" depends_on="V4_SYNTHESIS" blocking_validation="true">
+    <phase name="V5_PLANNING" depends_on="V4_SYNTHESIS" blocking_validation="true" parallel_coordination="artemis,athena">
       <step_metadata>
         <prp_quality_threshold>90</prp_quality_threshold>
         <timeout>900_seconds</timeout>
@@ -157,7 +245,7 @@ The V2I Protocol follows AAI's proven Roman Command System pattern with 99% reli
 
 ## Phase 6: Code Implementation & Security Validation
 
-    <phase name="V6_IMPLEMENTATION" depends_on="V5_PLANNING" blocking_validation="true">
+    <phase name="V6_IMPLEMENTATION" depends_on="V5_PLANNING" blocking_validation="true" parallel_coordination="artemis,apollo">
       <step_metadata>
         <security_threshold>100</security_threshold>
         <test_coverage_threshold>100</test_coverage_threshold>
@@ -179,7 +267,7 @@ The V2I Protocol follows AAI's proven Roman Command System pattern with 99% reli
 
 ## Phase 7: Validation, Testing & Knowledge Storage
 
-    <phase name="V7_VALIDATION" depends_on="V6_IMPLEMENTATION" blocking_validation="true">
+    <phase name="V7_VALIDATION" depends_on="V6_IMPLEMENTATION" blocking_validation="true" parallel_coordination="artemis,athena,apollo">
       <step_metadata>
         <success_threshold>95</success_threshold>
         <timeout>600_seconds</timeout>
@@ -199,6 +287,7 @@ The V2I Protocol follows AAI's proven Roman Command System pattern with 99% reli
       </instructions>
     </phase>
   </process_flow>
+  
 </roman_instruction>
 
 ---

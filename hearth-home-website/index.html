@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hearth & Home - We Buy Houses Fast</title>
+    <meta name="description" content="Hearth & Home buys houses fast for cash. No fees, no commissions, close on your timeline. Get your cash offer today.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/modern-hearth.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-brand">
+                <i class="fas fa-home nav-brand-icon"></i>
+                <span class="nav-brand-text">Hearth & Home</span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="nav-cta">
+                    <a href="tel:+1-555-HEARTH" class="btn btn-primary">
+                        <i class="fas fa-phone"></i> Call Now: (555) HEARTH
+                    </a>
+                </div>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background" data-parallax="0.3">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <div class="hero-text" data-reveal data-delay="200">
+                <h1 class="hero-title">Where Every Property Has Purpose</h1>
+                <p class="hero-subtitle">We buy houses fast for cash - no repairs, no fees, no hassle. Get your fair cash offer in 24 hours and close on your timeline.</p>
+                
+                <div class="hero-benefits">
+                    <div class="benefit">
+                        <i class="fas fa-clock"></i>
+                        <span>Close in 7-14 days</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-dollar-sign"></i>
+                        <span>No fees or commissions</span>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-home"></i>
+                        <span>Any condition accepted</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-form" data-reveal data-delay="400">
+                <div class="form-card glass">
+                    <h3>Get Your Cash Offer</h3>
+                    <p>Fill out the form below and we'll get back to you within 24 hours with a no-obligation cash offer.</p>
+                    
+                    <form id="cash-offer-form" class="offer-form">
+                        <div class="form-group">
+                            <label for="property-address">Property Address</label>
+                            <input type="text" id="property-address" name="address" placeholder="123 Main St, City, State" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="property-type">Property Type</label>
+                                <select id="property-type" name="propertyType" required>
+                                    <option value="">Select Type</option>
+                                    <option value="single-family">Single Family</option>
+                                    <option value="multi-family">Multi-Family</option>
+                                    <option value="condo">Condo/Townhome</option>
+                                    <option value="mobile-home">Mobile Home</option>
+                                    <option value="land">Vacant Land</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="property-condition">Condition</label>
+                                <select id="property-condition" name="condition" required>
+                                    <option value="">Select Condition</option>
+                                    <option value="excellent">Excellent</option>
+                                    <option value="good">Good</option>
+                                    <option value="fair">Fair</option>
+                                    <option value="poor">Poor</option>
+                                    <option value="needs-major-repairs">Needs Major Repairs</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="full-name">Full Name</label>
+                                <input type="text" id="full-name" name="name" placeholder="John Smith" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="timeline">When do you need to sell?</label>
+                            <select id="timeline" name="timeline" required>
+                                <option value="">Select Timeline</option>
+                                <option value="asap">As soon as possible</option>
+                                <option value="30-days">Within 30 days</option>
+                                <option value="60-days">Within 60 days</option>
+                                <option value="90-days">Within 90 days</option>
+                                <option value="flexible">I'm flexible</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block btn-magnetic">
+                            <i class="fas fa-calculator"></i>
+                            Get My Cash Offer
+                        </button>
+                        
+                        <p class="form-disclaimer">
+                            <i class="fas fa-shield-alt"></i>
+                            Your information is secure and never shared with third parties.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Indicators -->
+    <section class="trust-indicators">
+        <div class="container" data-reveal>
+            <div class="trust-stats">
+                <div class="trust-stat stagger-item">
+                    <div class="stat-number" data-counter="500+">0+</div>
+                    <div class="stat-label">Houses Purchased</div>
+                </div>
+                <div class="trust-stat stagger-item">
+                    <div class="stat-number" data-counter="4.9★">0★</div>
+                    <div class="stat-label">Customer Rating</div>
+                </div>
+                <div class="trust-stat stagger-item">
+                    <div class="stat-number" data-counter="24hr">0hr</div>
+                    <div class="stat-label">Offer Response</div>
+                </div>
+                <div class="trust-stat stagger-item">
+                    <div class="stat-number" data-counter="$50M+">$0M+</div>
+                    <div class="stat-label">Houses Purchased</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Situations We Help With -->
+    <section class="situations">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Life Happens. We're Here to Help.</h2>
+                <p>Whatever your situation, we can provide a solution that works for your family.</p>
+            </div>
+            
+            <div class="situations-grid" data-reveal>
+                <div class="situation-card card-3d stagger-item">
+                    <div class="situation-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Foreclosure</h3>
+                    <p>Stop foreclosure proceedings and protect your credit. We can close quickly to help you avoid foreclosure.</p>
+                </div>
+                
+                <div class="situation-card card-3d stagger-item">
+                    <div class="situation-icon">
+                        <i class="fas fa-heart-broken"></i>
+                    </div>
+                    <h3>Divorce</h3>
+                    <p>Sell your house fast during divorce proceedings. We make the process simple and stress-free.</p>
+                </div>
+                
+                <div class="situation-card card-3d stagger-item">
+                    <div class="situation-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Major Repairs Needed</h3>
+                    <p>Don't spend thousands on repairs. We buy houses in any condition - as-is, no repairs required.</p>
+                </div>
+                
+                <div class="situation-card card-3d stagger-item">
+                    <div class="situation-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Relocating</h3>
+                    <p>Need to move quickly for work or family? We can close on your timeline, even in just a few days.</p>
+                </div>
+                
+                <div class="situation-card card-3d stagger-item">
+                    <div class="situation-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Inherited Property</h3>
+                    <p>Inherited a house you don't want? We make it easy to sell without the hassle of managing a property.</p>
+                </div>
+                
+                <div class="situation-card card-3d stagger-item">
+                    <div class="situation-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>Financial Hardship</h3>
+                    <p>Facing financial difficulties? Get cash quickly to help with your immediate needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>How It Works</h2>
+                <p>Our simple 3-step process makes selling your house easy and stress-free.</p>
+            </div>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Contact Us</h3>
+                        <p>Fill out our form, call, or text us with your property details. We'll schedule a quick walkthrough at your convenience.</p>
+                        <div class="step-features">
+                            <span class="feature"><i class="fas fa-check"></i> No obligation</span>
+                            <span class="feature"><i class="fas fa-check"></i> 24-hour response</span>
+                            <span class="feature"><i class="fas fa-check"></i> Flexible scheduling</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Get Your Offer</h3>
+                        <p>We'll evaluate your property and present you with a fair, no-obligation cash offer. No fees, no commissions, no surprises.</p>
+                        <div class="step-features">
+                            <span class="feature"><i class="fas fa-check"></i> Fair market value</span>
+                            <span class="feature"><i class="fas fa-check"></i> No hidden fees</span>
+                            <span class="feature"><i class="fas fa-check"></i> Cash offer</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Close & Get Paid</h3>
+                        <p>Choose your closing date - we can close in as little as 7 days. You get cash in hand and can move on with your life.</p>
+                        <div class="step-features">
+                            <span class="feature"><i class="fas fa-check"></i> Your timeline</span>
+                            <span class="feature"><i class="fas fa-check"></i> Cash at closing</span>
+                            <span class="feature"><i class="fas fa-check"></i> Stress-free process</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Hearth & Home</h2>
+                    <p class="lead">We're a family-owned real estate investment company that specializes in helping homeowners sell their properties quickly and fairly.</p>
+                    
+                    <p>Founded on the principles of trust, transparency, and community, Hearth & Home has been helping families transition through difficult times by providing fast, fair cash offers for their properties.</p>
+                    
+                    <p>Unlike traditional real estate agents, we buy houses directly, which means no commissions, no fees, and no waiting months for a buyer. We understand that life doesn't always go according to plan, and we're here to provide solutions that work for your unique situation.</p>
+                    
+                    <div class="about-values">
+                        <div class="value">
+                            <i class="fas fa-handshake"></i>
+                            <div>
+                                <h4>Trust & Integrity</h4>
+                                <p>We believe in honest, straightforward dealings with every client.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="value">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <h4>Family-Focused</h4>
+                                <p>We treat every client like family and understand the importance of home.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="value">
+                            <i class="fas fa-home"></i>
+                            <div>
+                                <h4>Community First</h4>
+                                <p>We're invested in strengthening our local communities, one property at a time.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="assets/images/family-home.jpg" alt="Happy family in front of their home" loading="lazy">
+                    <div class="about-badge">
+                        <i class="fas fa-award"></i>
+                        <span>A+ BBB Rating</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>What Our Clients Say</h2>
+                <p>Don't just take our word for it - hear from families we've helped.</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <blockquote>
+                        "Hearth & Home saved us from foreclosure. They were professional, compassionate, and closed in just 10 days. We couldn't have asked for a better experience during such a difficult time."
+                    </blockquote>
+                    <cite>
+                        <img src="assets/images/testimonials/sarah-johnson.jpg" alt="Sarah Johnson" loading="lazy">
+                        <div>
+                            <strong>Sarah Johnson</strong>
+                            <span>Austin, TX</span>
+                        </div>
+                    </cite>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <blockquote>
+                        "I inherited my grandmother's house and didn't know what to do with it. Hearth & Home made the process so easy and stress-free. Fair price, fast closing, no hassles."
+                    </blockquote>
+                    <cite>
+                        <img src="assets/images/testimonials/mike-rodriguez.jpg" alt="Mike Rodriguez" loading="lazy">
+                        <div>
+                            <strong>Mike Rodriguez</strong>
+                            <span>Dallas, TX</span>
+                        </div>
+                    </cite>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <blockquote>
+                        "Our house needed $30,000+ in repairs we couldn't afford. Hearth & Home bought it as-is and we closed in two weeks. Highly recommend!"
+                    </blockquote>
+                    <cite>
+                        <img src="assets/images/testimonials/jennifer-wong.jpg" alt="Jennifer Wong" loading="lazy">
+                        <div>
+                            <strong>Jennifer Wong</strong>
+                            <span>Houston, TX</span>
+                        </div>
+                    </cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Frequently Asked Questions</h2>
+                <p>Get answers to common questions about selling your house to Hearth & Home.</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        How do you determine the offer price?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We use a comprehensive evaluation process that considers your property's location, condition, recent comparable sales, and current market conditions. Our goal is to provide a fair offer that reflects your property's true value in today's market.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        Are there any fees or commissions?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No, there are absolutely no fees, commissions, or hidden costs. The offer we make is the amount you'll receive at closing. We even cover all closing costs.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        How fast can you close?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We can close in as little as 7 days, though most closings happen within 14-21 days. The timeline is flexible and based on your needs - we can close faster or slower depending on your situation.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        Do you buy houses in any condition?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we buy houses in any condition - from move-in ready to major fixer-uppers. You don't need to make any repairs or improvements. We'll handle everything after closing.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        What areas do you serve?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We currently serve the greater Texas area, including Austin, Dallas, Houston, San Antonio, and surrounding communities. Contact us to confirm if we service your area.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" type="button">
+                        Is there any obligation to accept your offer?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Not at all. Our evaluation and offer are completely free with no obligation. You can take time to consider our offer and compare it with other options. There's no pressure to accept.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Ready to Get Started?</h2>
+                    <p class="lead">Get your no-obligation cash offer today. We're here to help make your house selling experience as smooth and stress-free as possible.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p><a href="tel:+1-555-HEARTH">(555) HEARTH</a></p>
+                                <small>Available 7 days a week</small>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p><a href="mailto:info@hearthandhomeTX.com">info@hearthandhomeTX.com</a></p>
+                                <small>We respond within 24 hours</small>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Service Area</h4>
+                                <p>Greater Texas Area</p>
+                                <small>Austin, Dallas, Houston, San Antonio</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-cta">
+                        <a href="#home" class="btn btn-primary btn-large">
+                            <i class="fas fa-calculator"></i>
+                            Get My Cash Offer Now
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-name">Name</label>
+                                <input type="text" id="contact-name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-phone">Phone</label>
+                                <input type="tel" id="contact-phone" name="phone" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <select id="contact-subject" name="subject" required>
+                                <option value="">Select a topic</option>
+                                <option value="cash-offer">I want a cash offer</option>
+                                <option value="foreclosure">Foreclosure help</option>
+                                <option value="inherited">Inherited property</option>
+                                <option value="repairs">House needs repairs</option>
+                                <option value="divorce">Divorce situation</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="message" rows="4" placeholder="Tell us about your situation..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-home"></i>
+                        <span>Hearth & Home</span>
+                    </div>
+                    <p>We buy houses fast for cash. Family-owned, community-focused, and committed to helping you transition to your next chapter.</p>
+                    
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-services">
+                    <h4>We Help With</h4>
+                    <ul>
+                        <li>Foreclosure</li>
+                        <li>Divorce</li>
+                        <li>Inherited Properties</li>
+                        <li>Major Repairs</li>
+                        <li>Relocation</li>
+                        <li>Financial Hardship</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>(555) HEARTH</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@hearthandhomeTX.com</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Serving Greater Texas</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy; 2024 Hearth & Home. All rights reserved.</p>
+                    <div class="footer-legal-links">
+                        <a href="/privacy-policy">Privacy Policy</a>
+                        <a href="/terms-of-service">Terms of Service</a>
+                        <a href="/disclaimer">Disclaimer</a>
+                    </div>
+                </div>
+                
+                <div class="footer-credentials">
+                    <div class="credential">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>BBB A+ Rating</span>
+                    </div>
+                    <div class="credential">
+                        <i class="fas fa-lock"></i>
+                        <span>SSL Secured</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="scripts/main.js"></script>
+    <script src="scripts/modern-animations.js"></script>
+</body>
+</html>

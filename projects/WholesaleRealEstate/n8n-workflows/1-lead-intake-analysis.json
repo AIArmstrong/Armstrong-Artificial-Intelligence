@@ -1,0 +1,302 @@
+{
+  "name": "WRE Lead Intake & Property Analysis",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "lead-intake",
+        "options": {}
+      },
+      "name": "Lead Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [250, 300],
+      "id": "lead-webhook-001"
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "property_address",
+              "value": "={{$json.address}}"
+            },
+            {
+              "name": "seller_name", 
+              "value": "={{$json.seller_name}}"
+            },
+            {
+              "name": "seller_phone",
+              "value": "={{$json.phone}}"
+            },
+            {
+              "name": "lead_source",
+              "value": "={{$json.source}}"
+            },
+            {
+              "name": "urgency_level",
+              "value": "={{$json.urgency || 'medium'}}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "name": "Extract Lead Data",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [450, 300],
+      "id": "extract-lead-data"
+    },
+    {
+      "parameters": {
+        "authentication": "headerAuth",
+        "url": "https://api.bridgedataoutput.com/api/v2/zestimates_v2/zestimate",
+        "options": {
+          "headers": {
+            "Authorization": "Bearer {{$env.BRIDGE_API_KEY}}"
+          }
+        },
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "address",
+              "value": "={{$json.property_address}}"
+            }
+          ]
+        }
+      },
+      "name": "Get Property Value",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 1,
+      "position": [650, 200],
+      "id": "get-property-value"
+    },
+    {
+      "parameters": {
+        "authentication": "headerAuth", 
+        "url": "https://api.bridgedataoutput.com/api/v2/pub/parcels",
+        "options": {
+          "headers": {
+            "Authorization": "Bearer {{$env.BRIDGE_API_KEY}}"
+          }
+        },
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "address",
+              "value": "={{$json.property_address}}"
+            }
+          ]
+        }
+      },
+      "name": "Get Property Details",
+      "type": "n8n-nodes-base.httpRequest", 
+      "typeVersion": 1,
+      "position": [650, 400],
+      "id": "get-property-details"
+    },
+    {
+      "parameters": {
+        "values": {
+          "number": [
+            {
+              "name": "estimated_value",
+              "value": "={{$json.bundle[0].zestimate}}"
+            },
+            {
+              "name": "estimated_arv",
+              "value": "={{Math.round($json.bundle[0].zestimate * 1.15)}}"
+            },
+            {
+              "name": "max_offer",
+              "value": "={{Math.round($json.bundle[0].zestimate * 0.65)}}"
+            }
+          ],
+          "string": [
+            {
+              "name": "property_type",
+              "value": "={{$('Get Property Details').item.json.bundle[0].PropertyType}}"
+            },
+            {
+              "name": "bedrooms",
+              "value": "={{$('Get Property Details').item.json.bundle[0].BedroomsTotal}}"
+            },
+            {
+              "name": "square_feet",
+              "value": "={{$('Get Property Details').item.json.bundle[0].LivingArea}}"
+            }
+          ]
+        }
+      },
+      "name": "Calculate Deal Metrics",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [850, 300],
+      "id": "calculate-deal-metrics"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "number": [
+            {
+              "value1": "={{$json.estimated_value}}",
+              "operation": "larger",
+              "value2": 50000
+            }
+          ]
+        }
+      },
+      "name": "Qualify Lead",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [1050, 300], 
+      "id": "qualify-lead"
+    },
+    {
+      "parameters": {
+        "resource": "contact",
+        "operation": "create",
+        "additionalFields": {
+          "firstName": "={{$('Extract Lead Data').item.json.seller_name.split(' ')[0]}}",
+          "lastName": "={{$('Extract Lead Data').item.json.seller_name.split(' ')[1] || ''}}",
+          "phone": "={{$('Extract Lead Data').item.json.seller_phone}}",
+          "properties": [
+            {
+              "name": "property_address",
+              "value": "={{$('Extract Lead Data').item.json.property_address}}"
+            },
+            {
+              "name": "estimated_value", 
+              "value": "={{$json.estimated_value}}"
+            },
+            {
+              "name": "max_offer",
+              "value": "={{$json.max_offer}}"
+            },
+            {
+              "name": "lead_source",
+              "value": "={{$('Extract Lead Data').item.json.lead_source}}"
+            }
+          ]
+        }
+      },
+      "name": "Create CRM Contact",
+      "type": "n8n-nodes-base.hubspot",
+      "typeVersion": 1,
+      "position": [1250, 200],
+      "id": "create-crm-contact"
+    },
+    {
+      "parameters": {
+        "resource": "deal",
+        "operation": "create",
+        "additionalFields": {
+          "dealName": "={{$('Extract Lead Data').item.json.property_address}} - Wholesale Deal",
+          "amount": "={{$json.max_offer}}",
+          "dealStage": "appointmentscheduled",
+          "properties": [
+            {
+              "name": "property_type",
+              "value": "={{$json.property_type}}"
+            },
+            {
+              "name": "estimated_arv",
+              "value": "={{$json.estimated_arv}}"
+            }
+          ]
+        }
+      },
+      "name": "Create Deal Pipeline",
+      "type": "n8n-nodes-base.hubspot",
+      "typeVersion": 1,
+      "position": [1250, 400],
+      "id": "create-deal-pipeline"
+    }
+  ],
+  "connections": {
+    "Lead Webhook": {
+      "main": [
+        [
+          {
+            "node": "Extract Lead Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Lead Data": {
+      "main": [
+        [
+          {
+            "node": "Get Property Value",
+            "type": "main", 
+            "index": 0
+          },
+          {
+            "node": "Get Property Details",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Property Value": {
+      "main": [
+        [
+          {
+            "node": "Calculate Deal Metrics",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Property Details": {
+      "main": [
+        [
+          {
+            "node": "Calculate Deal Metrics",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calculate Deal Metrics": {
+      "main": [
+        [
+          {
+            "node": "Qualify Lead",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Qualify Lead": {
+      "main": [
+        [
+          {
+            "node": "Create CRM Contact",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Create Deal Pipeline", 
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {},
+  "staticData": null,
+  "tags": ["wholesale-real-estate", "lead-processing", "property-analysis"],
+  "meta": {
+    "description": "Automated lead intake and property analysis workflow for wholesale real estate deals"
+  }
+}

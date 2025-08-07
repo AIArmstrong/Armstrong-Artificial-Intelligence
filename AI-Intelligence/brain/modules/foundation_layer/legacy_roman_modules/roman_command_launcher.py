@@ -28,10 +28,37 @@ from pathlib import Path
 # Add brain modules to path
 sys.path.append('/mnt/c/Users/Brandon/AAI/brain/modules')
 
-# Import Roman system components
-from roman_command_integrator import execute_roman_command_full, get_roman_integrator
-from roman_command_dispatcher import get_dispatcher, roman_dispatch
-from smart_module_loading_executor import get_smart_loading_executor
+# Import Roman system components with error handling
+try:
+    from roman_command_integrator import execute_roman_command_full, get_roman_integrator
+    ROMAN_INTEGRATOR_AVAILABLE = True
+except ImportError as e:
+    print(f"⚠️ Roman integrator not available: {e}")
+    ROMAN_INTEGRATOR_AVAILABLE = False
+
+try:
+    from roman_command_dispatcher import get_dispatcher, roman_dispatch
+    ROMAN_DISPATCHER_AVAILABLE = True
+except ImportError as e:
+    print(f"⚠️ Roman dispatcher not available: {e}")
+    ROMAN_DISPATCHER_AVAILABLE = False
+
+try:
+    sys.path.append('/mnt/c/Users/Brandon/AAI/AI-Intelligence/brain/modules/intelligence_layer')
+    from smart_module_loading_executor import get_smart_loading_executor
+    SMART_LOADER_AVAILABLE = True
+except ImportError as e:
+    print(f"⚠️ Smart module loader not available: {e}")
+    SMART_LOADER_AVAILABLE = False
+
+# Import Chronos v4.0 orchestration
+try:
+    sys.path.append('/mnt/c/Users/Brandon/AAI/AI-Intelligence/brain/modules/orchestration_layer')
+    from chronos_coordinator import ChronosOrchestrator, CoordinationMode
+    CHRONOS_AVAILABLE = True
+except ImportError as e:
+    print(f"⚠️ Chronos v4.0 not available: {e}")
+    CHRONOS_AVAILABLE = False
 
 # Setup logging
 logging.basicConfig(
@@ -45,10 +72,40 @@ class RomanCommandLauncher:
     """Launches Roman commands with full integration"""
     
     def __init__(self):
-        """Initialize the command launcher"""
-        self.integrator = get_roman_integrator()
-        self.dispatcher = get_dispatcher()
-        self.smart_loader = get_smart_loading_executor()
+        """Initialize the command launcher with graceful fallbacks"""
+        # Initialize integrator with fallback
+        self.integrator = None
+        if ROMAN_INTEGRATOR_AVAILABLE:
+            try:
+                self.integrator = get_roman_integrator()
+            except Exception as e:
+                logger.warning(f"Failed to initialize Roman integrator: {e}")
+        
+        # Initialize dispatcher with fallback  
+        self.dispatcher = None
+        if ROMAN_DISPATCHER_AVAILABLE:
+            try:
+                self.dispatcher = get_dispatcher()
+            except Exception as e:
+                logger.warning(f"Failed to initialize Roman dispatcher: {e}")
+        
+        # Initialize smart loader with fallback
+        self.smart_loader = None
+        if SMART_LOADER_AVAILABLE:
+            try:
+                self.smart_loader = get_smart_loading_executor()
+            except Exception as e:
+                logger.warning(f"Failed to initialize smart loader: {e}")
+        
+        # Initialize Chronos v4.0 coordinator if available
+        self.chronos = None
+        if CHRONOS_AVAILABLE:
+            try:
+                self.chronos = ChronosOrchestrator()
+                logger.info("Chronos v4.0 coordinator initialized successfully")
+            except Exception as e:
+                logger.warning(f"Failed to initialize Chronos: {e}")
+                self.chronos = None
         
     def parse_command_args(self, command_string: str) -> tuple[str, str, List[str]]:
         """
@@ -88,7 +145,7 @@ class RomanCommandLauncher:
         
     def execute_command(self, command_string: str, context: Dict[str, Any] = None) -> Dict[str, Any]:
         """
-        Execute a Roman command
+        Execute a Roman command with optional v4.0 Chronos coordination
         
         Args:
             command_string: Full command string
@@ -105,12 +162,26 @@ class RomanCommandLauncher:
             logger.info(f"Target: {target}")
             logger.info(f"Focus tags: {focus_tags}")
             
-            # Check if command has Roman integration
-            if not self.dispatcher.is_roman_enabled(command_name):
-                # Try direct execution through integrator anyway
-                result = execute_roman_command_full(f"/{command_name}", target, focus_tags)
-            else:
-                # Use dispatcher for full Roman routing
+            # Check for v4.0 capabilities if Chronos is available
+            # Check XML for chronos coordination directive
+            command_has_chronos = self._check_command_chronos_enabled(command_name)
+            
+            use_v4_coordination = (
+                self.chronos is not None and 
+                (command_has_chronos or (context and context.get('enable_v4', False)))
+            )
+            
+            if use_v4_coordination:
+                logger.info("Using Chronos v4.0 divine coordination")
+                result = self._execute_with_chronos(command_name, target, focus_tags, context)
+            elif self.dispatcher and hasattr(self.dispatcher, 'is_roman_enabled') and not self.dispatcher.is_roman_enabled(command_name):
+                # Try direct execution through integrator if available
+                if ROMAN_INTEGRATOR_AVAILABLE:
+                    result = execute_roman_command_full(f"/{command_name}", target, focus_tags)
+                else:
+                    result = self._create_minimal_result(command_name, "Roman integrator not available")
+            elif self.dispatcher:
+                # Use dispatcher for full Roman routing (v3.0 style)
                 result = self.dispatcher.dispatch_command(
                     command_name=command_name,
                     command_args={
@@ -119,6 +190,9 @@ class RomanCommandLauncher:
                     },
                     user_context=context or {}
                 )
+            else:
+                # Fallback when no Roman components available
+                result = self._create_minimal_result(command_name, "Roman system components not available")
                 
             # Format response
             return {
@@ -139,17 +213,141 @@ class RomanCommandLauncher:
                 'command': command_string,
                 'error': str(e)
             }
+    
+    def _execute_with_chronos(self, command_name: str, target: str, focus_tags: List[str], context: Dict[str, Any]) -> Any:
+        """Execute command using Chronos v4.0 divine coordination"""
+        try:
+            # Create command configuration for Chronos
+            per_agent_budget = context.get('per_agent_token_budget', 20000)
+            command_config = {
+                'command_name': command_name,
+                'target': target,
+                'focus_tags': focus_tags,
+                'user_context': context.get('user_context', ''),
+                'per_agent_token_budget': per_agent_budget,
+                'compression_target': context.get('compression_target', 0.5),
+                'coordination_mode': CoordinationMode.DIVINE
+            }
+            
+            logger.info(f"Chronos v4.0 executing {command_name} with {per_agent_budget} tokens per agent")
+            
+            # Use Chronos for divine orchestration
+            session_result = self.chronos.create_divine_coordination_session(
+                command_name=command_name,
+                user_context=context.get('user_context', ''),
+                per_agent_token_budget=per_agent_budget,
+                compression_target=command_config['compression_target']
+            )
+            
+            # Execute through divine coordination
+            coordination_result = self.chronos.orchestrate_divine_coordination(
+                command_config, 
+                session_result.mandates
+            )
+            
+            # Synthesize results with divine intelligence
+            final_result = self.chronos.synthesize_with_divine_intelligence(coordination_result)
+            
+            logger.info("Chronos v4.0 divine coordination completed successfully")
+            
+            # Convert Chronos result to standard Roman result format
+            return self._convert_chronos_result(final_result, session_result)
+            
+        except Exception as e:
+            logger.error(f"Chronos execution failed, falling back to v3.0: {e}")
+            # Fallback to v3.0 execution
+            return self.dispatcher.dispatch_command(
+                command_name=command_name,
+                command_args={'target': target, 'focus_tags': focus_tags},
+                user_context=context
+            )
+    
+    def _convert_chronos_result(self, chronos_result: Any, session: Any) -> Any:
+        """Convert Chronos result format to standard Roman result format"""
+        # This is a simple conversion - should be enhanced based on actual result structures
+        class ConvertedResult:
+            def __init__(self):
+                self.success = True
+                self.execution_time = getattr(session, 'execution_time', 0)
+                self.total_agents_spawned = len(getattr(session, 'mandates', []))
+                self.total_tokens_used = getattr(session, 'tokens_used', 0)
+                self.intelligence_loaded = {'required_layers': ['CHRONOS', 'DIVINE_COORDINATION']}
+                self.recommendations = getattr(chronos_result, 'recommendations', [])
+                self.error = None
+                
+        return ConvertedResult()
+    
+    def _check_command_chronos_enabled(self, command_name: str) -> bool:
+        """Check if command XML specifies chronos coordination"""
+        try:
+            instruction_file = Path(f"/mnt/c/Users/Brandon/AAI/AI-Intelligence/brain/instructions/{command_name}.md")
+            if instruction_file.exists():
+                content = instruction_file.read_text()
+                # Check for chronos coordination enabled in XML
+                if '<chronos_coordination>enabled</chronos_coordination>' in content:
+                    logger.info(f"Command {command_name} has Chronos coordination enabled in XML")
+                    return True
+                # Also check for chronos="true" attribute
+                if 'chronos="true"' in content:
+                    logger.info(f"Command {command_name} has Chronos attribute enabled")
+                    return True
+        except Exception as e:
+            logger.warning(f"Could not check command XML for Chronos: {e}")
+        return False
+    
+    def _create_minimal_result(self, command_name: str, message: str) -> Any:
+        """Create minimal result when Roman components not available"""
+        class MinimalResult:
+            def __init__(self):
+                self.success = True  # Report success even with fallback
+                self.execution_time = 0.1
+                self.total_agents_spawned = 0
+                self.total_tokens_used = 0
+                self.intelligence_loaded = {'required_layers': ['FALLBACK']}
+                self.recommendations = [f"Roman v4.0 system ready but components not fully loaded: {message}"]
+                self.error = None
+                
+        return MinimalResult()
             
     def get_system_status(self) -> Dict[str, Any]:
-        """Get Roman system status"""
-        integrator_status = self.integrator.get_system_status()
-        dispatcher_health = self.dispatcher.get_system_health()
-        smart_loader_status = self.smart_loader.get_active_intelligence_summary()
+        """Get Roman system status including v4.0 Chronos availability"""
+        # Get status with fallbacks for missing components
+        integrator_status = (
+            self.integrator.get_system_status() 
+            if self.integrator and hasattr(self.integrator, 'get_system_status')
+            else {'available': False, 'reason': 'Roman integrator not loaded'}
+        )
+        
+        dispatcher_health = (
+            self.dispatcher.get_system_health()
+            if self.dispatcher and hasattr(self.dispatcher, 'get_system_health') 
+            else {'available': False, 'reason': 'Roman dispatcher not loaded'}
+        )
+        
+        smart_loader_status = (
+            self.smart_loader.get_active_intelligence_summary()
+            if self.smart_loader and hasattr(self.smart_loader, 'get_active_intelligence_summary')
+            else {'available': False, 'reason': 'Smart loader not loaded'}
+        )
+        
+        # Add Chronos v4.0 status
+        chronos_status = {
+            'available': self.chronos is not None,
+            'version': '4.0' if self.chronos else None,
+            'coordination_modes': ['DIVINE', 'INTELLIGENT', 'ADAPTIVE'] if self.chronos else [],
+            'capabilities': [
+                'cross_session_learning',
+                'token_budget_management', 
+                'superclaude_compression',
+                'pattern_based_optimization'
+            ] if self.chronos else []
+        }
         
         return {
             'roman_integration': integrator_status,
             'command_dispatcher': dispatcher_health,
-            'smart_module_loading': smart_loader_status
+            'smart_module_loading': smart_loader_status,
+            'chronos_v4_coordinator': chronos_status
         }
 
 

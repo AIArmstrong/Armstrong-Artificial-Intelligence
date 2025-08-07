@@ -1,0 +1,47 @@
+{
+  "name": "hearth-home-website",
+  "version": "1.0.0",
+  "description": "Hearth & Home - Professional Real Estate Investment Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "docker-compose up -d",
+    "stop": "docker-compose down",
+    "build": "docker-compose build",
+    "logs": "docker-compose logs -f",
+    "dev": "docker-compose up --build",
+    "prod": "docker-compose -f docker-compose.yml up -d",
+    "clean": "docker-compose down -v --rmi all",
+    "health": "curl -k https://localhost:8443/health",
+    "test": "echo 'Running basic tests...' && npm run health",
+    "ssl-check": "openssl s_client -connect localhost:8443 -servername localhost",
+    "monitor": "docker-compose --profile monitoring up -d",
+    "cache": "docker-compose --profile caching up -d"
+  },
+  "keywords": [
+    "real-estate",
+    "investment",
+    "we-buy-houses",
+    "cash-offers",
+    "property-investors"
+  ],
+  "author": "Hearth & Home Development Team",
+  "license": "Proprietary",
+  "repository": {
+    "type": "git",
+    "url": "private"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "docker": ">=20.0.0"
+  },
+  "devDependencies": {
+    "lighthouse": "^10.0.0",
+    "pa11y": "^6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ]
+}

@@ -1,59 +1,121 @@
 ---
-description: "Analysis Instructions for AAI Roman System Supreme Code Analysis Engine"
-version: 1.0
+description: "Enhanced v3.5 Analysis Instructions with Parallel Agent Coordination"
+version: 3.5
 encoding: UTF-8
 command: analyze 
 intelligence_profile: [MEMORY, HYBRID_RAG, REASONING, RESEARCH, FOUNDATION]
 creative_cortex_profile: [Code_Health_Timeline, Bug_DNA_Pattern_Mining, Multi_Perspective_Synthesis, Ecosystem_Aware_Integration, Modular_Risk_Ledger]
+chronos_coordination: enabled
+token_optimization: superclaude
+pre_task_awareness: smart
 ---
 
 # Analysis Instructions
 
-<roman_instruction>
-<ai_meta>
-  <parsing_rules>
-    Process XML blocks first for structured data
-    Execute instructions in sequential order
-    Load Claude.md before ANY execution
-    Update dashboard after EVERY step
-    Use blocking validations for critical checkpoints
-    Deploy multi-agent analysis with rate limiting
-  </parsing_rules>
-  <aai_intelligence>
-    MEMORY: Recall successful analysis patterns and anti-patterns from previous projects
-    HYBRID_RAG: Cross-reference with industry benchmarks, best practices, and documentation
-    REASONING: Step-by-step analysis logic with confidence scoring (70-95%)
-    RESEARCH: Real-time research of security vulnerabilities, frameworks, and best practices
-    FOUNDATION: Baseline quality validation and architectural coherence checking
-  </aai_intelligence>
-  <creative_cortex>
-    Code_Health_Timeline: Predictive debt analysis with visual timeline and maintenance forecasting
-    Bug_DNA_Pattern_Mining: Genetic pattern recognition for proactive bug detection across repositories
-    Multi_Perspective_Synthesis: Architect vs Security vs Performance consensus building
-    Ecosystem_Aware_Integration: Organization-wide consistency scoring and benchmark comparison
-    Modular_Risk_Ledger: Persistent risk scoring feeding implementation priorities
-  </creative_cortex>
-  <standards_integration>
-    Load brain/standards/command-protocols.md for execution rules
-    Apply brain/standards/validation-gates.md for checkpoint definitions
-    Reference brain/standards/error-templates.md for consistent messaging
-    Follow brain/standards/intelligence-defaults.md for smart module loading
-  </standards_integration>
+<?xml version="1.0" encoding="UTF-8"?>
+<roman_instruction xmlns:aai="http://aai.system/commands"
+                  xmlns:cognitive="http://aai.system/cognitive"
+                  xmlns:chronos="http://aai.system/chronos"
+                  xmlns:reflex="http://aai.system/reflex">
+  
+  <ai_meta>
+    <parsing_rules>
+      Process XML blocks first for structured data
+      Execute instructions in sequential order
+      Smart Claude.md checking: Only when system may need AAI source reference
+      Use blocking validations for critical checkpoints
+      Claude spawns agents, Chronos coordinates them
+      Apply SuperClaude compression throughout
+    </parsing_rules>
+    <command>/analyze</command>
+    <command_id>roman.analyze.v3.5</command_id>
+    <cognitive_mode>aware_determinism</cognitive_mode>
+    <reflex_key>command/analyze/cognitive_thread</reflex_key>
+    <chronos_coordination>enabled</chronos_coordination>
+    <token_optimization>superclaude</token_optimization>
+    <pre_task_awareness>smart</pre_task_awareness>
+  </ai_meta>
+  
+  <aware_determinism_flow>
+    <phase name="prepare" cognitive_gate="pre_task_awareness">
+      <claude_md_check required="true" />
+      <active_learning_check location="/AI-Intelligence/brain/workflows/feedback-learning.md" 
+                           search_pattern="analyze|command/analyze" />
+      <almanac_verification location="/mnt/c/Users/Brandon/AAI/Documentation/core-guides/AAI-SYSTEM-ALMANAC.yaml" />
+      <standards_reference location="/AI-Intelligence/brain/standards/" />
+    </phase>
+    <phase name="validate" cognitive_gate="truth_assessment" />
+    <phase name="recall" cognitive_gate="pattern_recognition" />
+    <phase name="coordinate" cognitive_gate="parallel_orchestration" chronos="true" />
+    <phase name="execute" cognitive_gate="parallel_execution" />
+    <phase name="reflect" cognitive_gate="wisdom_integration" />
+  </aware_determinism_flow>
+  
+  <chronos_coordination>
+    <coordination_model>
+      <spawning>claude_only</spawning>
+      <management>chronos_coordinates</management>
+      <communication>direct_handoff</communication>
+    </coordination_model>
+    <agent_deployment mode="parallel">
+      <primary_agent role="execution" confidence_weight="0.85" />
+      <support_agent role="research" confidence_weight="0.70" />
+      <review_agent role="validation" confidence_weight="0.60" />
+    </agent_deployment>
+    <superclaude_compression>
+      <symbols>→ ⇒ ✅ ❌ ⚡ ‖ &</symbols>
+      <abbreviations>cfg→configuration, impl→implementation, exec→execution</abbreviations>
+      <elimination>articles, verbose_status, redundant_context</elimination>
+      <target_reduction>25-35%</target_reduction>
+    </superclaude_compression>
+  </chronos_coordination>
+  
+  <cognitive_preservation>
+    <ambiguity_intelligence enabled="true" />
+    <temporal_threading enabled="true" />
+    <reflex_preparation enabled="true" />
+  </cognitive_preservation>
+
+  <reflex_learning_integration>
+    <smart_awareness_protocol>
+      <claude_md_check>
+        <trigger>when_system_thinks_aai_reference_needed</trigger>
+        <condition>if_considering_external_source → check_aai_first</condition>
+        <location>/mnt/c/Users/Brandon/AAI/CLAUDE.md</location>
+      </claude_md_check>
+      <active_learning_check>
+        <location>/AI-Intelligence/brain/workflows/feedback-learning.md</location>
+        <search_pattern>analyze|command/analyze</search_pattern>
+        <apply>historical_insights, innovations, tension_point_awareness, blindspot_prevention</apply>
+      </active_learning_check>
+    </smart_awareness_protocol>
+    <post_execution_capture>
+      <timing>immediately_after_execution</timing>
+      <location>/AI-Intelligence/brain/workflows/feedback-learning.md</location>
+      <template>
+        <insight>What surprised you or clarified the problem structure?</insight>
+        <innovation>What unconventional angle improved your output?</innovation>
+        <tension_point>What felt ambiguous, risky, or unclear but might hold value?</tension_point>
+        <blindspot_alert>What did you dismiss that might be worth re-checking?</blindspot_alert>
+      </template>
+    </post_execution_capture>
+  </reflex_learning_integration>
+
 </ai_meta>
 
 <process_flow>
 
-<step number="1" name="system_initialization">
+<step number="1" name="prepare_phase" cognitive_gate="pre_task_awareness">
   <step_metadata>
     <prerequisites>
-      <claude_md_loaded>true</claude_md_loaded>
-      <standards_loaded>true</standards_loaded>
-      <dashboard_current>true</dashboard_current>
-      <analysis_target_validated>true</analysis_target_validated>
+      <claude_md_check>smart</claude_md_check>
+      <active_learning_check>mandatory</active_learning_check>
+      <almanac_verification>mandatory</almanac_verification>
+      <standards_reference>mandatory</standards_reference>
     </prerequisites>
     <validation>blocking</validation>
-    <creates>system_context</creates>
-    <timeout>30_seconds</timeout>
+    <creates>awareness_context</creates>
+    <timeout>45_seconds</timeout>
   </step_metadata>
   
   <prerequisite_validation>
@@ -118,21 +180,21 @@ creative_cortex_profile: [Code_Health_Timeline, Bug_DNA_Pattern_Mining, Multi_Pe
   </prerequisite_validation>
   
   <instructions>
-    ACTION: Initialize Roman execution system for analysis task
+    ACTION: Execute v3.5 prepare phase with comprehensive pre-task awareness
     
-    1. Load Claude.md for analysis intelligence activation
-    2. Load all required standards files from brain/standards/
-    3. Validate dashboard currency and update with task initiation
-    4. Parse analysis target and validate accessibility
-    5. Initialize execution state tracking for analysis
+    1. **Smart CLAUDE.md Check**: Only when system thinks AAI reference needed
+    2. **Active Learning Check**: Search feedback-learning.md for "analyze" patterns
+    3. **Almanac Verification**: Check existing solutions in AAI-SYSTEM-ALMANAC.yaml
+    4. **Standards Reference**: Review brain/standards/ for similar challenge patterns
+    5. **Context Integration**: Merge awareness insights into analysis context
     
-    VERIFY: All prerequisites met and system ready for analysis
-    LOG: System initialization completed with all validations passed
-    DASHBOARD_UPDATE: "Analysis task initiated Roman system active for {{analysis_target}}"
+    VERIFY: Pre-task awareness complete → preparation phase validated
+    LOG: Prepare phase completed → awareness context established
+    CHRONOS_UPDATE: "Pre-task awareness complete → parallel coordination ready"
   </instructions>
 </step>
 
-<step number="2" name="intelligence_layer_activation">
+<step number="2" name="validate_phase" cognitive_gate="truth_assessment">
   <step_metadata>
     <prerequisites>
       system_initialized: true
@@ -182,7 +244,7 @@ creative_cortex_profile: [Code_Health_Timeline, Bug_DNA_Pattern_Mining, Multi_Pe
   </instructions>
 </step>
 
-<step number="3" name="analysis_scope_assessment">
+<step number="3" name="recall_phase" cognitive_gate="pattern_recognition">
   <step_metadata>
     <prerequisites>
       intelligence_activated: true
@@ -228,7 +290,7 @@ creative_cortex_profile: [Code_Health_Timeline, Bug_DNA_Pattern_Mining, Multi_Pe
   </instructions>
 </step>
 
-<step number="4" name="creative_cortex_activation">
+<step number="4" name="coordinate_phase" cognitive_gate="parallel_orchestration" chronos="true">
   <step_metadata>
     <prerequisites>
       analysis_scope_defined: true
@@ -278,7 +340,7 @@ creative_cortex_profile: [Code_Health_Timeline, Bug_DNA_Pattern_Mining, Multi_Pe
   </instructions>
 </step>
 
-<step number="5" name="multi_agent_deployment">
+<step number="5" name="execute_phase" cognitive_gate="parallel_execution">
   <step_metadata>
     <prerequisites>
       analysis_scope_defined: true
@@ -356,7 +418,7 @@ creative_cortex_profile: [Code_Health_Timeline, Bug_DNA_Pattern_Mining, Multi_Pe
   </instructions>
 </step>
 
-<step number="6" name="parallel_analysis_execution">
+<step number="6" name="reflect_phase" cognitive_gate="wisdom_integration">
   <step_metadata>
     <prerequisites>
       agents_deployed: true

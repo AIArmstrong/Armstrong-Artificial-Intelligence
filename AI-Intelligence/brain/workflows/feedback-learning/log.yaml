@@ -1,0 +1,95 @@
+# Log Command Learning Patterns
+version: "1.0"
+context_signature: "log_command_learning_patterns_v1"
+relevance_threshold: 0.75
+last_updated: "2025-07-31T[CURRENT-TIME]"
+
+domains:
+  task_management:
+    patterns:
+      - pattern_id: "task_completion_verification"
+        severity: "critical"
+        frequency: 8
+        last_occurrence: "2025-07-16T00:10:00Z"
+        context_tags: ["task-status", "completion-detection", "user-frustration"]
+        description: "Repeatedly failing to verify task completion status against file system"
+        solution: "Always verify actual completion status against file system before presenting tasks to user"
+        effectiveness_score: 0.95
+        evidence: "14 out of 25 tasks incorrectly marked as pending (56% error rate)"
+        
+      - pattern_id: "task_persistence_gap"
+        severity: "high"
+        frequency: 3
+        last_occurrence: "2025-07-14T12:00:00Z"
+        context_tags: ["todowrite", "file-sync", "persistence"]
+        description: "TodoWrite tasks not synced to AAI tracking files"
+        solution: "Bridge TodoWrite tasks to AAI's file-based tracking system via /log command"
+        effectiveness_score: 0.90
+        evidence: "User feedback: tasks were not updated anywhere from /log command"
+
+  file_operations:
+    patterns:
+      - pattern_id: "protected_file_violation"
+        severity: "critical"
+        frequency: 5
+        last_occurrence: "2025-07-15T19:45:00Z"
+        context_tags: ["claude-md", "protected-files", "permission"]
+        description: "Always ask permission before editing Claude.md or other protected files"
+        solution: "ALWAYS request permission before editing any protected file"
+        effectiveness_score: 1.0
+        evidence: "Zero tolerance policy - user emphasized protection protocol"
+        
+      - pattern_id: "api_token_chunking"
+        severity: "high"
+        frequency: 4
+        last_occurrence: "2025-07-15T12:00:00Z"
+        context_tags: ["token-limits", "chunking", "large-operations"]
+        description: "Large file operations trigger API token limit errors"
+        solution: "Break large operations into smaller chunks to prevent API token errors"
+        effectiveness_score: 0.85
+        evidence: "Large file creation must be incremental, not single operations"
+
+routing_intelligence:
+  patterns:
+    - pattern_id: "intelligent_tag_generation"
+      frequency: 15
+      last_occurrence: "2025-07-31T[CURRENT-TIME]"
+      context_tags: ["routing", "classification", "almanac-integration"]
+      description: "AI classification generates optimal tags for routing decisions"
+      solution: "Use context analysis and almanac patterns for intelligent tagging"
+      effectiveness_score: 0.88
+      evidence: "Roman v3.0 Creative Determinism routing success"
+      
+    - pattern_id: "contradiction_detection"
+      frequency: 6
+      last_occurrence: "2025-07-14T[TIME]"
+      context_tags: ["openrouter", "conflict-detection", "queue-management"]
+      description: "OpenRouter integration for automatic contradiction detection"
+      solution: "Queue contradictions to brain/logs/queue.json for user resolution"
+      effectiveness_score: 0.75
+      evidence: "Fallback to keyword-based detection when API unavailable"
+
+learning_integration:
+  context_signatures:
+    - signature: "roman_v3_creative_determinism_execution"
+      relevance_score: 0.95
+      domain_alignment: ["task_management", "routing_intelligence", "system_validation"]
+      last_applied: "2025-07-31T[CURRENT-TIME]"
+      
+    - signature: "task_completion_detection_systematic"
+      relevance_score: 0.90
+      domain_alignment: ["task_management", "file_operations"]  
+      last_applied: "2025-07-16T00:10:00Z"
+      
+    - signature: "protected_file_protocol_enforcement"
+      relevance_score: 1.0
+      domain_alignment: ["file_operations", "security"]
+      last_applied: "2025-07-15T19:45:00Z"
+
+meta:
+  total_patterns: 8
+  critical_patterns: 3
+  high_priority_patterns: 2
+  learning_effectiveness: 0.87
+  pattern_evolution_rate: 0.15
+  next_review: "2025-08-15T[FUTURE-TIME]"

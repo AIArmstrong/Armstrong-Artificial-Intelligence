@@ -44,6 +44,24 @@
       "args": [
         "@upstash/context7-mcp@latest"
       ]
+    },
+    "notion": {
+      "command": "npx",
+      "args": ["-y", "@suekou/mcp-notion-server"],
+      "env": {
+        "NOTION_API_TOKEN": "${NOTION_API_TOKEN}"
+      }
+    },
+    "todoist": {
+      "command": "npx",
+      "args": ["-y", "@kydycode/todoist-mcp-server-ext@latest"],
+      "env": {
+        "TODOIST_API_TOKEN": "${TODOIST_API_TOKEN}"
+      }
+    },
+    "excalidraw": {
+      "command": "node",
+      "args": ["/mnt/c/Users/Brandon/AAI/Integrations/excalidraw-mcp/src/index.js"]
     }
   }
 }

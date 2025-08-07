@@ -18,16 +18,10 @@ from pathlib import Path
 from dataclasses import dataclass
 
 # Import AAI tag taxonomy system
-try:
-    import sys
-    from roman_config import get_path_config
-    path_config = get_path_config()
-    sys.path.append(path_config.modules_path)
-    from command_module_configs import CommandModuleConfig
-    TAG_SYSTEM_AVAILABLE = True
-except ImportError:
-    TAG_SYSTEM_AVAILABLE = False
-    print("⚠️ Tag system not fully available")
+import sys
+sys.path.append('/mnt/c/Users/Brandon/AAI/AI-Intelligence/brain/modules/foundation_layer')
+from command_module_configs import CommandModuleConfig
+TAG_SYSTEM_AVAILABLE = True
 
 
 @dataclass

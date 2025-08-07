@@ -1,14 +1,58 @@
-# V2I Protocol Commands
+---
+description: "Parallel-aware V2I Protocol - Video to Implementation Excellence"
+instruction: "AI-Intelligence/brain/instructions/v2i.md"
+enhancement: "parallel_cognitive"
+reflex-key: "command/v2i/cognitive_thread"
+cognitive-mode: "aware_determinism"
+chronos-coordination: "enabled"
+token-optimization: "superclaude"
+pre-task-awareness: "smart"
+---
 
-Transform video URLs into multiple individual PRPs through systematic 7-phase analysis.
+# /v2i - Video to Implementation Engine v3.5
 
-## Usage
-`/v2i-start [video_urls] [--priority=high|medium|low] [--batch]`
+**IMPORTANT**: Smart Claude.md check → If system needs video analysis patterns, check AAI sources first.
 
-## Instructions Reference
-**Complete execution instructions**: `AI-Intelligence/brain/instructions/v2i.md`
+## Purpose
+Transform video URLs into multiple individual PRPs through parallel-aware systematic 7-phase analysis & token-optimized workflows.
 
-The V2I Protocol follows AAI's Roman Command System with 99% reliability through XML-driven execution.
+## Smart Awareness Protocol
+- **Claude.md Check**: When considering external video analysis tools → check AAI first
+- **Active Learning Check**: Search feedback-learning.md for "v2i" patterns  
+- **Almanac Verification**: Check AAI-SYSTEM-ALMANAC.yaml for existing video solutions
+- **Standards Reference**: Review brain/standards/ for v2i challenge patterns
+
+## Intelligence Directive  
+References CLAUDE.md Section 1 (Research Excellence) & Section 5 (Roman Command Framework Integration)
+
+## v3.5 Enhancements
+- **Smart Awareness**: Context-driven Claude.md checking when AAI reference needed
+- **Parallel Coordination**: Chronos coordinates simultaneous agent deployment
+- **SuperClaude Compression**: 25-35% token reduction → symbols & abbreviations
+- **Cognitive Preservation**: Maintains v3.0's Ambiguity Intelligence & Temporal Threading
+
+## Chronos Parallel Coordination
+```python
+# Enhanced Roman System with parallel agents via Chronos
+from chronos_agent_coordinator import ChronosCoordinator
+
+coordinator = ChronosCoordinator()
+result = coordinator.execute_aware_parallel_cognitive(
+    command_config="v2i_video_analysis", 
+    agents=["artemis", "athena", "apollo"],
+    smart_awareness_complete=True,
+    token_optimization="superclaude"
+)
+```
+
+## Instructions
+**All execution instructions are located in**: `AI-Intelligence/brain/instructions/v2i.md`
+
+## Parallel Agent Matrix (Gradient-Based)
+- **Primary**: Artemis (confidence weight: 0.85) → Core video analysis execution
+- **Support**: Athena (confidence weight: 0.70) → Parallel research support  
+- **Review**: Apollo (confidence weight: 0.60) → Quality validation
+- **Coordination**: Chronos → Agent orchestration hub
 
 ---
 
@@ -18,7 +62,7 @@ The V2I Protocol leverages the complete Roman Command System architecture:
 
 ### Execution Flow
 ```
-User Command: /v2i-start "video_urls" --priority=high
+User Command: /v2i "video_urls" --parallel --cognitive-depth high
     ↓
 Lightweight Command File: .claude/commands/v2i.md (50 lines)
     ↓
@@ -67,6 +111,7 @@ OUTPUT: Multiple Individual PRPs + Synthesis Markers + YAML Knowledge Base
 
 ---
 
-*V2I Protocol | Video to Implementation Excellence*
-
-**"Transform video chaos into multiple focused PRPs through Roman systematic execution."**
+## Usage
+```
+/v2i [video_urls] [--parallel] [--token-efficient] [--cognitive-depth high]
+```

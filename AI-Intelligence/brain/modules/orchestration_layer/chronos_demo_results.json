@@ -1,0 +1,10 @@
+{
+  "timestamp": "2025-08-06T11:56:06.204589",
+  "tasks_executed": 2,
+  "total_tokens": 13751,
+  "compression_active": false,
+  "agent_utilization": {
+    "artemis": 7468,
+    "dionysus": 6283
+  }
+}

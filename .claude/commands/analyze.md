@@ -1,60 +1,60 @@
 ---
-description: "Execute comprehensive code analysis with multi-agent deployment"
+description: "Parallel-aware comprehensive code analysis with multi-agent deployment"
 instruction: "AI-Intelligence/brain/instructions/analyze.md"
-enhancement: "supreme"
+enhancement: "parallel_cognitive"
+reflex-key: "command/analyze/cognitive_thread"
+cognitive-mode: "aware_determinism"
+chronos-coordination: "enabled"
+token-optimization: "superclaude"
+pre-task-awareness: "smart"
 ---
 
-# /analyze - Supreme Code Analysis
+# /analyze - Parallel Analysis Engine v3.5
 
-**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+**IMPORTANT**: Smart Claude.md check → If system needs analysis patterns, check AAI sources first.
 
 ## Purpose
-Execute comprehensive code analysis with multi-agent deployment and Roman Command System reliability.
+Execute comprehensive analysis with parallel agent coordination & token-optimized workflows.
 
-## Roman Command System Integration
+## Smart Awareness Protocol
+- **Claude.md Check**: When considering external analysis tools → check AAI first
+- **Active Learning Check**: Search feedback-learning.md for "analyze" patterns  
+- **Almanac Verification**: Check AAI-SYSTEM-ALMANAC.yaml for existing analysis solutions
+- **Standards Reference**: Review brain/standards/ for analysis challenge patterns
+
+## Intelligence Directive
+References CLAUDE.md Section 1 (Research Excellence) & Section 2 (Architectural Intelligence)
+
+## v3.5 Enhancements
+- **Smart Awareness**: Context-driven Claude.md checking when AAI reference needed
+- **Parallel Coordination**: Chronos coordinates simultaneous agent deployment
+- **SuperClaude Compression**: 25-35% token reduction → symbols & abbreviations
+- **Cognitive Preservation**: Maintains v3.0's Ambiguity Intelligence & Temporal Threading
+
+## Chronos Parallel Coordination
 ```python
-# Automatic Roman System activation for /analyze command
-import sys
-sys.path.append('/mnt/c/Users/Brandon/AAI/brain/modules')
+# Enhanced Roman System with parallel agents via Chronos
+from chronos_agent_coordinator import ChronosCoordinator
 
-# Import the launcher for proper execution
-from roman_command_launcher import launch_roman_command
-
-# Get command arguments from Claude's context
-import re
-args = globals().get('ARGS', '')
-command_string = f"/analyze {args}" if args else "/analyze"
-
-# Execute through Roman system
-result = launch_roman_command(command_string)
-
-# Display results
-if result['success']:
-    print(f"🚀 Roman Analysis Completed:")
-    print(f"   ✅ Success: {result['success']}")
-    print(f"   🤖 Agents Deployed: {result.get('agents_spawned', 0)}")
-    print(f"   🧠 Intelligence Layers: {result.get('intelligence_layers', 0)}")
-    print(f"   ⚡ Token Efficiency: {result.get('tokens_used', 0)} tokens used")
-    print(f"   ⏱️ Execution Time: {result.get('execution_time', 0):.2f}s")
-    
-    if result.get('recommendations'):
-        print("   💡 Recommendations:")
-        for rec in result['recommendations']:
-            print(f"      {rec}")
-else:
-    print(f"❌ Roman Analysis Failed: {result.get('error', 'Unknown error')}")
+coordinator = ChronosCoordinator()
+result = coordinator.execute_aware_parallel_cognitive(
+    command_config, 
+    agents=["athena", "artemis", "hephaestus"],
+    smart_awareness_complete=True,
+    token_optimization="superclaude"
+)
 ```
 
 ## Instructions
 **All execution instructions are located in**: `AI-Intelligence/brain/instructions/analyze.md`
 
-This command now uses the Roman Command System with:
-- ✅ Real OpenRouter agent deployment (not mock)
-- ✅ Smart Module Loading based on command context  
-- ✅ 90%+ token savings vs Task tool calls
-- ✅ Sophisticated ottomator-agents from your infrastructure
+## Parallel Agent Matrix (Gradient-Based)
+- **Primary**: Athena (confidence weight: 0.85) → Core analysis execution
+- **Support**: Artemis (confidence weight: 0.70) → Parallel research support  
+- **Review**: Hephaestus (confidence weight: 0.60) → Quality validation
+- **Coordination**: Chronos → Agent orchestration hub
 
 ## Usage
 ```
-/analyze [target] [--focus security|performance|architecture|comprehensive]
+/analyze [target] [--parallel] [--token-efficient] [--cognitive-depth high]
 ```

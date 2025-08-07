@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell House Needing Major Repairs - No Fixes Required | Hearth & Home</title>
+    <meta name="description" content="House needs expensive repairs? We buy houses as-is with major repair needs. No renovations required - get cash for your fixer-upper.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/modern-hearth.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-brand">
+                <i class="fas fa-home nav-brand-icon"></i>
+                <span class="nav-brand-text">Hearth & Home</span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="../about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="../how-it-works.html" class="nav-link">How It Works</a></li>
+                    <li class="nav-item"><a href="../why-choose-us.html" class="nav-link">Why Choose Us</a></li>
+                    <li class="nav-item"><a href="repairs.html" class="nav-link active">Major Repairs</a></li>
+                </ul>
+                
+                <div class="nav-cta">
+                    <a href="../index.html#home" class="btn btn-primary">
+                        <i class="fas fa-tools"></i> Get As-Is Offer
+                    </a>
+                </div>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero hero-secondary">
+        <div class="hero-background" data-parallax="0.3">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <div class="hero-text" data-reveal data-delay="200">
+                <h1 class="hero-title">Sell Your House That Needs Major Repairs</h1>
+                <p class="hero-subtitle">Don't spend thousands fixing a house you're selling anyway. We buy houses in any condition and handle all repairs ourselves - you get cash without lifting a finger.</p>
+                
+                <div class="repair-benefits">
+                    <div class="repair-benefit">
+                        <i class="fas fa-dollar-sign"></i>
+                        <span><strong>No</strong> repair costs</span>
+                    </div>
+                    <div class="repair-benefit">
+                        <i class="fas fa-tools"></i>
+                        <span><strong>Any</strong> condition</span>
+                    </div>
+                    <div class="repair-benefit">
+                        <i class="fas fa-handshake"></i>
+                        <span><strong>Fair</strong> as-is price</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-form" data-reveal data-delay="400">
+                <div class="form-card glass">
+                    <h3>Get Your As-Is Cash Offer</h3>
+                    <p>No matter what condition, we'll make a fair offer</p>
+                    
+                    <form id="repair-help-form" class="offer-form">
+                        <div class="form-group">
+                            <label for="property-address">Property Address</label>
+                            <input type="text" id="property-address" name="address" placeholder="123 Main St, City, TX" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="repair-category">Primary Repair Issue</label>
+                            <select id="repair-category" name="repairCategory" required>
+                                <option value="">Select main issue</option>
+                                <option value="roof-damage">Roof damage or leaks</option>
+                                <option value="foundation-issues">Foundation problems</option>
+                                <option value="electrical-problems">Electrical issues</option>
+                                <option value="plumbing-problems">Plumbing problems</option>
+                                <option value="hvac-failure">HVAC system failure</option>
+                                <option value="water-damage">Water damage</option>
+                                <option value="fire-damage">Fire or smoke damage</option>
+                                <option value="multiple-issues">Multiple major issues</option>
+                                <option value="complete-renovation">Needs complete renovation</option>
+                                <option value="other">Other major repairs</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="full-name">Your Name</label>
+                                <input type="text" id="full-name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="repair-estimate">Estimated Repair Cost (if known)</label>
+                            <select id="repair-estimate" name="repairEstimate">
+                                <option value="">Not sure</option>
+                                <option value="under-5k">Under $5,000</option>
+                                <option value="5k-15k">$5,000 - $15,000</option>
+                                <option value="15k-30k">$15,000 - $30,000</option>
+                                <option value="30k-50k">$30,000 - $50,000</option>
+                                <option value="over-50k">Over $50,000</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block btn-magnetic">
+                            <i class="fas fa-calculator"></i>
+                            Get My As-Is Cash Offer
+                        </button>
+                        
+                        <p class="form-disclaimer">
+                            <i class="fas fa-shield-alt"></i>
+                            No matter the condition, we make fair offers based on current value.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Understanding Repair Challenges -->
+    <section class="repair-understanding">
+        <div class="container">
+            <div class="section-header text-center" data-reveal>
+                <h2>We Understand Expensive Home Repairs</h2>
+                <p class="lead">Facing major repair costs is overwhelming, especially when you're planning to sell anyway. You shouldn't have to pay to fix someone else's future home.</p>
+            </div>
+            
+            <div class="understanding-content" data-reveal>
+                <div class="empathy-text">
+                    <div class="empathy-section">
+                        <h3><i class="fas fa-tools"></i> The Repair Dilemma</h3>
+                        <p>Nothing is more frustrating than getting a $25,000 repair estimate on a house you want to sell. Traditional real estate advice says "fix it to sell it," but that means you're investing in someone else's future home while carrying the financial risk that improvements might not increase the sale price dollar-for-dollar.</p>
+                        
+                        <p>The stress compounds when you realize repairs often lead to more repairs. That "simple" roof fix reveals electrical issues. The plumbing update exposes foundation problems. Before you know it, your budget has doubled and your timeline has stretched for months.</p>
+                    </div>
+                    
+                    <div class="common-repair-problems">
+                        <h3><i class="fas fa-exclamation-triangle"></i> Why Fixing Before Selling Is Risky</h3>
+                        <div class="problems-grid">
+                            <div class="problem-item">
+                                <i class="fas fa-dollar-sign"></i>
+                                <h4>Cost Overruns</h4>
+                                <p>Repairs always cost more than estimated. That $10K project becomes $18K when contractors find additional problems.</p>
+                            </div>
+                            
+                            <div class="problem-item">
+                                <i class="fas fa-clock"></i>
+                                <h4>Timeline Delays</h4>
+                                <p>Contractors are busy, materials are backordered, and weather delays projects. What should take 3 weeks takes 3 months.</p>
+                            </div>
+                            
+                            <div class="problem-item">
+                                <i class="fas fa-chart-line"></i>
+                                <h4>Poor ROI</h4>
+                                <p>Most repairs don't add dollar-for-dollar value. You might spend $20K and only increase sale price by $12K.</p>
+                            </div>
+                            
+                            <div class="problem-item">
+                                <i class="fas fa-hammer"></i>
+                                <h4>Quality Concerns</h4>
+                                <p>Rushed repairs to sell quickly often result in cut corners, which smart buyers will notice and negotiate down.</p>
+                            </div>
+                            
+                            <div class="problem-item">
+                                <i class="fas fa-home"></i>
+                                <h4>Living in Construction</h4>
+                                <p>Major repairs mean living in a construction zone, dealing with contractors, noise, dust, and disrupted routines.</p>
+                            </div>
+                            
+                            <div class="problem-item">
+                                <i class="fas fa-search"></i>
+                                <h4>Buyer Skepticism</h4>
+                                <p>Buyers often assume recent repairs hide bigger problems, leading to additional inspection demands.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="repair-stats glass">
+                    <h3>Our As-Is Purchase Experience</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number" data-counter="300+">0+</div>
+                            <div class="stat-label">Fixer-Uppers Purchased</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-counter="$18K">$0K</div>
+                            <div class="stat-label">Average Repair Costs Saved</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-counter="4.5M+">$0M+</div>
+                            <div class="stat-label">Total Repair Costs We've Absorbed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-counter="85%">0%</div>
+                            <div class="stat-label">Of Sellers Come Out Ahead</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Types of Repairs We Handle -->
+    <section class="repair-types">
+        <div class="container">
+            <div class="section-header text-center" data-reveal>
+                <h2>We Buy Houses With Any Repair Issues</h2>
+                <p>No matter what's wrong with your house, we've seen it before and can make a fair offer.</p>
+            </div>
+            
+            <div class="repair-categories-grid" data-reveal>
+                <div class="repair-category-card card-3d">
+                    <div class="category-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Structural Issues</h3>
+                    <div class="category-examples">
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Foundation cracks or settling</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Sagging floors or ceiling</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Structural beam problems</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Load-bearing wall issues</span>
+                        </div>
+                    </div>
+                    <div class="typical-costs glass">
+                        <p><strong>Typical Fix Cost:</strong> $15,000 - $50,000+</p>
+                    </div>
+                </div>
+                
+                <div class="repair-category-card card-3d">
+                    <div class="category-icon">
+                        <i class="fas fa-umbrella"></i>
+                    </div>
+                    <h3>Roofing Problems</h3>
+                    <div class="category-examples">
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Major leaks or water damage</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Missing or damaged shingles</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Complete roof replacement needed</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Storm or hail damage</span>
+                        </div>
+                    </div>
+                    <div class="typical-costs glass">
+                        <p><strong>Typical Fix Cost:</strong> $8,000 - $25,000</p>
+                    </div>
+                </div>
+                
+                <div class="repair-category-card card-3d">
+                    <div class="category-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Electrical & HVAC</h3>
+                    <div class="category-examples">
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Outdated electrical panels</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Faulty wiring throughout house</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>HVAC system failure</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>No heating or cooling</span>
+                        </div>
+                    </div>
+                    <div class="typical-costs glass">
+                        <p><strong>Typical Fix Cost:</strong> $10,000 - $30,000</p>
+                    </div>
+                </div>
+                
+                <div class="repair-category-card card-3d">
+                    <div class="category-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h3>Plumbing & Water Damage</h3>
+                    <div class="category-examples">
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Burst pipes or slab leaks</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Sewer line replacement</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Flood or water damage</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Mold remediation needed</span>
+                        </div>
+                    </div>
+                    <div class="typical-costs glass">
+                        <p><strong>Typical Fix Cost:</strong> $5,000 - $35,000</p>
+                    </div>
+                </div>
+                
+                <div class="repair-category-card card-3d">
+                    <div class="category-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Fire & Damage Recovery</h3>
+                    <div class="category-examples">
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Fire or smoke damage</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Insurance claim complications</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Vandalism or break-in damage</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Storm or natural disaster damage</span>
+                        </div>
+                    </div>
+                    <div class="typical-costs glass">
+                        <p><strong>Typical Fix Cost:</strong> $20,000 - $75,000+</p>
+                    </div>
+                </div>
+                
+                <div class="repair-category-card card-3d">
+                    <div class="category-icon">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <h3>Cosmetic & Full Renovation</h3>
+                    <div class="category-examples">
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Outdated kitchens and bathrooms</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Flooring throughout house</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Interior paint and updates</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-check"></i>
+                            <span>Complete gut renovation needed</span>
+                        </div>
+                    </div>
+                    <div class="typical-costs glass">
+                        <p><strong>Typical Fix Cost:</strong> $30,000 - $100,000+</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="repair-success-stories">
+        <div class="container">
+            <div class="section-header text-center" data-reveal>
+                <h2>Real As-Is Sales Success Stories</h2>
+                <p>These Texas homeowners saved thousands by selling as-is instead of fixing first.</p>
+            </div>
+            
+            <div class="success-stories-grid" data-reveal>
+                <div class="story-detailed glass">
+                    <div class="story-header">
+                        <div class="story-family">
+                            <h3>The Thompson Family - Garland, TX</h3>
+                            <div class="story-situation">
+                                <i class="fas fa-home"></i>
+                                <span>Foundation Problems</span>
+                            </div>
+                        </div>
+                        <div class="story-timeline">
+                            <span class="timeline-badge">$35K Repairs Avoided</span>
+                        </div>
+                    </div>
+                    
+                    <div class="story-challenge">
+                        <h4>The Challenge:</h4>
+                        <p>"We noticed cracks in our foundation and doors that wouldn't close properly. Three foundation companies gave us estimates between $28,000-$42,000 for repairs. Our real estate agent said we'd have to fix it before selling, but we didn't have that kind of money upfront."</p>
+                    </div>
+                    
+                    <div class="story-solution">
+                        <h4>Our Solution:</h4>
+                        <ul>
+                            <li>Evaluated the foundation issues with our structural engineer</li>
+                            <li>Calculated fair market value considering repair needs</li>
+                            <li>Made cash offer that netted them more than traditional sale after repairs</li>
+                            <li>Closed in 12 days with zero out-of-pocket costs</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="story-outcome">
+                        <h4>The Outcome:</h4>
+                        <div class="outcome-grid">
+                            <div class="outcome-item">
+                                <i class="fas fa-dollar-sign"></i>
+                                <div>
+                                    <strong>$35,000 Saved</strong>
+                                    <span>No foundation repair costs</span>
+                                </div>
+                            </div>
+                            <div class="outcome-item">
+                                <i class="fas fa-calculator"></i>
+                                <div>
+                                    <strong>$8,000 More</strong>
+                                    <span>Than net after traditional sale</span>
+                                </div>
+                            </div>
+                            <div class="outcome-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <div>
+                                    <strong>12 Days</strong>
+                                    <span>From offer to closing</span>
+                                </div>
+                            </div>
+                            <div class="outcome-item">
+                                <i class="fas fa-home"></i>
+                                <div>
+                                    <strong>Zero Stress</strong>
+                                    <span>No contractors or construction</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <blockquote class="story-quote">
+                        "Hearth & Home turned our biggest financial worry into our easiest real estate experience. We actually made more money selling as-is than we would have after paying for foundation repairs, realtor fees, and carrying costs during a long traditional sale."
+                        <cite>- Mark Thompson</cite>
+                    </blockquote>
+                </div>
+                
+                <div class="additional-stories">
+                    <div class="mini-story glass">
+                        <div class="mini-header">
+                            <h4>Sarah M. - Arlington, TX</h4>
+                            <span class="situation-tag">HVAC Failure</span>
+                        </div>
+                        <p>"AC died in July and needed full replacement. Instead of spending $12K in Texas summer heat, Hearth & Home bought my house as-is."</p>
+                        <div class="mini-outcome">
+                            <span><strong>Result:</strong> $12K saved, cool closing in 10 days</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mini-story glass">
+                        <div class="mini-header">
+                            <h4>Carlos & Elena V. - El Paso, TX</h4>
+                            <span class="situation-tag">Roof Damage</span>
+                        </div>
+                        <p>"Hail storm damaged our roof. Insurance only covered part. Rather than fight for more coverage, we sold as-is and moved on."</p>
+                        <div class="mini-outcome">
+                            <span><strong>Result:</strong> No insurance hassles, quick resolution</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cost Comparison -->
+    <section class="cost-comparison">
+        <div class="container">
+            <div class="section-header text-center" data-reveal>
+                <h2>Fix First vs. Sell As-Is: The Real Numbers</h2>
+                <p>Here's what the math actually looks like when you run the numbers honestly.</p>
+            </div>
+            
+            <div class="comparison-scenarios" data-reveal>
+                <div class="scenario-example glass">
+                    <h3>Example: House Worth $250,000 - Needs $20,000 in Repairs</h3>
+                    
+                    <div class="comparison-columns">
+                        <div class="column traditional">
+                            <div class="column-header">
+                                <h4>Fix First, Then Sell Traditional</h4>
+                            </div>
+                            <div class="calculation">
+                                <div class="calc-line">
+                                    <span>Estimated Sale Price (after repairs):</span>
+                                    <span class="amount">$250,000</span>
+                                </div>
+                                <div class="calc-line negative">
+                                    <span>Repair Costs (always go over):</span>
+                                    <span class="amount">-$25,000</span>
+                                </div>
+                                <div class="calc-line negative">
+                                    <span>Realtor Commissions (6%):</span>
+                                    <span class="amount">-$15,000</span>
+                                </div>
+                                <div class="calc-line negative">
+                                    <span>Closing Costs:</span>
+                                    <span class="amount">-$3,000</span>
+                                </div>
+                                <div class="calc-line negative">
+                                    <span>Carrying Costs (6 months):</span>
+                                    <span class="amount">-$4,500</span>
+                                </div>
+                                <div class="calc-total">
+                                    <strong>Net to You: $202,500</strong>
+                                </div>
+                                <div class="timeline-note">
+                                    <p>Timeline: 8-12 months total</p>
+                                    <p>Stress Level: High</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="column hearth highlight">
+                            <div class="column-header">
+                                <h4>Sell As-Is to Hearth & Home</h4>
+                            </div>
+                            <div class="calculation">
+                                <div class="calc-line">
+                                    <span>Our As-Is Cash Offer:</span>
+                                    <span class="amount">$205,000</span>
+                                </div>
+                                <div class="calc-line">
+                                    <span>Repair Costs:</span>
+                                    <span class="amount">$0</span>
+                                </div>
+                                <div class="calc-line">
+                                    <span>Commissions:</span>
+                                    <span class="amount">$0</span>
+                                </div>
+                                <div class="calc-line">
+                                    <span>Closing Costs:</span>
+                                    <span class="amount">$0</span>
+                                </div>
+                                <div class="calc-line">
+                                    <span>Carrying Costs:</span>
+                                    <span class="amount">$0</span>
+                                </div>
+                                <div class="calc-total highlight">
+                                    <strong>Net to You: $205,000</strong>
+                                </div>
+                                <div class="timeline-note">
+                                    <p>Timeline: 2 weeks</p>
+                                    <p>Stress Level: Minimal</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="comparison-result">
+                        <div class="result-summary glass">
+                            <h4>The Bottom Line:</h4>
+                            <p><strong>You make $2,500 MORE selling as-is</strong>, save 6+ months of time, avoid construction stress, and get guaranteed closing.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content glass" data-reveal>
+                <div class="cta-text">
+                    <h2>Don't Pay to Fix Someone Else's House</h2>
+                    <p>Stop stressing about repair costs and get a fair cash offer for your house exactly as it sits today. No fixes, no fees, no surprises.</p>
+                    
+                    <div class="cta-benefits">
+                        <div class="benefit">
+                            <i class="fas fa-check"></i>
+                            <span>Buy in any condition</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-check"></i>
+                            <span>No repair costs to you</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-check"></i>
+                            <span>Fair as-is market value</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-check"></i>
+                            <span>Close in 2 weeks</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cta-actions">
+                    <a href="../index.html#home" class="btn btn-primary btn-large btn-magnetic">
+                        <i class="fas fa-calculator"></i>
+                        Get My As-Is Cash Offer
+                    </a>
+                    <a href="tel:+1-555-HEARTH" class="btn btn-secondary btn-large">
+                        <i class="fas fa-phone"></i>
+                        Discuss My Repair Situation
+                    </a>
+                </div>
+                
+                <div class="condition-note">
+                    <i class="fas fa-info-circle"></i>
+                    <p>We've purchased houses needing $100K+ in repairs. No matter the condition, we can make a fair offer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-home"></i>
+                        <span>Hearth & Home</span>
+                    </div>
+                    <p>We buy houses fast for cash. Family-owned, community-focused, and committed to helping you transition to your next chapter.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Major Repairs</h4>
+                    <ul>
+                        <li><a href="repairs.html">Sell As-Is</a></li>
+                        <li><a href="../how-it-works.html">Our Process</a></li>
+                        <li><a href="../why-choose-us.html">Why Choose Us</a></li>
+                        <li><a href="../about.html">Our Team</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-services">
+                    <h4>Other Situations</h4>
+                    <ul>
+                        <li><a href="foreclosure.html">Foreclosure</a></li>
+                        <li><a href="divorce.html">Divorce</a></li>
+                        <li><a href="inherited.html">Inherited Properties</a></li>
+                        <li><a href="relocation.html">Job Relocation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>(555) HEARTH</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@hearthandhomeTX.com</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy; 2024 Hearth & Home. All rights reserved.</p>
+                    <div class="footer-legal-links">
+                        <a href="/privacy-policy">Privacy Policy</a>
+                        <a href="/terms-of-service">Terms of Service</a>
+                        <a href="/disclaimer">Disclaimer</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../scripts/main.js"></script>
+    <script src="../scripts/modern-animations.js"></script>
+</body>
+</html>

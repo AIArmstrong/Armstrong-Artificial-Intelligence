@@ -1,0 +1,1 @@
+"""Integration tests for WRE system workflows and external integrations."""

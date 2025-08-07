@@ -1,60 +1,121 @@
 ---
-description: "Implementation Instructions for AAI Roman System Expert Feature Development"
-version: 1.0
+description: "Enhanced v3.5 Implementation Instructions with Parallel Agent Coordination"
+version: 3.5
 encoding: UTF-8
 command: implement
 intelligence_profile: [MEMORY, FOUNDATION, TOOL_SELECTION, ARCHITECTURE, REASONING]
 creative_cortex_profile: [Expert_Persona_Activation, MCP_Coordination, Quality_Validation]
+chronos_coordination: enabled
+token_optimization: superclaude
+pre_task_awareness: smart
 ---
 
 # Implementation Instructions
 
-<roman_instruction>
-<ai_meta>
-  <parsing_rules>
-    Process XML blocks first for structured data
-    Execute instructions in sequential order
-    Load Claude.md before ANY execution
-    Update dashboard after EVERY step
-    Use blocking validations for critical checkpoints
-    Activate expert personas based on technology context
-  </parsing_rules>
-  <aai_intelligence>
-    - MEMORY: Recall successful implementation patterns and anti-patterns
-    FOUNDATION: Quality validation and structural analysis for clean code
-    TOOL_SELECTION: Optimal tool orchestration for development workflows
-    ARCHITECTURE: System design patterns and modular development principles
-    REASONING: Step-by-step implementation logic with confidence scoring
-  </aai_intelligence>
-  <creative_cortex>
-    Expert_Persona_Activation: Context-aware persona selection (Frontend, Backend, Security, etc.)
-    MCP_Coordination: Intelligent coordination with Magic, Context7, Sequential MCPs
-    Quality_Validation: Multi-layer code quality and security validation
-  </creative_cortex>
-  <standards_integration>
-    Load AI-Intelligence/brain/configs/command-protocols.md for execution rules
-    - Apply AI-Intelligence/brain/configs/validation-gates.md for checkpoint definitions
-    - Reference AI-Intelligence/brain/configs/error-templates.md for consistent messaging
-    - Follow AI-Intelligence/brain/configs/intelligence-defaults.md for smart module loading
-    - Enable AI-Intelligence/brain/standards/hephaestus-forge/forge-standards-core.md for B-MAD compliance
-  </standards_integration>
+<?xml version="1.0" encoding="UTF-8"?>
+<roman_instruction xmlns:aai="http://aai.system/commands"
+                  xmlns:cognitive="http://aai.system/cognitive"
+                  xmlns:chronos="http://aai.system/chronos"
+                  xmlns:reflex="http://aai.system/reflex">
+  
+  <ai_meta>
+    <parsing_rules>
+      Process XML blocks first for structured data
+      Execute instructions in sequential order
+      Smart Claude.md checking: Only when system may need AAI source reference
+      Use blocking validations for critical checkpoints
+      Claude spawns agents, Chronos coordinates them
+      Apply SuperClaude compression throughout
+    </parsing_rules>
+    <command>/implement</command>
+    <command_id>roman.implement.v3.5</command_id>
+    <cognitive_mode>aware_determinism</cognitive_mode>
+    <reflex_key>command/implement/cognitive_thread</reflex_key>
+    <chronos_coordination>enabled</chronos_coordination>
+    <token_optimization>superclaude</token_optimization>
+    <pre_task_awareness>smart</pre_task_awareness>
+  </ai_meta>
+  
+  <aware_determinism_flow>
+    <phase name="prepare" cognitive_gate="pre_task_awareness">
+      <claude_md_check required="true" />
+      <active_learning_check location="/AI-Intelligence/brain/workflows/feedback-learning.md" 
+                           search_pattern="implement|command/implement" />
+      <almanac_verification location="/mnt/c/Users/Brandon/AAI/Documentation/core-guides/AAI-SYSTEM-ALMANAC.yaml" />
+      <standards_reference location="/AI-Intelligence/brain/standards/" />
+    </phase>
+    <phase name="validate" cognitive_gate="truth_assessment" />
+    <phase name="recall" cognitive_gate="pattern_recognition" />
+    <phase name="coordinate" cognitive_gate="parallel_orchestration" chronos="true" />
+    <phase name="execute" cognitive_gate="parallel_execution" />
+    <phase name="reflect" cognitive_gate="wisdom_integration" />
+  </aware_determinism_flow>
+  
+  <chronos_coordination>
+    <coordination_model>
+      <spawning>claude_only</spawning>
+      <management>chronos_coordinates</management>
+      <communication>direct_handoff</communication>
+    </coordination_model>
+    <agent_deployment mode="parallel">
+      <primary_agent role="execution" confidence_weight="0.85" />
+      <support_agent role="research" confidence_weight="0.70" />
+      <review_agent role="validation" confidence_weight="0.60" />
+    </agent_deployment>
+    <superclaude_compression>
+      <symbols>→ ⇒ ✅ ❌ ⚡ ‖ &</symbols>
+      <abbreviations>cfg→configuration, impl→implementation, exec→execution</abbreviations>
+      <elimination>articles, verbose_status, redundant_context</elimination>
+      <target_reduction>25-35%</target_reduction>
+    </superclaude_compression>
+  </chronos_coordination>
+  
+  <cognitive_preservation>
+    <ambiguity_intelligence enabled="true" />
+    <temporal_threading enabled="true" />
+    <reflex_preparation enabled="true" />
+  </cognitive_preservation>
+
+  <reflex_learning_integration>
+    <smart_awareness_protocol>
+      <claude_md_check>
+        <trigger>when_system_thinks_aai_reference_needed</trigger>
+        <condition>if_considering_external_source → check_aai_first</condition>
+        <location>/mnt/c/Users/Brandon/AAI/CLAUDE.md</location>
+      </claude_md_check>
+      <active_learning_check>
+        <location>/AI-Intelligence/brain/workflows/feedback-learning.md</location>
+        <search_pattern>implement|command/implement</search_pattern>
+        <apply>historical_insights, innovations, tension_point_awareness, blindspot_prevention</apply>
+      </active_learning_check>
+    </smart_awareness_protocol>
+    <post_execution_capture>
+      <timing>immediately_after_execution</timing>
+      <location>/AI-Intelligence/brain/workflows/feedback-learning.md</location>
+      <template>
+        <insight>What surprised you or clarified the problem structure?</insight>
+        <innovation>What unconventional angle improved your output?</innovation>
+        <tension_point>What felt ambiguous, risky, or unclear but might hold value?</tension_point>
+        <blindspot_alert>What did you dismiss that might be worth re-checking?</blindspot_alert>
+      </template>
+    </post_execution_capture>
+  </reflex_learning_integration>
+
 </ai_meta>
 
 <process_flow>
 
-<step number="1" name="system_initialization">
+<step number="1" name="prepare_phase" cognitive_gate="pre_task_awareness">
   <step_metadata>
     <prerequisites>
-      <claude_md_loaded>true</claude_md_loaded>
-      <standards_loaded>true</standards_loaded>
-      <dashboard_current>true</dashboard_current>
-      <user_input_validated>true</user_input_validated>
-      <model_selection_verified>true</model_selection_verified>
-      <tool_usage_compliance>true</tool_usage_compliance>
+      <claude_md_check>smart</claude_md_check>
+      <active_learning_check>mandatory</active_learning_check>
+      <almanac_verification>mandatory</almanac_verification>
+      <standards_reference>mandatory</standards_reference>
     </prerequisites>
     <validation>blocking</validation>
-    <creates>system_context</creates>
-    <timeout>30_seconds</timeout>
+    <creates>awareness_context</creates>
+    <timeout>45_seconds</timeout>
   </step_metadata>
   
   <prerequisite_validation>

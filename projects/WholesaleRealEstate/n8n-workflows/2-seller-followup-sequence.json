@@ -1,0 +1,320 @@
+{
+  "name": "WRE Seller Follow-up Sequence",
+  "nodes": [
+    {
+      "parameters": {
+        "triggerTimes": {
+          "item": [
+            {
+              "hour": 9,
+              "minute": 0
+            }
+          ]
+        }
+      },
+      "name": "Daily Trigger",
+      "type": "n8n-nodes-base.cron",
+      "typeVersion": 1,
+      "position": [250, 300],
+      "id": "daily-trigger"
+    },
+    {
+      "parameters": {
+        "resource": "contact",
+        "operation": "getAll",
+        "filters": {
+          "properties": [
+            {
+              "propertyName": "hs_lead_status", 
+              "operator": "EQ",
+              "value": "NEW"
+            }
+          ]
+        }
+      },
+      "name": "Get New Leads",
+      "type": "n8n-nodes-base.hubspot",
+      "typeVersion": 1,
+      "position": [450, 300],
+      "id": "get-new-leads"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "dateTime": [
+            {
+              "value1": "={{$json.createdate}}",
+              "operation": "after",
+              "value2": "={{DateTime.now().minus({ days: 1 }).toISO()}}"
+            }
+          ]
+        }
+      },
+      "name": "Filter Recent Leads",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [650, 300],
+      "id": "filter-recent-leads"
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "seller_name",
+              "value": "={{$json.firstname}} {{$json.lastname}}"
+            },
+            {
+              "name": "phone_number",
+              "value": "={{$json.phone}}"
+            },
+            {
+              "name": "property_address", 
+              "value": "={{$json.property_address}}"
+            },
+            {
+              "name": "estimated_value",
+              "value": "={{$json.estimated_value}}"
+            },
+            {
+              "name": "contact_id",
+              "value": "={{$json.id}}"
+            }
+          ]
+        }
+      },
+      "name": "Prepare Contact Data",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [850, 200],
+      "id": "prepare-contact-data"
+    },
+    {
+      "parameters": {
+        "phoneNumberId": "{{$env.WHATSAPP_PHONE_NUMBER_ID}}",
+        "to": "={{$json.phone_number}}",
+        "messageType": "text",
+        "message": "Hi {{$json.seller_name}}! =K This is Brandon from AAI Wholesale Real Estate. I received your inquiry about {{$json.property_address}}. Based on our initial analysis, we can make a cash offer around ${{Math.round($json.estimated_value * 0.65).toLocaleString()}}. Are you available for a quick 10-minute call today to discuss the details? We can close in as little as 7 days!"
+      },
+      "name": "Send Initial WhatsApp",
+      "type": "n8n-nodes-base.whatsApp",
+      "typeVersion": 1,
+      "position": [1050, 150],
+      "id": "send-initial-whatsapp"
+    },
+    {
+      "parameters": {
+        "amount": 2,
+        "unit": "hours"
+      },
+      "name": "Wait 2 Hours",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1,
+      "position": [1250, 150],
+      "id": "wait-2-hours"
+    },
+    {
+      "parameters": {
+        "resource": "contact",
+        "operation": "get",
+        "contactId": "={{$json.contact_id}}"
+      },
+      "name": "Check Response Status",
+      "type": "n8n-nodes-base.hubspot",
+      "typeVersion": 1,
+      "position": [1450, 150],
+      "id": "check-response-status"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$json.hs_lead_status}}",
+              "operation": "equal",
+              "value2": "NEW"
+            }
+          ]
+        }
+      },
+      "name": "No Response Yet?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [1650, 150],
+      "id": "no-response-yet"
+    },
+    {
+      "parameters": {
+        "phoneNumberId": "{{$env.WHATSAPP_PHONE_NUMBER_ID}}",
+        "to": "={{$('Prepare Contact Data').item.json.phone_number}}",
+        "messageType": "text",
+        "message": "Hi {{$('Prepare Contact Data').item.json.seller_name}}, just following up on {{$('Prepare Contact Data').item.json.property_address}}. We're serious cash buyers and can close quickly. Even if you're just exploring options, I'd love to chat for 5 minutes. When's a good time? =Þ"
+      },
+      "name": "Send Follow-up WhatsApp",
+      "type": "n8n-nodes-base.whatsApp", 
+      "typeVersion": 1,
+      "position": [1850, 100],
+      "id": "send-followup-whatsapp"
+    },
+    {
+      "parameters": {
+        "subject": "Cash Offer for {{$('Prepare Contact Data').item.json.property_address}}",
+        "fromEmail": "brandon@aaiwholesale.com",
+        "toEmail": "={{$json.email}}",
+        "text": "Hi {{$('Prepare Contact Data').item.json.seller_name}},\n\nI wanted to reach out regarding your property at {{$('Prepare Contact Data').item.json.property_address}}.\n\nWe can offer approximately ${{Math.round($('Prepare Contact Data').item.json.estimated_value * 0.65).toLocaleString()}} cash and close in 7-14 days.\n\nNo repairs needed, no realtor fees, no waiting months for a buyer.\n\nWould you like to schedule a quick call to discuss?\n\nBest regards,\nBrandon\nAAI Wholesale Real Estate\n(555) 123-4567"
+      },
+      "name": "Send Email Follow-up",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 1,
+      "position": [1850, 200],
+      "id": "send-email-followup"
+    },
+    {
+      "parameters": {
+        "resource": "contact", 
+        "operation": "update",
+        "contactId": "={{$('Prepare Contact Data').item.json.contact_id}}",
+        "updateFields": {
+          "properties": [
+            {
+              "name": "hs_lead_status",
+              "value": "IN_PROGRESS"
+            },
+            {
+              "name": "last_followup_date",
+              "value": "={{DateTime.now().toISO()}}"
+            }
+          ]
+        }
+      },
+      "name": "Update Contact Status",
+      "type": "n8n-nodes-base.hubspot",
+      "typeVersion": 1,
+      "position": [2050, 150],
+      "id": "update-contact-status"
+    }
+  ],
+  "connections": {
+    "Daily Trigger": {
+      "main": [
+        [
+          {
+            "node": "Get New Leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get New Leads": {
+      "main": [
+        [
+          {
+            "node": "Filter Recent Leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter Recent Leads": {
+      "main": [
+        [
+          {
+            "node": "Prepare Contact Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Contact Data": {
+      "main": [
+        [
+          {
+            "node": "Send Initial WhatsApp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Initial WhatsApp": {
+      "main": [
+        [
+          {
+            "node": "Wait 2 Hours",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait 2 Hours": {
+      "main": [
+        [
+          {
+            "node": "Check Response Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Response Status": {
+      "main": [
+        [
+          {
+            "node": "No Response Yet?",
+            "type": "main", 
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "No Response Yet?": {
+      "main": [
+        [
+          {
+            "node": "Send Follow-up WhatsApp",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Send Email Follow-up",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Follow-up WhatsApp": {
+      "main": [
+        [
+          {
+            "node": "Update Contact Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send Email Follow-up": {
+      "main": [
+        [
+          {
+            "node": "Update Contact Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {},
+  "staticData": null,
+  "tags": ["wholesale-real-estate", "seller-followup", "automation"],
+  "meta": {
+    "description": "Automated seller follow-up sequence with WhatsApp and email outreach for wholesale real estate leads"
+  }
+}

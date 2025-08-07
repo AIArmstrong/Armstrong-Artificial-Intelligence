@@ -21,12 +21,16 @@ from dataclasses import dataclass, field
 # Add brain modules to path
 sys.path.append('/mnt/c/Users/Brandon/AAI/brain/modules')
 
-# Import our execution components
+# Import our execution components with correct paths
 try:
     from roman_command_execution_bridge import get_execution_bridge, deploy_command_agents, execute_xml_step
-    from smart_module_loading_executor import get_smart_loading_executor, auto_load_intelligence_for_command
     from roman_agent_mapper import get_command_agents
     from roman_openrouter_bridge import get_openrouter_bridge
+    
+    # Add intelligence layer to path for smart module loader
+    sys.path.append('/mnt/c/Users/Brandon/AAI/AI-Intelligence/brain/modules/intelligence_layer')
+    from smart_module_loading_executor import get_smart_loading_executor, auto_load_intelligence_for_command
+    
     INTEGRATION_READY = True
 except ImportError as e:
     print(f"⚠️ Integration modules not fully available: {e}")

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found - Hearth & Home</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <style>
+        body {
+            font-family: 'Source Sans Pro', Arial, sans-serif;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #333;
+        }
+        .error-container {
+            text-align: center;
+            padding: 2rem;
+            max-width: 600px;
+        }
+        .error-code {
+            font-size: 8rem;
+            font-weight: 700;
+            color: #8B4513;
+            margin-bottom: 1rem;
+            font-family: 'Playfair Display', serif;
+        }
+        .error-message {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #8B4513;
+        }
+        .error-description {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+        .home-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            background-color: #8B4513;
+            color: white;
+            text-decoration: none;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .home-button:hover {
+            background-color: #6d2c0a;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .house-icon {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 2rem;
+            opacity: 0.3;
+        }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <div class="house-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+                <path d="M50,10 L10,40 L10,85 L40,85 L40,60 L60,60 L60,85 L90,85 L90,40 Z" fill="#8B4513" opacity="0.7"/>
+                <path d="M50,5 L5,35 L15,35 L50,15 L85,35 L95,35 Z" fill="#2F5233" opacity="0.7"/>
+                <rect x="45" y="70" width="10" height="15" fill="#2F5233"/>
+                <rect x="20" y="50" width="8" height="8" fill="#87CEEB"/>
+                <rect x="72" y="50" width="8" height="8" fill="#87CEEB"/>
+            </svg>
+        </div>
+        
+        <h1 class="error-code">404</h1>
+        <h2 class="error-message">Page Not Found</h2>
+        <p class="error-description">
+            We couldn't find the page you're looking for. It might have been moved, deleted, or you entered the wrong URL.
+            <br><br>
+            Don't worry though - we're here to help you find your way home.
+        </p>
+        <a href="/" class="home-button">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+            </svg>
+            Back to Home
+        </a>
+    </div>
+</body>
+</html>

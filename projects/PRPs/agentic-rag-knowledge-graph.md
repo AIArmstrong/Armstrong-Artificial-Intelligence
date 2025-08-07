@@ -12,113 +12,137 @@ created: 2025-07-19
 author: aai-system
 ---
 
-# Agentic RAG Enhancement - Hybrid Intelligence for AAI Workflows
+# AAI Ecosystem Knowledge Graph - Real-time Intelligence Visualization & Analysis
 
 ## Purpose
-Enhance ALL existing AAI commands with sophisticated hybrid search capabilities that combine traditional RAG (vector similarity) with temporal knowledge graphs. This transforms /generate-prp, /analyze, /implement, and research workflows with advanced relationship discovery and temporal intelligence.
+Create a comprehensive real-time knowledge graph that visualizes the entire AAI ecosystem while providing advanced hybrid search capabilities. This system serves as both the visual foundation for Apollo-Dionysus Gap Finder development and the intelligence enhancement layer for all AAI commands (/generate-prp, /analyze, /implement, research workflows).
 
 ## Goal
-Integrate hybrid vector+graph intelligence into AAI's existing Smart Module Loading system so that every research and analysis operation automatically benefits from relationship discovery, temporal changes tracking, and semantic connections - creating a unified intelligence enhancement for all AAI workflows.
+Build a unified AAI ecosystem visualization and intelligence system that:
+1. **Visual Ecosystem Mapping**: Real-time 3D visualization of all AAI modules, agents, tasks, and their interconnections
+2. **Apollo-Dionysus Gap Analysis**: Strategic and creative gap identification with visual clarity
+3. **Hybrid Search Intelligence**: Advanced vector+graph search capabilities for enhanced research
+4. **MCP Integration**: Direct Claude integration via Model Context Protocol
+5. **Real-time Updates**: Automatic ecosystem updates as files and tasks change
 
 ## Why
 
-### Core Research Requirements
-- **Research Complexity**: AAI needs sophisticated search for "30-100 page research" requirements that goes beyond simple vector similarity
-- **Relationship Discovery**: Knowledge graphs reveal hidden connections between entities, companies, technologies
-- **Temporal Intelligence**: Track how facts and relationships change over time in rapidly evolving AI landscape
-- **Complementary Strengths**: Vector search finds semantically similar content while graphs reveal structural relationships
-- **Research Velocity**: 10x faster research synthesis through intelligent hybrid search strategies
-- **Neural Reasoning**: Perfect match for AAI's WHY rationale + confidence scoring requirements
+### Core AAI Ecosystem Requirements
+- **System Clarity**: Need visual understanding of how 779 Python files across AAI's intelligence layers interconnect and coordinate
+- **Gap Identification**: Apollo-Dionysus collaborative analysis requires real-time capability and relationship mapping
+- **Research Intelligence**: Sophisticated search for "30-100 page research" requirements that goes beyond simple vector similarity
+- **Relationship Discovery**: Knowledge graphs reveal hidden connections between AAI modules, agents, tasks, and external technologies
+- **Temporal Intelligence**: Track how AAI system components evolve and change over time with development progress
+- **Strategic Decision Support**: Visual clarity for Brandon's development decisions and AAI transcendence planning
+- **Neural Reasoning**: Perfect match for AAI's WHY rationale + confidence scoring requirements (70-95%)
 
 ### Enhanced Value Propositions
+- **AAI Ecosystem Visualization**: Complete 3D visual map of all system components, relationships, and data flows
+- **Real-time Gap Analysis**: Apollo (strategic) + Dionysus (creative) collaborative identification of missing capabilities
+- **Development Decision Support**: Visual clarity for prioritizing enhancements and architectural changes
 - **Predictive Research**: Identify emerging trends before they become mainstream through temporal pattern analysis
 - **Research Navigation**: Follow "idea chains" for seamless exploratory research experiences
-- **Fact Validation**: Real-time cross-referencing prevents outdated or contradictory information
-- **Visual Intelligence**: Insight Cards provide immediate visual comprehension of complex relationships
-- **Collaborative Enhancement**: Team annotations improve collective intelligence and knowledge capture
-- **Historical Context**: Knowledge Snapshots enable longitudinal research analysis
-- **Adaptive Learning**: System improves accuracy through user feedback and interaction patterns
-- **Cross-domain Insights**: Interdisciplinary connections foster innovation and discovery
-- **Quality Assurance**: Multi-layered confidence scoring provides granular reliability assessment
+- **MCP Claude Integration**: Direct access to knowledge graph via Model Context Protocol for instant ecosystem queries
+- **File System Monitoring**: Automatic updates as AAI modules, tasks, and documentation evolve
+- **Visual Intelligence**: Interactive 3D dashboard with gap heatmaps and relationship mapping
+- **Historical Context**: Track AAI's evolution and development progress over time
+- **Strategic Planning**: Data-driven insights for August 2025 goals and transcendence planning
 
 ## What
-Build an **enhanced hybrid intelligence system** that:
+Build an **AAI Ecosystem Knowledge Graph + Hybrid Intelligence System** that:
 
-### Core Architecture (Existing)
-- Combines PostgreSQL + pgvector for semantic similarity search
-- Integrates Neo4j + Graphiti for temporal knowledge graph capabilities
-- Uses Pydantic AI for intelligent agent decision-making
-- Provides FastAPI streaming interface with real-time responses
-- Includes document ingestion pipeline with semantic chunking
-- Supports multiple LLM providers through OpenRouter integration
-- Integrates with Jina API for web research and document discovery
-- Delivers confidence-scored results with reasoning explanations
+### Core Architecture (Enhanced)
+- **Neo4j + Graphiti**: Real-time, temporally-aware knowledge graph engine for AAI ecosystem mapping
+- **PostgreSQL + pgvector**: Semantic similarity search for research and document analysis
+- **Streamlit Dashboard**: Interactive 3D visualization with gap analysis and ecosystem exploration
+- **MCP Server**: Model Context Protocol integration for direct Claude access to knowledge graph
+- **File System Monitoring**: Real-time updates via watchdog monitoring of AAI directory structure
+- **Apollo-Dionysus Integration**: Strategic and creative gap analysis with visual presentation
+- **OpenRouter Integration**: Multiple LLM providers for different analysis strategies
+- **AAI Data Ingestion**: Automated scanning and mapping of all AAI modules, agents, and tasks
 
-### Enhanced Intelligence Features
+### AAI Ecosystem Intelligence Features
+- **Real-time AAI Mapping**: Automatic ingestion of all modules, agents, tasks, and documentation
+- **3D Visualization Dashboard**: Interactive Plotly-based 3D network graphs of the entire AAI ecosystem
+- **Apollo Gap Analysis**: Strategic capability gap identification with heatmap visualization
+- **Dionysus Innovation Discovery**: Creative opportunity identification with network analysis
+- **File System Monitoring**: Watchdog-based real-time updates when AAI files change
+- **MCP Query Interface**: Direct Claude access via tools like `query_aai_ecosystem` and `analyze_gaps`
+- **Task Relationship Mapping**: Visual connections between CTR tasks, responsible agents, and dependencies
+- **Module Dependency Analysis**: Code-level dependency tracking and relationship visualization
+- **Agent Capability Matrix**: Interactive display of agent specializations and coordination patterns
+- **Development Timeline Tracking**: Temporal analysis of AAI's evolution and growth patterns
+- **Strategic Decision Support**: Data-driven recommendations for development prioritization
+
+### Enhanced Hybrid Search Features
 - **Adaptive Semantic Chunking**: Dynamic boundary adjustment based on content complexity and semantic coherence
 - **Multi-layered Confidence Scoring**: Separate assessment of semantic coherence, entity extraction accuracy, and relationship inference quality
 - **Dynamic Entity Resolution**: Confidence-adaptive deduplication with historical learning
-- **Predictive Temporal Analysis**: Proactive relationship and trend suggestion based on historical patterns
-- **Interactive Exploration Interface**: Streamlit dashboard for real-time graph exploration and visualization
 - **"Idea Chain" Navigation**: Auto-generated follow-up queries based on entity relationships
-- **Real-time Fact Validation**: Cross-reference entities against external sources via Jina API
 - **Research "Insight Cards"**: Visual presentation with confidence indicators and temporal relevance
-- **Knowledge Snapshots**: Historical state capture for temporal research comparison
-- **Collaborative Intelligence**: Annotation system for team-based knowledge enhancement
 - **Cross-domain Integration**: Multi-domain search for interdisciplinary insights
-- **Intelligent Feedback Loop**: Auto-learning from user interactions to improve confidence calibration
 
 ### Success Criteria
-- [ ] Hybrid search combining vector similarity + graph traversal
-- [ ] Temporal knowledge graph with entity relationship tracking
-- [ ] **ENHANCED**: Adaptive semantic chunking with LLM-guided boundary detection
-- [ ] Streaming FastAPI interface with real-time responses
-- [ ] Integration with AAI's existing Supabase infrastructure
-- [ ] Jina API integration for web research capabilities
-- [ ] **ENHANCED**: Multi-layered confidence scoring (semantic, entity, relationship)
-- [ ] Neural reasoning explanations for search strategy selection
-- [ ] **NEW**: Dynamic entity resolution with confidence-adaptive deduplication
-- [ ] **NEW**: Predictive temporal analysis for trend detection
-- [ ] **NEW**: Interactive graph exploration Streamlit interface
-- [ ] **NEW**: "Idea Chain" research navigation with auto-follow-up queries
-- [ ] **NEW**: Real-time fact validation against external sources (Jina API)
-- [ ] **NEW**: Research "Insight Cards" with visual confidence indicators
-- [ ] **NEW**: Temporal "Knowledge Snapshots" for historical comparison
-- [ ] **NEW**: Collaborative annotation system for collective intelligence
-- [ ] Support for multiple LLM providers via OpenRouter
-- [ ] CLI interface for interactive research sessions
+#### AAI Ecosystem Visualization (Primary Focus)
+- [ ] **Neo4j + Graphiti Setup**: Local Docker container with AAI schema
+- [ ] **Complete AAI Data Ingestion**: All 779+ Python files, agents, tasks, and documentation mapped
+- [ ] **3D Streamlit Dashboard**: Interactive Plotly visualization of full AAI ecosystem
+- [ ] **Real-time File Monitoring**: Watchdog system updating graph when files change
+- [ ] **MCP Server Integration**: Direct Claude access via `query_aai_ecosystem` and `analyze_gaps` tools
+- [ ] **Apollo Gap Analysis**: Strategic capability gap identification with visual heatmaps
+- [ ] **Dionysus Innovation Discovery**: Creative opportunity identification with network analysis
+- [ ] **Task-Agent Relationship Mapping**: Visual connections between CTR tasks and responsible agents
+- [ ] **Module Dependency Visualization**: Code-level dependency tracking and display
+- [ ] **Development Timeline Tracking**: Temporal analysis of AAI system evolution
+
+#### Hybrid Search Intelligence (Secondary)
+- [ ] **Vector + Graph Search**: Combined PostgreSQL pgvector + Neo4j traversal
+- [ ] **Confidence Scoring Integration**: AAI standard 70-95% confidence scoring
+- [ ] **OpenRouter Multi-model Support**: Multiple LLM providers for different strategies
+- [ ] **Jina API Research Integration**: Web research capabilities replacing Brave API
+- [ ] **Semantic Chunking**: LLM-guided document boundary detection
+- [ ] **Entity Resolution**: Confidence-adaptive deduplication
+- [ ] **Streaming FastAPI Interface**: Real-time search responses
+- [ ] **"Idea Chain" Navigation**: Auto-generated follow-up queries
 
 ## All Needed Context
 
 ### Documentation & References
 ```yaml
-# MUST READ - Include these in your context window
-- url: https://docs.pydantic.dev/pydantic-ai/
-  why: Core agent framework patterns and tool calling
-  
+# MUST READ - AAI Ecosystem Context
+- file: /mnt/c/Users/Brandon/AAI/CLAUDE.md
+  why: AAI architecture rules, intelligence standards, confidence scoring requirements
+
+- file: /mnt/c/Users/Brandon/AAI/Documentation/core-guides/AAI-SYSTEM-ALMANAC.yaml
+  why: Complete system file analysis and existing module inventory
+
+- file: /mnt/c/Users/Brandon/AAI/Tasks/Task_Repository.md
+  why: Central task repository structure for task-agent relationship mapping
+
+- file: /mnt/c/Users/Brandon/AAI/.claude/agents/
+  why: Agent definitions and capabilities for agent matrix visualization
+
+- file: /mnt/c/Users/Brandon/AAI/Projects/PRPs/apollo-dionysus-gap-finder-system.md
+  why: Enhanced gap analysis requirements and Apollo-Dionysus integration patterns
+
+# MUST READ - Technical Implementation
 - url: https://neo4j.com/docs/python-manual/current/
   why: Neo4j Python driver patterns and graph queries
   
 - url: https://docs.graphiti.ai/
-  why: Temporal knowledge graph concepts and API
+  why: Temporal knowledge graph concepts and real-time updates
   
-- file: /ottomator-agents/agentic-rag-knowledge-graph/README.md
-  why: Complete project architecture and implementation patterns
+- url: https://docs.streamlit.io/library/api-reference/charts/st.plotly_chart
+  why: Streamlit 3D visualization with Plotly integration
   
-- file: /ottomator-agents/agentic-rag-knowledge-graph/CLAUDE.md
-  why: Development guidelines and modularity requirements
+- url: https://plotly.com/python/3d-network-graph/
+  why: 3D network graph creation for ecosystem visualization
+
+- url: https://python-watchdog.readthedocs.io/
+  why: File system monitoring for real-time updates
   
-- file: /brain/Claude.md
-  why: AAI architecture rules, OpenRouter integration, neural reasoning requirements
-  
-- file: /docs/jina-scraping-guide.md
-  why: Jina API integration patterns replacing Brave Search
-  
-- file: /supabase/modules/supabase_search.py
-  why: Existing vector search patterns to integrate with
-  
-- url: https://supabase.com/docs/guides/database/extensions/pgvector
-  why: Supabase pgvector setup and optimization patterns
+- file: /brain/modules/openrouter/router_client.py
+  why: Existing OpenRouter integration patterns
 ```
 
 ### Research & Context Linking
@@ -294,36 +318,69 @@ context_validation:
 
 ## 📦 Implementation Readiness Assessment
 
+### 🚪 Manual Preparation Steps (Brandon)
+
+#### Step 1: Neo4j Docker Setup (15 minutes)
+```bash
+# Install Docker Desktop if not already installed
+# Start Neo4j container with specific configuration for AAI
+docker run \
+    --name aai-neo4j \
+    -p 7474:7474 -p 7687:7687 \
+    -d \
+    -v $HOME/neo4j/data:/data \
+    -v $HOME/neo4j/logs:/logs \
+    -e NEO4J_AUTH=neo4j/password \
+    -e NEO4J_PLUGINS='["apoc"]' \
+    neo4j:latest
+
+# Verify Neo4j is running
+curl -u neo4j:password http://localhost:7474/db/data/
+# Expected: 200 OK with Neo4j service info
+```
+
+#### Step 2: Python Dependencies (10 minutes)
+```bash
+# Install required packages for AAI Knowledge Graph
+pip install neo4j==5.15.0 graphiti-core streamlit plotly python-watchdog
+
+# Verify installations
+python -c "import neo4j, graphiti, streamlit, plotly, watchdog; print('All packages installed successfully')"
+```
+
+#### Step 3: Environment Configuration (5 minutes)
+```bash
+# Add to .env file
+echo "NEO4J_URI=bolt://localhost:7687" >> .env
+echo "NEO4J_USERNAME=neo4j" >> .env  
+echo "NEO4J_PASSWORD=password" >> .env
+echo "AAI_ROOT_PATH=/mnt/c/Users/Brandon/AAI" >> .env
+```
+
 ### 🚪 Implementation Gates
 
 #### Infrastructure Gates
 ```yaml
 infrastructure_gates:
-  network_connectivity:
-    - service: "neo4j_host"
-      test: "ping -c 3 localhost"  # Assuming local Neo4j setup
-      expected: "0% packet loss"
-      owner: "user"
+  neo4j_connectivity:
+    - service: "neo4j_container"
+      test: "docker ps | grep aai-neo4j"
+      expected: "Container running"
+      owner: "Brandon"
       
-    - service: "supabase_host"
-      test: "ping -c 3 $(echo $SUPABASE_URL | sed 's|https://||' | sed 's|/.*||')"
-      expected: "0% packet loss"
-      owner: "aai-system"
-      
-  service_availability:
-    - service: "neo4j_database" 
-      test: "curl -u neo4j:${NEO4J_PASSWORD} http://localhost:7474/db/data/"
+    - service: "neo4j_web_interface" 
+      test: "curl -u neo4j:password http://localhost:7474/db/data/"
       expected: "200 OK"
-      fallback: "Use local Neo4j Desktop or Docker container"
-      time_to_fix: "30 minutes"
-      owner: "user"
+      fallback: "Restart Docker container"
+      time_to_fix: "5 minutes"
+      owner: "Brandon"
       
-    - service: "supabase_api"
-      test: "curl -f $SUPABASE_URL/rest/v1/"
-      expected: "200 OK"
-      fallback: "Use local PostgreSQL with pgvector extension"
-      time_to_fix: "45 minutes"
-      owner: "user"
+  python_environment:
+    - test: "python -c 'import neo4j, graphiti, streamlit, plotly, watchdog'"
+      expected: "No import errors"
+      fallback: "pip install missing packages"
+      time_to_fix: "10 minutes"
+      owner: "Brandon"
 ```
 
 #### Credential Gates
@@ -486,97 +543,84 @@ class ResearchResponse(BaseModel):
     recommended_follow_up: List[str] = Field(default_factory=list)
 ```
 
-### List of tasks to be completed in order
+### Implementation Tasks (Priority Order)
 
 ```yaml
-Task 1: Setup Hybrid Database Infrastructure
-MODIFY supabase/migrations/:
-  - CREATE new migration: 005_hybrid_rag_schema.sql
-  - INCLUDE document storage with pgvector embeddings
-  - ADD entity and relationship tracking tables
-  - PRESERVE existing AAI schema patterns
+Task 1: Setup Neo4j + Graphiti Infrastructure
+MANUAL PREPARATION (Brandon):
+  - INSTALL: Docker Desktop and start Neo4j container with command provided
+  - VERIFY: Neo4j accessible at localhost:7474 with credentials neo4j/password
+  - INSTALL: Required Python packages (neo4j, graphiti-core, streamlit, plotly, watchdog)
 
-CREATE neo4j/setup/graph_schema.cypher:
-  - DEFINE entity nodes with temporal properties
-  - CREATE relationship types with confidence metadata
-  - INCLUDE indexes for efficient traversal
-  - ADD constraints for data integrity
+CREATE /AI-Intelligence/brain/modules/knowledge_graph/neo4j_connector.py:
+  - IMPLEMENT: AAIKnowledgeGraph class with Neo4j driver setup
+  - CREATE: AAI-specific schema (AAIModule, Agent, Task, Capability nodes)
+  - INCLUDE: Graphiti integration for temporal updates
+  - ADD: Connection validation and error handling
 
-Task 2: Build Document Ingestion Pipeline
-CREATE ingestion/hybrid-rag/pipeline.py:
-  - IMPLEMENT coordinated ingestion for vector + graph
-  - INCLUDE semantic chunking with LLM analysis
-  - ADD entity extraction and relationship building
-  - INTEGRATE with Jina API for research content gathering
+Task 2: Build AAI Data Ingestion System  
+CREATE /AI-Intelligence/brain/modules/knowledge_graph/aai_ingestion.py:
+  - SCAN: Complete AAI directory structure (/AI-Intelligence/, /Tasks/, /.claude/agents/)
+  - EXTRACT: Module metadata, agent capabilities, task relationships
+  - PARSE: Python imports for dependency mapping
+  - INGEST: All data into Neo4j with proper node/relationship creation
 
-CREATE ingestion/hybrid-rag/semantic_chunker.py:
-  - MIRROR patterns from ottomator original semantic chunking
-  - IMPLEMENT LLM-powered chunk boundary detection
-  - ADD coherence scoring for chunk quality
-  - INCLUDE metadata preservation across chunks
+Task 3: Create 3D Visualization Dashboard
+CREATE /AI-Intelligence/brain/modules/knowledge_graph/aai_visualizer.py:
+  - IMPLEMENT: Streamlit dashboard with sidebar controls
+  - BUILD: 3D Plotly network graphs of AAI ecosystem
+  - ADD: Interactive node exploration with metadata display
+  - INCLUDE: Multiple view modes (Full Ecosystem, Agent Focus, Task Flow, Gap Analysis)
 
-Task 3: Implement Vector Search Integration
-CREATE agents/hybrid-rag/vector_search.py:
-  - EXTEND existing supabase_search.py patterns
-  - IMPLEMENT embedding generation via OpenRouter
-  - ADD confidence scoring for similarity results
-  - INCLUDE metadata filtering and ranking
+Task 4: Build Apollo-Dionysus Gap Analysis
+CREATE /AI-Intelligence/brain/modules/knowledge_graph/gap_analyzer.py:
+  - IMPLEMENT: ApolloGapAnalyzer for strategic capability gaps
+  - IMPLEMENT: DionysusGapAnalyzer for innovation opportunities
+  - CREATE: Gap visualization with heatmaps and network analysis
+  - INTEGRATE: With existing Apollo-Dionysus PRP requirements
 
-Task 4: Build Knowledge Graph Operations
-CREATE agents/hybrid-rag/graph_search.py:
-  - IMPLEMENT Neo4j + Graphiti integration
-  - ADD temporal relationship queries
-  - INCLUDE entity resolution and deduplication
-  - FOLLOW AAI confidence scoring patterns
+Task 5: Implement Real-time File Monitoring
+CREATE /AI-Intelligence/brain/modules/knowledge_graph/real_time_updater.py:
+  - IMPLEMENT: Watchdog FileSystemEventHandler for AAI directory
+  - ADD: Automatic graph updates when files change
+  - INCLUDE: Smart filtering (ignore .git, __pycache__, etc.)
+  - PROVIDE: Real-time dashboard updates
 
-Task 5: Create Hybrid Search Coordinator
-CREATE agents/hybrid-rag/hybrid_search.py:
-  - IMPLEMENT intelligent strategy selection
-  - ADD result fusion from vector + graph sources
-  - INCLUDE confidence scoring aggregation
-  - PROVIDE reasoning for strategy choices
+Task 6: Create MCP Server Integration
+CREATE /AI-Intelligence/brain/modules/knowledge_graph/mcp_server.py:
+  - IMPLEMENT: MCP server with query_aai_ecosystem tool
+  - ADD: analyze_gaps tool for Apollo-Dionysus integration
+  - INCLUDE: Claude-accessible knowledge graph queries
+  - PROVIDE: Natural language interface to ecosystem data
 
-Task 6: Build Pydantic AI Agent
-CREATE agents/hybrid-rag/agent.py:
-  - MIRROR patterns from ottomator-agents original
-  - IMPLEMENT tool calling with confidence scoring
-  - ADD neural reasoning for search strategy selection
-  - INTEGRATE with AAI brain modules
+Task 7: Add Task-Agent Relationship Mapping
+ENHANCE /AI-Intelligence/brain/modules/knowledge_graph/aai_ingestion.py:
+  - PARSE: Task_Repository.md for task assignments
+  - CREATE: Task→Agent relationship nodes
+  - TRACK: Task dependencies and completion status
+  - VISUALIZE: Task workflow and agent coordination
 
-Task 7: Implement Streaming FastAPI Server
-CREATE api/hybrid-rag/server.py:
-  - IMPLEMENT FastAPI with Server-Sent Events
-  - ADD streaming response capabilities
-  - INCLUDE real-time search progress updates
-  - FOLLOW AAI API patterns and error handling
+Task 8: Implement Module Dependency Analysis
+CREATE /AI-Intelligence/brain/modules/knowledge_graph/dependency_analyzer.py:
+  - SCAN: Python import statements across all modules
+  - BUILD: Module dependency graph
+  - IDENTIFY: Circular dependencies and isolation opportunities
+  - VISUALIZE: Code architecture and module relationships
 
-Task 8: Create Jina Research Integration
-CREATE ingestion/hybrid-rag/jina_research_scraper.py:
-  - REPLACE Brave API usage with Jina API
-  - IMPLEMENT research content discovery
-  - ADD content quality scoring
-  - INTEGRATE with existing jina-scraping-guide patterns
+Task 9: Build Strategic Decision Support
+CREATE /AI-Intelligence/brain/modules/knowledge_graph/decision_support.py:
+  - ANALYZE: Module vitality scores and usage patterns
+  - IDENTIFY: Development prioritization recommendations
+  - PROVIDE: Data-driven insights for August 2025 goals
+  - INTEGRATE: With transcendence planning frameworks
 
-Task 9: Build Interactive CLI Interface
-CREATE ui/hybrid-rag/cli_interface.py:
-  - IMPLEMENT interactive research sessions
-  - ADD tool usage visibility and strategy explanation
-  - INCLUDE confidence score displays
-  - PROVIDE session management and history
-
-Task 10: Add AAI Brain Integration
-CREATE brain/modules/hybrid-rag-agent.py:
-  - FOLLOW AAI brain module patterns
-  - INTEGRATE with score-tracker.md
-  - ADD auto-trigger conditions for complex research
-  - INCLUDE cross-session learning capabilities
-
-Task 11: Implement Comprehensive Testing
-CREATE tests/agents/hybrid-rag/:
-  - IMPLEMENT integration tests for hybrid search
-  - ADD performance benchmarks for search strategies
-  - INCLUDE graph operations accuracy tests
-  - VERIFY streaming API functionality
+Task 10: Add Comprehensive Testing & Validation
+CREATE /tests/knowledge_graph/:
+  - TEST: Neo4j connection and schema creation
+  - VERIFY: AAI data ingestion completeness and accuracy
+  - VALIDATE: 3D visualization rendering and interactivity
+  - CONFIRM: MCP server tool functionality
+  - ENSURE: Real-time updates working correctly
 ```
 
 ### Per task pseudocode
@@ -870,19 +914,42 @@ aai_integration:
 ```
 
 ## Final Validation Checklist
-- [ ] All tests pass: `pytest tests/agents/hybrid-rag/ -v`
-- [ ] No linting errors: `ruff check agents/hybrid-rag/`
-- [ ] No type errors: `mypy agents/hybrid-rag/`
-- [ ] Hybrid search functional: [curl streaming test above]
-- [ ] Knowledge graph operations working
-- [ ] Confidence scoring within 70-95% range
-- [ ] Neo4j + Graphiti integration functional
-- [ ] Supabase vector search operational
-- [ ] FastAPI streaming interface working
-- [ ] CLI interface interactive and informative
-- [ ] Jina API research integration functional
-- [ ] OpenRouter multi-model support working
-- [ ] Semantic chunking and entity extraction operational
+
+### Infrastructure Validation
+- [ ] **Neo4j Container Running**: `docker ps | grep aai-neo4j` shows running container
+- [ ] **Neo4j Web Interface**: Access http://localhost:7474 with neo4j/password
+- [ ] **Python Dependencies**: All required packages (neo4j, graphiti-core, streamlit, plotly, watchdog) installed
+- [ ] **Environment Variables**: .env file contains Neo4j connection details
+
+### AAI Ecosystem Visualization
+- [ ] **Complete Data Ingestion**: All AAI modules, agents, and tasks mapped in Neo4j
+- [ ] **3D Dashboard Functional**: Streamlit dashboard renders interactive 3D ecosystem visualization
+- [ ] **Real-time Updates**: File changes automatically update knowledge graph
+- [ ] **Node Categories**: Proper node styling for Agents, Modules, Tasks, Goals, Capabilities
+- [ ] **Relationship Visualization**: Dependencies, implementations, and coordination patterns visible
+
+### Apollo-Dionysus Gap Analysis
+- [ ] **Strategic Gap Detection**: Apollo identifies missing capabilities with confidence scoring
+- [ ] **Innovation Opportunities**: Dionysus surfaces creative enhancement areas
+- [ ] **Gap Visualization**: Heatmaps and network analysis display gaps clearly
+- [ ] **Visual Clarity**: 90%+ user comprehension in gap identification
+
+### MCP Integration
+- [ ] **MCP Server Running**: aai-knowledge-graph MCP server operational
+- [ ] **Claude Tool Access**: query_aai_ecosystem and analyze_gaps tools accessible via Claude
+- [ ] **Natural Language Queries**: Claude can query AAI ecosystem through MCP interface
+
+### Performance Validation
+- [ ] **Graph Completeness**: 95%+ of AAI components mapped
+- [ ] **Update Latency**: <2 seconds for real-time file system updates
+- [ ] **Query Performance**: <500ms for complex ecosystem traversals
+- [ ] **Visualization Performance**: 3D dashboard renders smoothly with full dataset
+
+### Strategic Decision Support
+- [ ] **Task-Agent Mapping**: Visual connections between CTR tasks and responsible agents
+- [ ] **Module Dependencies**: Code-level dependency tracking functional
+- [ ] **Development Recommendations**: Data-driven insights for August 2025 goals
+- [ ] **Transcendence Alignment**: Gap analysis supports AAI evolution planning
 
 ---
 

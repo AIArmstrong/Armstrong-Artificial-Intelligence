@@ -23,10 +23,13 @@ import xml.etree.ElementTree as ET
 # Add brain modules to path
 sys.path.append('/mnt/c/Users/Brandon/AAI/brain/modules')
 
-# Import our working modules
+# Import our working modules with correct paths
 try:
     from roman_agent_mapper import get_command_agents, create_openrouter_agent_specs
     from roman_openrouter_bridge import spawn_openrouter_agent, batch_spawn_openrouter_agents
+    
+    # Add integration layer to path for claude roman integration
+    sys.path.append('/mnt/c/Users/Brandon/AAI/AI-Intelligence/brain/modules/integration_layer')
     from claude_roman_integration import get_roman_integration
     MODULES_AVAILABLE = True
 except ImportError as e:

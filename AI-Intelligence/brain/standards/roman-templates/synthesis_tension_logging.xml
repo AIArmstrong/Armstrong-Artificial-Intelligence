@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthesis Tension Logging Template -->
+<template name="synthesis_tension_logging" xmlns:cognitive="http://aai.system/cognitive">
+  
+  <cognitive:synthesis_ambiguity_logging level="comprehensive">
+    <creative_tensions>
+      <capture>strategic_vs_creative_approach_conflicts</capture>
+      <capture>feasibility_vs_innovation_balance_points</capture>
+      <capture>implementation_vs_vision_tension_areas</capture>
+      <capture>synthesis_convergence_challenges</capture>
+      <capture>resource_vs_ambition_optimization_points</capture>
+    </creative_tensions>
+    
+    <synthesis_decision_tensions>
+      <apollo_uncertainties>Strategic framework selection challenges</apollo_uncertainties>
+      <dionysus_uncertainties>Creative breakthrough pathway ambiguities</dionysus_uncertainties>
+      <convergence_uncertainties>Synthesis integration complexity</convergence_uncertainties>
+    </synthesis_decision_tensions>
+    
+    <synthesis_wisdom_extraction>
+      <apollo_insights>strategic_framework_effectiveness</apollo_insights>
+      <dionysus_insights>creative_disruption_breakthrough_potential</dionysus_insights>
+      <convergence_patterns>successful_synthesis_approaches</convergence_patterns>
+    </synthesis_wisdom_extraction>
+    
+    <ambiguity_processing>
+      <tolerance_level>0.35</tolerance_level>
+      <logging_detail>comprehensive_with_learning_focus</logging_detail>
+      <learning_priority>synthesis_pattern_optimization</learning_priority>
+    </ambiguity_processing>
+  </cognitive:synthesis_ambiguity_logging>
+  
+</template>

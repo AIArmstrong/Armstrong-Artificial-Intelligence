@@ -26,8 +26,8 @@
                            xsi:noNamespaceSchemaLocation="prp-generation-schema.xsd">
 
 <metadata>
-  <description>Supreme PRP Generation Instructions for AAI Roman System with XML Compliance</description>
-  <version>2.0</version>
+  <description>Enhanced v3.5 PRP Generation Instructions with Parallel Agent Coordination</description>
+  <version>3.5</version>
   <encoding>UTF-8</encoding>
   <command>generate-prp</command>
   <intelligence_profile type="array">
@@ -38,58 +38,104 @@
     <layer>TOOL_SELECTION</layer>
     <layer>BMAD_INTEGRATION</layer>
   </intelligence_profile>
-  <bmad_integration version="2.0" compliance_level="98%">
-    <architecture_template enabled="true" lines="441-486" />
-    <story_template enabled="true" lines="54-66" />
-    <dev_agent_record enabled="true" lines="102-136" />
-    <forge_standards enabled="true" critical_rules="7" />
-  </bmad_integration>
-  <xml_schema_version>1.0</xml_schema_version>
+  <chronos_coordination>enabled</chronos_coordination>
+  <token_optimization>superclaude</token_optimization>
+  <pre_task_awareness>smart</pre_task_awareness>
+  <xml_schema_version>3.5</xml_schema_version>
 </metadata>
 
-# Supreme PRP Generation Instructions
+# Enhanced v3.5 PRP Generation Instructions
 
-<roman_instruction xmlns:b-mad="http://bmad.methodology/2.0" 
-                   xmlns:aai="http://aai.intelligence/core" 
-                   xmlns:forge="http://hephaestus.forge/standards"
-                   xmlns:workflow="http://aai.workflow/2.0"
-                   xmlns:research="http://aai.research/standards">
-<ai_meta schema_version="2.0" xml_compliant="true">
-  <parsing_rules type="ordered_list" validation="blocking">
-    <rule priority="1" mandatory="true">
-      <description>Process XML blocks first for structured data</description>
-      <validation_type>schema_validation</validation_type>
-    </rule>
-    <rule priority="2" mandatory="true">
-      <description>Execute instructions in sequential order</description>
-      <validation_type>sequence_validation</validation_type>
-    </rule>
-    <rule priority="3" mandatory="true">
-      <description>Load Claude.md before ANY execution</description>
-      <validation_type>prerequisite_validation</validation_type>
-      <file_path>/mnt/c/Users/Brandon/AAI/CLAUDE.md</file_path>
-    </rule>
-    <rule priority="4" mandatory="true">
-      <description>Update dashboard after EVERY step</description>
-      <validation_type>dashboard_validation</validation_type>
-      <target_file>/mnt/c/Users/Brandon/AAI/dashboards/status.md</target_file>
-    </rule>
-    <rule priority="5" mandatory="true">
-      <description>Use blocking validations for critical checkpoints</description>
-      <validation_type>blocking_validation</validation_type>
-    </rule>
-    <rule priority="6" mandatory="true">
-      <description>Apply triple-layer intelligence enhancement</description>
-      <validation_type>intelligence_validation</validation_type>
-      <b-mad:integration_level>comprehensive</b-mad:integration_level>
-    </rule>
-    <rule priority="7" mandatory="true">
-      <description>Ensure comprehensive research (30-100 pages minimum)</description>
-      <validation_type>research_depth_validation</validation_type>
-      <minimum_pages>30</minimum_pages>
-      <optimal_pages>100</optimal_pages>
-    </rule>
-  </parsing_rules>
+<?xml version="1.0" encoding="UTF-8"?>
+<roman_instruction xmlns:aai="http://aai.system/commands"
+                  xmlns:cognitive="http://aai.system/cognitive"
+                  xmlns:chronos="http://aai.system/chronos"
+                  xmlns:reflex="http://aai.system/reflex">
+  
+  <ai_meta>
+    <parsing_rules>
+      Process XML blocks first for structured data
+      Execute instructions in sequential order
+      Smart Claude.md checking: Only when system may need AAI source reference
+      Use blocking validations for critical checkpoints
+      Claude spawns agents, Chronos coordinates them
+      Apply SuperClaude compression throughout
+    </parsing_rules>
+    <command>/generate-prp</command>
+    <command_id>roman.generate-prp.v3.5</command_id>
+    <cognitive_mode>aware_determinism</cognitive_mode>
+    <reflex_key>command/generate-prp/cognitive_thread</reflex_key>
+    <chronos_coordination>enabled</chronos_coordination>
+    <token_optimization>superclaude</token_optimization>
+    <pre_task_awareness>smart</pre_task_awareness>
+  </ai_meta>
+  
+  <aware_determinism_flow>
+    <phase name="prepare" cognitive_gate="pre_task_awareness">
+      <claude_md_check required="true" />
+      <active_learning_check location="/AI-Intelligence/brain/workflows/feedback-learning.md" 
+                           search_pattern="generate-prp|command/generate-prp" />
+      <almanac_verification location="/mnt/c/Users/Brandon/AAI/Documentation/core-guides/AAI-SYSTEM-ALMANAC.yaml" />
+      <standards_reference location="/AI-Intelligence/brain/standards/" />
+    </phase>
+    <phase name="validate" cognitive_gate="truth_assessment" />
+    <phase name="recall" cognitive_gate="pattern_recognition" />
+    <phase name="coordinate" cognitive_gate="parallel_orchestration" chronos="true" />
+    <phase name="execute" cognitive_gate="parallel_execution" />
+    <phase name="reflect" cognitive_gate="wisdom_integration" />
+  </aware_determinism_flow>
+  
+  <chronos_coordination>
+    <coordination_model>
+      <spawning>claude_only</spawning>
+      <management>chronos_coordinates</management>
+      <communication>direct_handoff</communication>
+    </coordination_model>
+    <agent_deployment mode="parallel">
+      <primary_agent role="execution" confidence_weight="0.85" />
+      <support_agent role="research" confidence_weight="0.70" />
+      <review_agent role="validation" confidence_weight="0.60" />
+    </agent_deployment>
+    <superclaude_compression>
+      <symbols>→ ⇒ ✅ ❌ ⚡ ‖ &</symbols>
+      <abbreviations>cfg→configuration, impl→implementation, exec→execution</abbreviations>
+      <elimination>articles, verbose_status, redundant_context</elimination>
+      <target_reduction>25-35%</target_reduction>
+    </superclaude_compression>
+  </chronos_coordination>
+  
+  <cognitive_preservation>
+    <ambiguity_intelligence enabled="true" />
+    <temporal_threading enabled="true" />
+    <reflex_preparation enabled="true" />
+  </cognitive_preservation>
+
+  <reflex_learning_integration>
+    <smart_awareness_protocol>
+      <claude_md_check>
+        <trigger>when_system_thinks_aai_reference_needed</trigger>
+        <condition>if_considering_external_source → check_aai_first</condition>
+        <location>/mnt/c/Users/Brandon/AAI/CLAUDE.md</location>
+      </claude_md_check>
+      <active_learning_check>
+        <location>/AI-Intelligence/brain/workflows/feedback-learning.md</location>
+        <search_pattern>generate-prp|command/generate-prp</search_pattern>
+        <apply>historical_insights, innovations, tension_point_awareness, blindspot_prevention</apply>
+      </active_learning_check>
+    </smart_awareness_protocol>
+    <post_execution_capture>
+      <timing>immediately_after_execution</timing>
+      <location>/AI-Intelligence/brain/workflows/feedback-learning.md</location>
+      <template>
+        <insight>What surprised you or clarified the problem structure?</insight>
+        <innovation>What unconventional angle improved your output?</innovation>
+        <tension_point>What felt ambiguous, risky, or unclear but might hold value?</tension_point>
+        <blindspot_alert>What did you dismiss that might be worth re-checking?</blindspot_alert>
+      </template>
+    </post_execution_capture>
+  </reflex_learning_integration>
+
+</ai_meta>
   
   <aai_intelligence namespace="aai:core" version="2.0">
     <layer name="MEMORY" priority="1" enabled="true">
@@ -271,7 +317,7 @@
              xmlns:research="http://aai.research/standards" 
              schema_version="2.0">
 
-<step number="1" name="system_initialization" type="blocking_validation" b-mad:compliance="mandatory">
+<step number="1" name="prepare_phase" cognitive_gate="pre_task_awareness">
   <step_metadata schema_version="2.0" xml_compliant="true">
     <prerequisites type="validation_checklist">
       <prerequisite name="claude_md_loaded" required="true" 
@@ -408,35 +454,22 @@
     </check>
   </prerequisite_validation>
   
-  <instructions namespace="workflow:execution" version="2.0">
-    <instruction type="action" priority="1" blocking="false">
-      <description>Validate all system prerequisites and initialize Roman execution controller</description>
-      <execution_type>prerequisite_validation</execution_type>
-      <b-mad:compliance_check enabled="true" />
-    </instruction>
-    <instruction type="block" priority="2" blocking="true">
-      <description>Do not proceed without all validations passing</description>
-      <execution_type>blocking_validation</execution_type>
-      <enforcement>strict</enforcement>
-    </instruction>
-    <instruction type="log" priority="3" blocking="false">
-      <description>Record system initialization in execution state</description>
-      <execution_type>state_logging</execution_type>
-      <log_target>/mnt/c/Users/Brandon/AAI/AI-Intelligence/brain/cache/execution_state.json</log_target>
-    </instruction>
-    <instruction type="verify" priority="4" blocking="true">
-      <description>All intelligence layers can be activated properly</description>
-      <execution_type>intelligence_verification</execution_type>
-      <validation_criteria>
-        <all_layers_ready>true</all_layers_ready>
-        <b-mad:integration_active>true</b-mad:integration_active>
-        <forge:standards_loaded>true</forge:standards_loaded>
-      </validation_criteria>
-    </instruction>
+  <instructions>
+    ACTION: Execute v3.5 prepare phase with comprehensive pre-task awareness
+    
+    1. **Smart CLAUDE.md Check**: Only when system thinks AAI reference needed
+    2. **Active Learning Check**: Search feedback-learning.md for "generate-prp" patterns
+    3. **Almanac Verification**: Check existing solutions in AAI-SYSTEM-ALMANAC.yaml
+    4. **Standards Reference**: Review brain/standards/ for similar challenge patterns
+    5. **Context Integration**: Merge awareness insights into PRP generation context
+    
+    VERIFY: Pre-task awareness complete → preparation phase validated
+    LOG: Prepare phase completed → awareness context established
+    CHRONOS_UPDATE: "Pre-task awareness complete → parallel coordination ready"
   </instructions>
 </step>
 
-<step number="2" name="intelligence_layer_activation" type="intelligence_initialization" b-mad:layer="comprehensive">
+<step number="2" name="validate_phase" cognitive_gate="truth_assessment">
   <step_metadata schema_version="2.0" xml_compliant="true">
     <requires step="system_initialization" status="complete" validation="mandatory" />
     <activates type="intelligence_layers" namespace="aai:core">
@@ -735,7 +768,7 @@
   </instructions>
 </step>
 
-<step number="3" name="user_requirements_gathering" type="interactive_validation" b-mad:story_integration="mandatory">
+<step number="3" name="recall_phase" cognitive_gate="pattern_recognition">
   <step_metadata schema_version="2.0" xml_compliant="true">
     <requires step="intelligence_layer_activation" status="verified" validation="mandatory" />
     <user_interaction type="blocking" timeout="600" approval_required="true" />
@@ -912,7 +945,7 @@
   </instructions>
 </step>
 
-<step number="4" name="comprehensive_research_execution">
+<step number="4" name="coordinate_phase" cognitive_gate="parallel_orchestration" chronos="true">
   <step_metadata>
     <requires>user_requirements_gathering.approved</requires>
     <validation>blocking</validation>
@@ -1056,7 +1089,7 @@
   </instructions>
 </step>
 
-<step number="5" name="knowledge_synthesis_and_analysis">
+<step number="5" name="execute_phase" cognitive_gate="parallel_execution">
   <step_metadata>
     <requires>comprehensive_research_execution.complete</requires>
     <validation>blocking</validation>
@@ -1154,7 +1187,7 @@
   </instructions>
 </step>
 
-<step number="6" name="supreme_prp_generation">
+<step number="6" name="reflect_phase" cognitive_gate="wisdom_integration">
   <step_metadata>
     <requires>knowledge_synthesis_and_analysis.complete</requires>
     <validation>blocking</validation>

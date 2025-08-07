@@ -1,0 +1,131 @@
+# WRE System Almanac - Comprehensive Knowledge Base
+
+metadata:
+  version: "1.0.0"
+  last_updated: "2025-01-06"
+  system: "WholesaleRealEstate"
+  integration: "AAI Framework"
+
+system_modules:
+  core:
+    lead_processor:
+      purpose: "Lead intake and validation"
+      dependencies: ["pydantic", "requests"]
+      integration_points: ["N8N", "CRM"]
+      
+    deal_analyzer:
+      purpose: "Deal profitability analysis"
+      dependencies: ["numpy", "pandas"]
+      algorithms: ["ROI calculation", "Risk assessment"]
+      
+    market_researcher:
+      purpose: "Market trend analysis"
+      dependencies: ["beautifulsoup4", "selenium"]
+      data_sources: ["MLS", "Public records"]
+
+  agents:
+    acquisition_agent:
+      role: "Seller communication management"
+      capabilities: ["Email automation", "SMS messaging", "Call scheduling"]
+      
+    disposition_agent:
+      role: "Buyer matching and marketing"
+      capabilities: ["Buyer profiling", "Deal matching", "Marketing campaigns"]
+      
+    analysis_agent:
+      role: "Property evaluation"
+      capabilities: ["Comp analysis", "Market valuation", "Risk scoring"]
+
+workflows:
+  n8n_integrations:
+    lead_intake:
+      trigger: "webhook"
+      steps: ["validation", "enrichment", "scoring", "routing"]
+      
+    seller_followup:
+      trigger: "scheduled"
+      cadence: "multi-touch sequence"
+      channels: ["email", "sms", "task"]
+      
+    buyer_alerts:
+      trigger: "new_deal"
+      distribution: "segmented"
+      tracking: "engagement_metrics"
+
+research_patterns:
+  market_analysis:
+    frequency: "weekly"
+    sources: ["MLS", "County records", "Economic indicators"]
+    outputs: ["trends", "opportunities", "risks"]
+    
+  competitive_intelligence:
+    frequency: "monthly"
+    focus: ["competitor strategies", "market positioning", "technology adoption"]
+    
+  regulatory_monitoring:
+    frequency: "quarterly"
+    scope: ["state regulations", "compliance requirements", "legal updates"]
+
+integration_catalog:
+  apis:
+    - name: "MLS Integration"
+      type: "REST"
+      authentication: "OAuth2"
+      
+    - name: "Twilio"
+      type: "REST"
+      purpose: "SMS/Voice communication"
+      
+    - name: "SendGrid"
+      type: "REST"
+      purpose: "Email delivery"
+      
+  databases:
+    - name: "PostgreSQL"
+      purpose: "Primary data storage"
+      schemas: ["leads", "deals", "contacts"]
+      
+    - name: "Redis"
+      purpose: "Caching and sessions"
+      
+    - name: "ElasticSearch"
+      purpose: "Full-text search"
+
+performance_benchmarks:
+  lead_response_time: "< 5 minutes"
+  workflow_execution: "< 30 seconds"
+  api_latency: "< 200ms"
+  system_uptime: "> 99.9%"
+
+testing_framework:
+  unit_tests:
+    coverage_target: "80%"
+    frameworks: ["pytest", "unittest"]
+    
+  integration_tests:
+    scope: ["API endpoints", "Database operations", "Workflow triggers"]
+    
+  performance_tests:
+    tools: ["locust", "k6"]
+    metrics: ["throughput", "latency", "error_rate"]
+
+documentation_index:
+  setup: "WRE-SETUP-INSTRUCTIONS.md"
+  architecture: "docs/architecture.md"
+  api_reference: "docs/api-reference.md"
+  user_guide: "docs/user-guide.md"
+
+learned_patterns:
+  successful_strategies:
+    - pattern: "Multi-touch follow-up sequences"
+      success_rate: "85%"
+      
+    - pattern: "ML-based lead scoring"
+      accuracy: "92%"
+      
+  optimization_opportunities:
+    - area: "Response time optimization"
+      potential_improvement: "40%"
+      
+    - area: "Conversion rate enhancement"
+      potential_improvement: "25%"

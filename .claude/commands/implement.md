@@ -1,60 +1,60 @@
 ---
-description: "Implement features with Roman Command System validation"
+description: "Parallel-aware feature implementation with Roman Command System validation"
 instruction: "AI-Intelligence/brain/instructions/implement.md"
-enhancement: "supreme"
+enhancement: "parallel_cognitive"
+reflex-key: "command/implement/cognitive_thread"
+cognitive-mode: "aware_determinism"
+chronos-coordination: "enabled"
+token-optimization: "superclaude"
+pre-task-awareness: "smart"
 ---
 
-# /implement - Roman Feature Implementation
+# /implement - Parallel Implementation Engine v3.5
 
-**IMPORTANT**: First check `/mnt/c/Users/Brandon/AAI/CLAUDE.md` for system-wide guidelines and standards before proceeding with this command.
+**IMPORTANT**: Smart Claude.md check → If system needs implementation patterns, check AAI sources first.
 
 ## Purpose
-Implement features, components, and code functionality with Roman Command System validation and user approval gates.
+Implement features, components, and code functionality with parallel agent coordination & token-optimized workflows.
 
-## Roman Command System Integration
+## Smart Awareness Protocol
+- **Claude.md Check**: When considering external implementation tools → check AAI first
+- **Active Learning Check**: Search feedback-learning.md for "implement" patterns  
+- **Almanac Verification**: Check AAI-SYSTEM-ALMANAC.yaml for existing implementation solutions
+- **Standards Reference**: Review brain/standards/ for implementation challenge patterns
+
+## Intelligence Directive  
+References CLAUDE.md Section 5 (Roman Command Framework Integration)
+
+## v3.5 Enhancements
+- **Smart Awareness**: Context-driven Claude.md checking when AAI reference needed
+- **Parallel Coordination**: Chronos coordinates simultaneous agent deployment
+- **SuperClaude Compression**: 25-35% token reduction → symbols & abbreviations
+- **Cognitive Preservation**: Maintains v3.0's Ambiguity Intelligence & Temporal Threading
+
+## Chronos Parallel Coordination
 ```python
-# Automatic Roman System activation for /implement command
-import sys
-sys.path.append('/mnt/c/Users/Brandon/AAI/brain/modules')
+# Enhanced Roman System with parallel agents via Chronos
+from chronos_agent_coordinator import ChronosCoordinator
 
-# Import the launcher for proper execution
-from roman_command_launcher import launch_roman_command
-
-# Get command arguments from Claude's context
-import re
-args = globals().get('ARGS', '')
-command_string = f"/implement {args}" if args else "/implement"
-
-# Execute through Roman system
-result = launch_roman_command(command_string)
-
-# Display results
-if result['success']:
-    print(f"🚀 Roman Implementation Completed:")
-    print(f"   ✅ Success: {result['success']}")
-    print(f"   🤖 Agents Deployed: {result.get('agents_spawned', 0)}")
-    print(f"   🧠 Intelligence Layers: {result.get('intelligence_layers', 0)}")
-    print(f"   ⚡ Token Efficiency: {result.get('tokens_used', 0)} tokens used")
-    print(f"   ⏱️ Execution Time: {result.get('execution_time', 0):.2f}s")
-    
-    if result.get('recommendations'):
-        print("   💡 Recommendations:")
-        for rec in result['recommendations']:
-            print(f"      {rec}")
-else:
-    print(f"❌ Roman Implementation Failed: {result.get('error', 'Unknown error')}")
+coordinator = ChronosCoordinator()
+result = coordinator.execute_aware_parallel_cognitive(
+    command_config, 
+    agents=["hephaestus", "athena", "apollo"],
+    smart_awareness_complete=True,
+    token_optimization="superclaude"
+)
 ```
 
 ## Instructions
 **All execution instructions are located in**: `AI-Intelligence/brain/instructions/implement.md`
 
-This command now uses the Roman Command System with:
-- ✅ Real OpenRouter agent deployment (genericsuite-app-maker-agent, pydantic-github-agent, tech-stack-expert)
-- ✅ Smart Module Loading based on command context  
-- ✅ 90%+ token savings vs Task tool calls
-- ✅ Sophisticated ottomator-agents from your infrastructure
+## Parallel Agent Matrix (Gradient-Based)
+- **Primary**: Hephaestus (confidence weight: 0.85) → Core implementation execution
+- **Support**: Athena (confidence weight: 0.70) → Parallel research support  
+- **Review**: Apollo (confidence weight: 0.60) → Quality validation
+- **Coordination**: Chronos → Agent orchestration hub
 
 ## Usage
 ```
-/implement [feature-description] [--type component|api|service|feature]
+/implement [feature-description] [--parallel] [--token-efficient] [--cognitive-depth high]
 ```
