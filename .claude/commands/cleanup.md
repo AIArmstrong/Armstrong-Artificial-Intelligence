@@ -1,6 +1,6 @@
 ---
 description: "Scans filebase for unnecessary files and provides confirmation before deletion"
-instruction: "AI-Intelligence/brain/instructions/cleanup.md"
+instruction: ".claude/instructions/cleanup.md"
 enhancement: "cognitive_supreme"
 reflex-key: "command/cleanup/cognitive_thread"
 cognitive-mode: "creative_determinism"

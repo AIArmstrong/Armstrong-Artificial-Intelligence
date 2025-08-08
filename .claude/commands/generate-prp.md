@@ -1,6 +1,6 @@
 ---
 description: "Parallel-aware Project Requirements Plan generation with comprehensive research"
-instruction: "AI-Intelligence/brain/instructions/generate-prp.md"
+instruction: ".claude/instructions/generate-prp.md"
 enhancement: "parallel_cognitive"
 reflex-key: "command/generate-prp/cognitive_thread"
 cognitive-mode: "aware_determinism"

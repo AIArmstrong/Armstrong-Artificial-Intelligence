@@ -36,7 +36,16 @@
       "Bash(start-website.bat)",
       "WebFetch(domain:docs.anthropic.com)",
       "WebFetch(domain:www.anthropic.com)",
-      "Bash(git checkout:*)"
+      "Bash(git checkout:*)",
+      "Bash(cmd.exe /c \"create-repo.bat\")",
+      "Bash(gh:*)",
+      "Bash(git init:*)",
+      "Bash(git commit:*)",
+      "Bash(robocopy:*)",
+      "Bash(dir:*)",
+      "Bash(node:*)",
+      "Bash(pnpm:*)",
+      "Bash(rm:*)"
     ],
     "deny": []
   },

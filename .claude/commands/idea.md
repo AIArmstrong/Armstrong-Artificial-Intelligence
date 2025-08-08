@@ -1,6 +1,6 @@
 ---
 description: "Cognitively aware spark-to-supernova idea transformation engine"
-instruction: "AI-Intelligence/brain/instructions/idea.md"
+instruction: ".claude/instructions/idea.md"
 enhancement: "cognitive_supreme"
 reflex-key: "command/idea/apollo_dionysus_synthesis"
 cognitive-mode: "creative_determinism"

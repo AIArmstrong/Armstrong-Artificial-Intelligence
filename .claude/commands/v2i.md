@@ -1,6 +1,6 @@
 ---
 description: "Parallel-aware V2I Protocol - Video to Implementation Excellence"
-instruction: "AI-Intelligence/brain/instructions/v2i.md"
+instruction: ".claude/instructions/v2i.md"
 enhancement: "parallel_cognitive"
 reflex-key: "command/v2i/cognitive_thread"
 cognitive-mode: "aware_determinism"

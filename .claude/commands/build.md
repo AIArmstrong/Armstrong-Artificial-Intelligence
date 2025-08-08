@@ -1,6 +1,6 @@
 ---
 description: "Executes build processes with validation and error handling"
-instruction: "AI-Intelligence/brain/instructions/build.md"
+instruction: ".claude/instructions/build.md"
 enhancement: "cognitive_supreme"
 reflex-key: "command/build/cognitive_thread"
 cognitive-mode: "creative_determinism"

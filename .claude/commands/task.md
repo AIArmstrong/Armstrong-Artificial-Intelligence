@@ -1,6 +1,6 @@
 ---
 description: "Central Task Repository Display - Shows tasks from /Tasks/TASK_REPOSITORY.md with color-coded priority counts"
-instruction: "AI-Intelligence/brain/instructions/task.md"
+instruction: ".claude/instructions/task.md"
 enhancement: "hephaestus"
 ---
 

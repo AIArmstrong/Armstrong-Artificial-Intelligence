@@ -1,6 +1,6 @@
 ---
 description: "Cognitively aware innovation orchestration transforming ideas into implementation"
-instruction: "AI-Intelligence/brain/instructions/innovate.md"
+instruction: ".claude/instructions/innovate.md"
 enhancement: "cognitive_supreme"
 reflex-key: "command/innovate/cognitive_thread"
 cognitive-mode: "creative_determinism"

@@ -1,6 +1,6 @@
 ---
 description: "Parallel-aware testing with comprehensive quality validation"
-instruction: "AI-Intelligence/brain/instructions/test.md"
+instruction: ".claude/instructions/test.md"
 enhancement: "parallel_cognitive"
 reflex-key: "command/test/cognitive_thread"
 cognitive-mode: "aware_determinism"

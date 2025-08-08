@@ -17,13 +17,23 @@ from typing import Dict, Any, Callable, Optional, List
 from pathlib import Path
 
 # Add brain modules to path
-sys.path.append('/mnt/c/Users/Brandon/AAI/brain/modules')
+sys.path.append('/mnt/c/Users/Brandon/AAI/AI-Intelligence/brain/modules')
+sys.path.append('/mnt/c/Users/Brandon/AAI/AI-Intelligence/brain/modules/foundation_layer')
+sys.path.append('/mnt/c/Users/Brandon/AAI/AI-Intelligence/brain/modules/foundation_layer/legacy_roman_modules')
 
 try:
-    from roman_command_dispatcher import roman_dispatch, get_dispatcher, CommandDispatchResult
-    from roman_execution_controller import RomanExecutionController
-    from roman_tool_executor import RomanToolExecutor
-    from roman_approval_system import RomanApprovalSystem
+    # Try importing from foundation_layer.legacy_roman_modules first
+    try:
+        from foundation_layer.legacy_roman_modules.roman_command_dispatcher import roman_dispatch, get_dispatcher, CommandDispatchResult
+        from foundation_layer.legacy_roman_modules.roman_execution_controller import RomanExecutionController
+        from foundation_layer.legacy_roman_modules.roman_tool_executor import RomanToolExecutor
+        from foundation_layer.legacy_roman_modules.roman_approval_system import RomanApprovalSystem
+    except ImportError:
+        # Fallback to direct import if modules are in root
+        from roman_command_dispatcher import roman_dispatch, get_dispatcher, CommandDispatchResult
+        from roman_execution_controller import RomanExecutionController
+        from roman_tool_executor import RomanToolExecutor
+        from roman_approval_system import RomanApprovalSystem
 except ImportError as e:
     print(f"Warning: Could not import Roman system modules: {e}")
     print("Roman integration will not be available")
@@ -50,7 +60,7 @@ class ClaudeRomanBridge:
         logger.setLevel(logging.INFO)
         
         # Create log file
-        log_file = Path("/mnt/c/Users/Brandon/AAI/brain/logs/claude_roman_bridge.log")
+        log_file = Path("/mnt/c/Users/Brandon/AAI/AI-Intelligence/brain/logs/claude_roman_bridge.log")
         log_file.parent.mkdir(parents=True, exist_ok=True)
         
         if not logger.handlers:
@@ -280,7 +290,7 @@ def claude_roman_execute(
     
     Usage in Claude command files:
     ```python
-    from brain.modules.claude_roman_integration import claude_roman_execute
+    from AI-Intelligence.brain.modules.integration_layer.claude_roman_integration import claude_roman_execute
     
     result = claude_roman_execute(
         command_name="analyze",

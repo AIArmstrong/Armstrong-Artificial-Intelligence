@@ -1,6 +1,6 @@
 ---
 description: "Parallel-aware feature implementation with Roman Command System validation"
-instruction: "AI-Intelligence/brain/instructions/implement.md"
+instruction: ".claude/instructions/implement.md"
 enhancement: "parallel_cognitive"
 reflex-key: "command/implement/cognitive_thread"
 cognitive-mode: "aware_determinism"

@@ -1,6 +1,6 @@
 ---
 description: "Parallel-aware comprehensive code analysis with multi-agent deployment"
-instruction: "AI-Intelligence/brain/instructions/analyze.md"
+instruction: ".claude/instructions/analyze.md"
 enhancement: "parallel_cognitive"
 reflex-key: "command/analyze/cognitive_thread"
 cognitive-mode: "aware_determinism"

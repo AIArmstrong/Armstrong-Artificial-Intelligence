@@ -1,6 +1,6 @@
 ---
 description: "Parallel-aware comprehensive research orchestration with Lincoln methodology"
-instruction: "AI-Intelligence/brain/instructions/research-enhanced.md"
+instruction: ".claude/instructions/research-enhanced.md"
 enhancement: "parallel_cognitive"
 reflex-key: "command/research/cognitive_thread"
 cognitive-mode: "aware_determinism"

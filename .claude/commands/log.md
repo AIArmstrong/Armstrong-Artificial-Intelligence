@@ -1,6 +1,6 @@
 ---
 description: "Parallel-aware intelligent context logging with almanac integration"
-instruction: "AI-Intelligence/brain/instructions/log.md"
+instruction: ".claude/instructions/log.md"
 enhancement: "parallel_cognitive"
 reflex-key: "command/log/cognitive_thread"
 cognitive-mode: "aware_determinism"

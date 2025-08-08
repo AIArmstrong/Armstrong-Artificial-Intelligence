@@ -1,6 +1,6 @@
 ---
 description: "Cognitively aware active learning facilitation and integration"
-instruction: "AI-Intelligence/brain/instructions/learn.md"
+instruction: ".claude/instructions/learn.md"
 enhancement: "cognitive_supreme"
 reflex-key: "command/learn/cognitive_thread"
 cognitive-mode: "creative_determinism"

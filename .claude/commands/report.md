@@ -1,6 +1,6 @@
 ---
 description: "Cognitively aware strategic intelligence reporting with mathematical goal progress tracking"
-instruction: "AI-Intelligence/brain/instructions/report.md"
+instruction: ".claude/instructions/report.md"
 enhancement: "cognitive_supreme"
 reflex-key: "command/report/strategic_intelligence_thread"
 cognitive-mode: "creative_determinism"

@@ -1,6 +1,6 @@
 ---
 description: "Deep analytical thinking with --ultrathink on provided context"
-instruction: "AI-Intelligence/brain/instructions/think.md"
+instruction: ".claude/instructions/think.md"
 enhancement: "supreme"
 reflex-key: "command/think/reflex_notes"
 ---
